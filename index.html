@@ -6412,7 +6412,7 @@ function pesMenu(sek){const A=$('ana');if(!A)return;A.classList.add('pes');windo
  <div class="pmTab">${PES_TAB.map((n,i)=>`<button class="${i===window._pesT?'akt':''}" onclick="pesMenu(${i})">${n}</button>`).join('')}</div>
  <div class="pmGov"><div class="pmIz">${G[window._pesT]||G[0]}</div><div class="pmOy" title="Favori oyuncu · EKSTRA › FAVORİ OYUNCU"><div class="pmFig">${favSVG(t,p)}</div><div class="pmAd">${chip(t)} ${p.ad}</div></div></div>
  <div class="pmAc" id="pmAc"></div>
- <div class="pmAlt"><span>Ⓨ Yardım</span><span>Ⓐ Onayla</span><span>Ⓑ Geri</span><span style="margin-left:auto;opacity:.6">© 2026 Catanadev · lisanssız kurgusal sürüm</span></div>`;
+ <div class="pmAlt"><span style="margin-left:auto;opacity:.6">© 2026 Catanadev · lisanssız kurgusal sürüm</span></div>`;
  const ac=$('pmAc'),bb=M.querySelectorAll('.pk');const yaz=b=>{ac.textContent=b?b.dataset.ac||'':'';};yaz(bb[0]);bb.forEach(b=>{b.addEventListener('mouseenter',()=>yaz(b));b.addEventListener('focus',()=>yaz(b));});}
 
 (function(){const css=`#ana.pes{padding:0!important;justify-content:flex-start!important;overflow:auto}#ana.pes>*:not(#pesM){display:none!important}
