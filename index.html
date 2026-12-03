@@ -2637,7 +2637,7 @@ function cizIc(){
  const list=[...G.P].sort((a,b)=>a.y-b.y);
  cizReklam();cizTribunCosku();try{cizTaraftarSlogan();}catch(e){}try{cizTaraftarBayrak();}catch(e){}cizDunyaHava();cizIsinma();cizOnIsinma();cizSeremoni();
  
- const _S=1;
+ const _S=(()=>{const d=new Date();return d.getMonth()===3&&d.getDate()===1?Math.round(CS*1.6)/CS:1;})();
  list.forEach(p=>{if(p.gizli||p.sedye)return;const _x0=Math.round(p.x),_y0=Math.round(p.y);cx.save();if(_S!==1){cx.translate(_x0,_y0+1);cx.scale(_S,_S);cx.translate(-_x0,-_y0-1);}try{(()=>{
   if(p.gizli||p.sedye)return;
   const T=G.T[p.k],x=Math.round(p.x),y=Math.round(p.y),ad=Math.floor(p.an)%2;
