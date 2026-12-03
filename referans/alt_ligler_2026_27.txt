@@ -1,0 +1,521 @@
+================================================================================
+2026/2027 SEZONU KAPSAMLI ALT LİGLER VERİTABANI (AVRUPA, ASYA, BALKAN, ORTA AVRUPA, İSKANDİNAVYA)
+================================================================================
+
+--------------------------------------------------------------------------------
+1. İSPANYA 3. KADEME (PRIMERA FEDERACIÓN - 2026/2027)
+--------------------------------------------------------------------------------
+[Grup 1]
+1. Ponferradina
+2. Cultural Leonesa
+3. Gimnàstic de Tarragona
+4. Barcelona Atlètic
+5. Celta Fortuna
+6. Unionistas de Salamanca
+7. Arenteiro
+8. Real Sociedad B
+9. Lugo
+10. Sestao River
+11. Osasuna Promesas
+12. Real Unión
+13. Tarazona
+14. Bilbao Athletic
+15. Zamora
+16. Barakaldo
+17. Gimnástica Segoviana
+18. Andorra
+19. Amorebieta
+20. Ourense CF
+
+[Grup 2]
+1. Ibiza
+2. Murcia
+3. Recreativo de Huelva
+4. Antequera
+5. Algeciras
+6. Mérida
+7. Atlético Sanluqueño
+8. Intercity
+9. Real Madrid Castilla
+10. Atlético Madrid B
+11. Alcoyano
+12. Fuenlabrada
+13. Alcorcón
+14. Villarreal B
+15. Hércules
+16. Sevilla Atlético
+17. Betis Deportivo
+18. Yeclano Deportivo
+19. Marbella
+20. Juventud Torremolinos
+
+--------------------------------------------------------------------------------
+2. FRANSA 3. KADEME (CHAMPIONNAT NATIONAL - 2026/2027)
+--------------------------------------------------------------------------------
+1. Valenciennes
+2. Quevilly-Rouen
+3. Concarneau
+4. Sochaux
+5. Dijon
+6. Le Mans
+7. Nancy
+8. Rouen
+9. Orléans
+10. Versailles
+11. Châteauroux
+12. Nîmes
+13. Villefranche
+14. Aubagne
+15. Paris 13 Atletico
+16. Boulogne
+17. Bourg-Péronnas
+18. Fleury 91
+
+--------------------------------------------------------------------------------
+3. HOLLANDA 3. KADEME (TWEEDE DIVISIE - 2026/2027)
+--------------------------------------------------------------------------------
+1. Spakenburg
+2. De Treffers
+3. Quick Boys
+4. Katwijk
+5. Rijnsburgse Boys
+6. HHC Hardenberg
+7. AFC Amsterdam
+8. Jong Sparta Rotterdam
+9. Koninklijke HFC
+10. Noordwijk
+11. Scheveningen
+12. Jong Almere City
+13. Excelsior Maassluis
+14. GVVV
+15. ACV Assen
+16. ADO '20
+17. RKAV Volendam
+18. Barendrecht
+
+--------------------------------------------------------------------------------
+4. İNGİLTERE 5. KADEME (NATIONAL LEAGUE - 2026/2027)
+--------------------------------------------------------------------------------
+1. Barnet
+2. Forest Green Rovers
+3. Sutton United
+4. Gateshead
+5. FC Halifax Town
+6. Aldershot Town
+7. Southend United
+8. Oldham Athletic
+9. Rochdale
+10. Solihull Moors
+11. Altrincham
+12. Hartlepool United
+13. Eastleigh
+14. York City
+15. Dagenham & Redbridge
+16. Maidenhead United
+17. Woking
+18. Wealdstone
+19. Ebbsfleet United
+20. AFC Fylde
+21. Tamworth
+22. Boston United
+23. Yeovil Town
+24. Braintree Town
+
+--------------------------------------------------------------------------------
+5. JAPONYA 2. KADEME (MEIJI YASUDA J2 LEAGUE - 2026/2027)
+--------------------------------------------------------------------------------
+1. Hokkaido Consadole Sapporo
+2. Júbilo Iwata
+3. Sagan Tosu
+4. V-Varen Nagasaki
+5. Montedio Yamagata
+6. Fagiano Okayama
+7. JEF United Chiba
+8. Vegalta Sendai
+9. Ventforet Kofu
+10. Iwaki FC
+11. Blaublitz Akita
+12. Renofa Yamaguchi
+13. Roasso Kumamoto
+14. Fujieda MYFC
+15. Mito HollyHock
+16. Oita Trinita
+17. Ehime FC
+18. Tokushima Vortis
+19. Omiya Ardija
+20. FC Imabari
+
+--------------------------------------------------------------------------------
+6. JAPONYA 3. KADEME (MEIJI YASUDA J3 LEAGUE - 2026/2027)
+--------------------------------------------------------------------------------
+1. Tochigi SC
+2. Kagoshima United
+3. Thespa Gunma
+4. Kataller Toyama
+5. Matsumoto Yamaga
+6. Giravanz Kitakyushu
+7. FC Osaka
+8. Fukushima United
+9. AC Nagano Parceiro
+10. Azul Claro Numazu
+11. SC Sagamihara
+12. Vanraure Hachinohe
+13. Zweigen Kanazawa
+14. FC Ryukyu
+15. Tegevajaro Miyazaki
+16. Gainare Tottori
+17. Nara Club
+18. Kamatamare Sanuki
+19. YSCC Yokohama
+20. Iwate Grulla Morioka
+
+--------------------------------------------------------------------------------
+7. SUUDİ ARABİSTAN 2. KADEME (SAUDI FIRST DIVISION / YELO LEAGUE - 2026/2027)
+--------------------------------------------------------------------------------
+1. Abha
+2. Al-Tai
+3. Al-Hazem
+4. Neom SC
+5. Al-Adalah
+6. Al-Faisaly
+7. Al-Batin
+8. Al-Jabalain
+9. Al-Arabi
+10. Al-Bukiryah
+11. Al-Najma
+12. Al-Ain
+13. Al-Jandal
+14. Al-Zulfi
+15. Al-Jubail
+16. Ohod
+17. Jeddah
+18. Al-Safa
+
+--------------------------------------------------------------------------------
+8. SUUDİ ARABİSTAN 3. KADEME (SAUDI SECOND DIVISION - 2026/2027)
+--------------------------------------------------------------------------------
+[Grup A]
+1. Al-Diriyah
+2. Al-Ansar
+3. Al-Kawkab
+4. Al-Rawdhah
+5. Al-Saqer
+6. Al-Sharq
+7. Al-Taraji
+8. Bisha
+9. Jerash
+10. Al-Qaisumah
+11. Al-Entesar
+12. Al-Jeel
+13. Al-Lewaa
+14. Al-Nairyah
+15. Al-Rayyan
+16. Al-Shoalah
+
+[Grup B]
+1. Al-Shoulla
+2. Al-Taqadom
+3. Al-Wetna
+4. Arar
+5. Al-Thoqbah
+6. Al-Ula
+7. Hajer
+8. Al-Qalah
+9. Al-Suqoor
+10. Al-Noor
+11. Mudhar
+12. Tuwaiq
+13. Al-Houra
+14. Afif
+15. Al-Washm
+16. Wej
+
+--------------------------------------------------------------------------------
+9. UKRAYNA 3. KADEME (DRUHA LIHA - 2026/2027)
+--------------------------------------------------------------------------------
+1. Skala 1911 Stryi
+2. Nyva Vinnytsia
+3. Chaika Petropavlivska Borshchahivka
+4. Lokomotyv Kyiv
+5. Trostianets
+6. Real Pharma Odesa
+7. Oleksandria-2
+8. Rukh-2 Lviv
+9. Vorskla-2 Poltava
+10. Kolos-2 Kovalivka
+11. Polissya-2 Zhytomyr
+12. Metalist 1925-2 Kharkiv
+13. Kulykiv-Bilka
+14. Probii Horodenka
+15. Revera 1908 Ivano-Frankivsk
+16. Uzhhorod
+17. Vilkhivtsi
+18. Hirnyk-Sport Horishni Plavni
+
+--------------------------------------------------------------------------------
+10. RUSYA 2. KADEME (PERVAYA LIGA / FNL - 2026/2027)
+--------------------------------------------------------------------------------
+1. Baltika Kaliningrad
+2. Ural Yekaterinburg
+3. Sochi
+4. Torpedo Moscow
+5. Rodina Moscow
+6. Arsenal Tula
+7. Chernomorets Novorossiysk
+8. Yenisey Krasnoyarsk
+9. Neftekhimik Nizhnekamsk
+10. SKA-Khabarovsk
+11. Sokol Saratov
+12. KAMAZ Naberezhnye Chelny
+13. Rotor Volgograd
+14. Ufa
+15. Chayka Peschanokopskoye
+16. Tyumen
+17. Shinnik Yaroslavl
+18. Alania Vladikavkaz
+
+--------------------------------------------------------------------------------
+11. POLONYA 2. KADEME (BETCLIC 1 LIGA - 2026/2027)
+--------------------------------------------------------------------------------
+1. Wisła Kraków
+2. Arka Gdynia
+3. Bruk-Bet Termalica Nieciecza
+4. Miedź Legnica
+5. Wisła Płock
+6. Górnik Łęczna
+7. Ruch Chorzów
+8. Polonia Warszawa
+9. ŁKS Łódź
+10. Warta Poznań
+11. Odra Opole
+12. Chrobry Głogów
+13. Znicz Pruszków
+14. Stal Rzeszów
+15. GKS Tychy
+16. Kotwica Kołobrzeg
+17. Pogoń Siedlce
+18. Stal Stalowa Wola
+
+--------------------------------------------------------------------------------
+12. HIRVATİSTAN 2. KADEME (PRVA NL - 2026/2027)
+--------------------------------------------------------------------------------
+1. Rudeš
+2. Vukovar 1991
+3. Opatija
+4. Cibalia Vinkovci
+5. Sesvete
+6. Dubrava Tim Kabel
+7. Jarun Zagreb
+8. BSK Bijelo Brdo
+9. Orijent Rijeka
+10. Croatia Zmijavci
+11. Dugopolje
+12. Zrinski Osječko 1664
+
+--------------------------------------------------------------------------------
+13. SIRBİSTAN 2. KADEME (PRVA LIGA SRBIJE - 2026/2027)
+--------------------------------------------------------------------------------
+1. Voždovac
+2. Javor Matis Ivanjica
+3. Radnik Surdulica
+4. Mačva Šabac
+5. Mladost GAT Novi Sad
+6. Grafičar Beograd
+7. Smederevo 1924
+8. Inđija
+9. Dubočica Leskovac
+10. Vršac
+11. Zemun
+12. Borac 1926 Čačak
+13. Sloven Ruma
+14. Trayal Kruševac
+15. Radnički Sremska Mitrovica
+16. Sloboda Užice
+
+--------------------------------------------------------------------------------
+14. ROMANYA 2. KADEME (LIGA 2 CASA PARIURILOR - 2026/2027)
+--------------------------------------------------------------------------------
+1. Steaua București
+2. Csíkszereda Miercurea Ciuc
+3. Corvinul Hunedoara
+4. Metaloglobus București
+5. Voluntari
+6. FC U Craiova 1948
+7. Argeș Pitești
+8. Mioveni
+9. Chindia Târgoviște
+10. Concordia Chiajna
+11. Unirea Ungheni
+12. Dumbrăvița
+13. Slatina
+14. Ceahlăul Piatra Neamț
+15. Șelimbăr
+16. Bihor Oradea
+17. Metalul Buzău
+18. Afumați
+19. Câmpulung Muscel
+20. Focșani
+21. Viitorul Pandurii Târgu Jiu
+22. Reșița
+
+--------------------------------------------------------------------------------
+15. BULGARİSTAN 2. KADEME (VTORA LIGA - 2026/2027)
+--------------------------------------------------------------------------------
+1. Pirin Blagoevgrad
+2. Etar Veliko Tarnovo
+3. Montana
+4. Marek Dupnitsa
+5. Dobrudzha Dobrich
+6. Yantra Gabrovo
+7. Belasitsa Petrich
+8. Dunav Ruse
+9. Strumska Slava Radomir
+10. Lovech
+11. Sportist Svoge
+12. Spartak Pleven
+13. Minyor Pernik
+14. Nesebar
+15. Fratria Varna
+16. Lokomotiv Gorna Oryahovitsa
+17. CSKA Sofia II
+18. Ludogorets Razgrad II
+
+--------------------------------------------------------------------------------
+16. YUNANİSTAN 2. KADEME (SUPER LEAGUE 2 - 2026/2027)
+--------------------------------------------------------------------------------
+1. AEL Larissa
+2. Iraklis Thessaloniki
+3. PAS Giannina
+4. Niki Volos
+5. Makedonikos
+6. Kampaniakos
+7. Diagoras Rodos
+8. Kavala
+9. Ethnikos Neo Keramidi
+10. PAOK B
+11. AEK Athens B
+12. Kalamata
+13. Panionios
+14. Kifisia
+15. Egaleo
+16. Ilioupoli
+17. Chania
+18. Panachaiki
+19. Asteras Tripolis B
+20. Panargiakos
+
+--------------------------------------------------------------------------------
+17. ÇEKYA 2. KADEME (CHANCE NÁRODNÍ LIGA / FNL - 2026/2027)
+--------------------------------------------------------------------------------
+1. Zbrojovka Brno
+2. Vyškov
+3. Táborsko
+4. Vlašim
+5. Chrudim
+6. Líšeň
+7. Viktoria Žižkov
+8. Prostějov
+9. Opava
+10. Vysočina Jihlava
+11. Varnsdorf
+12. Příbram
+13. Baník Ostrava B
+14. Sparta Praha B
+15. Sigma Olomouc B
+16. Slavia Praha B
+
+--------------------------------------------------------------------------------
+18. MACARİSTAN 2. KADEME (NEMZETI BAJNOKSÁG II / NB II - 2026/2027)
+--------------------------------------------------------------------------------
+1. Kisvárda
+2. Mezőkövesd Zsóry
+3. Vasas SC
+4. Budapest Honvéd
+5. Szeged-Csanád Grosics Akadémia
+6. Kozármisleny
+7. Gyirmót FC Győr
+8. Kazincbarcika
+9. Soroksár SC
+10. Budafoki MTE
+11. Ajka
+12. Csákvár
+13. Békéscsaba 1912 Előre
+14. Szentlőrinc
+15. Tatabánya
+16. BVSC-Zugló
+
+--------------------------------------------------------------------------------
+19. AVUSTURYA 2. KADEME (ADMIRAL 2. LIGA - 2026/2027)
+--------------------------------------------------------------------------------
+1. Austria Lustenau
+2. Ried
+3. First Vienna FC
+4. Floridsdorfer AC
+5. Admira Wacker
+6. St. Pölten
+7. Schwarz-Weiß Bregenz
+8. Lafnitz
+9. Kapfenberger SV
+10. Horn
+11. Amstetten
+12. Stripfing
+13. Sturm Graz II
+14. Rapid Wien II
+15. Liefering
+16. Voitsberg
+
+--------------------------------------------------------------------------------
+20. İSVEÇ 2. KADEME (SUPERETTAN - 2026/2027)
+--------------------------------------------------------------------------------
+1. IFK Norrköping
+2. Falkenbergs FF
+3. Varbergs BoIS
+4. Östersunds FK
+5. Landskrona BoIS
+6. IK Oddevold
+7. Östers IF
+8. Sandvikens IF
+9. Nordic United FC
+10. IFK Värnamo
+11. Helsingborgs IF
+12. Ljungskile SK
+13. Örebro SK
+14. Norrby IF
+15. IK Brage
+16. GIF Sundsvall
+
+--------------------------------------------------------------------------------
+21. NORVEÇ 2. KADEME (OBOS-LIGAEN - 2026/2027)
+--------------------------------------------------------------------------------
+1. Strømsgodset IF
+2. FK Haugesund
+3. Kongsvinger IL
+4. Stabæk Fotball
+5. Odds BK
+6. Bryne FK
+7. Sogndal Fotball
+8. Ranheim Fotball
+9. Lyn 1896 FK
+10. Egersunds IK
+11. Moss FK
+12. Sandnes Ulf
+13. IL Hødd
+14. Strømmen IF
+15. Åsane Fotball
+16. Raufoss IL
+
+--------------------------------------------------------------------------------
+22. DANİMARKA 2. KADEME (1ST DIVISION / BETINIA LIGA - 2026/2027)
+--------------------------------------------------------------------------------
+1. Hvidovre IF
+2. Vejle Boldklub
+3. FC Fredericia
+4. Aalborg BK (AaB)
+5. Akademisk Boldklub (AB)
+6. Aarhus Fremad
+7. Esbjerg fB
+8. HB Køge
+9. Hillerød Fodbold
+10. Hobro IK
+11. Kolding IF
+12. Vendsyssel FF
