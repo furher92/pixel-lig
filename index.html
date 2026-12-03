@@ -6661,8 +6661,8 @@ const st=document.createElement('style');st.textContent='#drPanel{position:fixed
     document.body.appendChild(cv);cx=cv.getContext('2d');boyut();addEventListener('resize',boyut);
     var n=Math.min(140,Math.round(innerWidth*innerHeight/14000));par=[];
     for(var i=0;i<n;i++)par.push({x:Math.random()*innerWidth,y:Math.random()*innerHeight,r:1+Math.random()*2.6,v:.4+Math.random()*1.1,s:Math.random()*6});
-    document.documentElement.classList.add('kis-tema');
-    (function d(){raf=requestAnimationFrame(d);cx.clearRect(0,0,cv.width,cv.height);var _oy=document.getElementById('oyun');if(_oy&&_oy.style.display&&_oy.style.display!=='none')return;cx.fillStyle='rgba(255,255,255,.85)';
+    document.documentElement.classList.add('kis-tema');if(!document.getElementById('kisBtn')){var kb=document.createElement('button');kb.id='kisBtn';kb.title='Kar Topu Atmaca';kb.textContent='☃️';kb.style.cssText='position:fixed;right:14px;bottom:64px;z-index:2147483001;width:44px;height:44px;border-radius:50%;border:2px solid #9fd4ff;background:#0d2340;font-size:22px;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.5)';kb.onclick=function(){oyun();};document.body.appendChild(kb);}
+    (function d(){raf=requestAnimationFrame(d);cx.clearRect(0,0,cv.width,cv.height);var _oy=document.getElementById('oyun'),_kb=document.getElementById('kisBtn'),_mac=_oy&&_oy.style.display&&_oy.style.display!=='none';if(_kb)_kb.style.display=_mac?'none':'';if(_mac)return;cx.fillStyle='rgba(255,255,255,.85)';
       for(var i=0;i<par.length;i++){var p=par[i];p.y+=p.v;p.s+=.02;p.x+=Math.sin(p.s)*.5;if(p.y>cv.height+4){p.y=-4;p.x=Math.random()*cv.width;}
         cx.beginPath();cx.arc(p.x,p.y,p.r,0,6.283);cx.fill();}
       // zeminde birikmiş kar
@@ -6670,7 +6670,7 @@ const st=document.createElement('style');st.textContent='#drPanel{position:fixed
       for(var x=0;x<=cv.width;x+=24)cx.lineTo(x,cv.height-6-Math.sin(x*.05)*3);
       cx.lineTo(cv.width,cv.height);cx.fill();})();
   }
-  function karDurdur(){cancelAnimationFrame(raf);if(cv){cv.remove();cv=null;}document.documentElement.classList.remove('kis-tema');}
+  function karDurdur(){cancelAnimationFrame(raf);var _k=document.getElementById('kisBtn');if(_k)_k.remove();if(cv){cv.remove();cv=null;}document.documentElement.classList.remove('kis-tema');}
   var st=document.createElement('style');
   st.textContent=''+
    '#kisPanel{position:fixed;inset:0;z-index:2147483100;background:rgba(4,12,28,.88);display:flex;align-items:center;justify-content:center;font-family:system-ui,sans-serif}'+
