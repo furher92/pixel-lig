@@ -4220,6 +4220,14 @@ function milliSezon(s){const m=MILLI[s.milli.n],yil=s.sezon+1,pl=milliPlan(m.cf,
  const gun=grupGunleri([g]);s.milli.tKur=0;
  const e=kpYeni('MQ',pl.e,'#e30a17',4,gun.map((x,k)=>({t:'lig',gun:k,w:wHes(s,W[k])})),{milli:1,eleme:1,tur:pl.t,nl:pl.tip==='NL',hazirlik:pl.herkes||pl.ortaSezon,lig:{ids:g,gunler:gun,tab:{},gruplar:[g]}});
  s.kp.MQ=e;s.milli.elemeSira=null;}
+// Milli görev imza atar atmaz başlasın: MQ (milli grup/NL) bu sezon kurulur, geçmiş maç günleri otomatik oynanmış sayılır, kalanları oyuncu oynar
+function milliGorevBaslat(s,mesaj){if(!s.milli||s.kp.MQ)return -1;s.milli._gb=s.sezon;const hl=(s.haber||[]).length;
+ try{milliSezon(s);}catch(e){console.warn('mgb',e);return -1;}const c=s.kp.MQ;if(!c)return -1;
+ for(let g=0;g<60&&c.adim[c.ai]&&c.adim[c.ai].w<=s.hafta&&!c.bitti;g++){try{adimHazirla(s,c);adimIsle(s,c);}catch(e){break;}}
+ try{s.haber.length=hl;}catch(e){}
+ const kalan=c.bitti?0:c.adim.slice(c.ai).filter(a=>a.t==='lig').length;
+ if(mesaj){const ad=s.milli.plan&&s.milli.plan.tip==='NL'?'Uluslar Ligi':'milli';s.haber.push(kalan?`🌍 Milli görevin başladı! Bu sezonun kalan ${kalan} ${ad} maçını sen oynayacaksın.`:`🌍 Milli görevin başladı — bu sezonun milli maçları geçti, tam sezonun gelecek sezon.`);}
+ return kalan;}
 function milliTurnuvaKur(s){const pl=s.milli.plan;if(!pl||!pl.t||s.kp.MT)return;const m=MILLI[s.milli.n],yil=s.sezon+1;
  const host=(EV_SAHIBI[yil]||[]).map(k=>MILLI.find(x=>x.kod===k)).filter(Boolean).map(x=>x.i);
  const gecti=pl.herkes||host.includes(m.i)||(s.milli.elemeSira&&s.milli.elemeSira<=2)||(pl.ortaSezon&&MILLI.filter(x=>x.cf==='AFC').sort((a,b)=>b.rt-a.rt).slice(0,15).some(x=>x.i===m.i));
@@ -4308,7 +4316,7 @@ function siradakiOlay(s){hayalet(s);let en=null;
 // Benim kupalarımın oynanmamış adımları aynı haftaya düşerse: öncelikli kupa kalır, diğeri 1 hafta kayar (kupa içi sıra korunur)
 function kupaCakisma(s){const n=(s.fik||[]).length;if(!n)return;const K=Object.keys(s.kp||{}).map(k=>s.kp[k]).filter(c=>c&&!c.bitti&&c.ben&&!c.milli).sort((a,b)=>(a.onc||9)-(b.onc||9));const dolu={};
  K.forEach(c=>{for(let i=c.ai;i<c.adim.length;i++){const a=c.adim[i];if(i===c.ai&&c.es)continue;let w=a.w;if(i>c.ai){const p=c.adim[i-1].w;if(w<=p)w=p+1;}while(dolu[w]&&w<n-1)w++;if(w!==a.w&&!(a.tur==='Final'&&a.w>=n-1))a.w=Math.min(w,n-1);dolu[a.w]=1;}});}
-function hayalet(s){try{avrKoDuzelt(s);}catch(e){}try{kupaCakisma(s);}catch(e){}if(s.milli&&s.kp.MQ&&s.kp.MQ.bitti&&!s.kp.MT&&!s.milli.tKur){s.milli.tKur=1;milliTurnuvaKur(s);}
+function hayalet(s){try{avrKoDuzelt(s);}catch(e){}try{kupaCakisma(s);}catch(e){}try{if(s.milli&&!s.kp.MQ&&s.milli._gb!==s.sezon&&s.fik&&s.hafta<s.fik.length)milliGorevBaslat(s,true);}catch(e){}if(s.milli&&s.kp.MQ&&s.kp.MQ.bitti&&!s.kp.MT&&!s.milli.tKur){s.milli.tKur=1;milliTurnuvaKur(s);}
  if(s.milli&&s.milli.plan&&s.milli.plan.ortaSezon&&!s.kp.MT&&!s.milli.tKur&&s.hafta>=wHes(s,.40)){s.milli.tKur=1;milliTurnuvaKur(s);}
  for(let g=0;g<400;g++){let is=false;
   for(const k of Object.keys(s.kp||{})){const c=s.kp[k];if(!c||c.bitti)continue;const a=c.adim[c.ai];if(!a||a.w>s.hafta)continue;
@@ -4515,7 +4523,8 @@ function kulupAraGec(s,i){const t=ALL[i],eski=ALL[s.ti],eskiLig=s.lig;
  Object.values(s.kp||{}).forEach(c=>{if(!c||c.bitti||c.milli)return;const var_=(c.lig&&c.lig.ids&&c.lig.ids.includes(i))||(c.kalan||[]).includes(i)||(c.es||[]).some(e=>e[0]===i||e[1]===i)||(c.ust||[]).includes(i)||(c.bekle||[]).includes(i);c.ben=!!var_;});if(ULK(t.lig)!==ULK(eskiLig))Object.keys(s.kp||{}).forEach(k=>{const c=s.kp[k];if(c&&!c.milli&&!c.ben)delete s.kp[k];});
  s.haber.push(`✍️ ${t.ad} ile anlaştın ve hemen göreve başladın! ${eski.ad} dönemi sona erdi.`);}
 function teklifCevap(k,ok){const s=KRY();const t=s.teklif[k];if(!t)return;s.teklif.splice(k,1);
- if(ok&&t.tip==='m'){s.milli={n:t.n,guven:60,gecmis:[],id:MILLI[t.n].i};s.haber.push(`🌍 ${MILLI[t.n].ad} Milli Takımı'nın yeni teknik direktörü sensin! Görev yeni sezonla başlıyor.`);s.teklif=s.teklif.filter(x=>x.tip!=='m');}
+ if(ok&&t.tip==='m'){s.milli={n:t.n,guven:60,gecmis:[],id:MILLI[t.n].i};let k=-1;try{k=milliGorevBaslat(s,false);}catch(e){console.warn('milli hemen',e);}
+  s.haber.push(k>0?`🌍 ${MILLI[t.n].ad} Milli Takımı'nın yeni teknik direktörü sensin! İmzayı attın, görev HEMEN başladı — bu sezonun kalan ${k} milli maçını sen oynuyorsun.`:k===0?`🌍 ${MILLI[t.n].ad} Milli Takımı'nın yeni teknik direktörü sensin! Bu sezonun milli maçları geçti; tam sezonun gelecek sezon başlıyor.`:`🌍 ${MILLI[t.n].ad} Milli Takımı'nın yeni teknik direktörü sensin! Görev yeni sezonla başlıyor.`);s.teklif=s.teklif.filter(x=>x.tip!=='m');}
  if(ok&&t.tip==='k'){s.yeniKulup=t.i;s.haber.push(`✍️ ${ALL[t.i].ad} ile anlaştın! Yeni sezonda göreve başlıyorsun.`);s.teklif=s.teklif.filter(x=>x.tip!=='k');}
  krKaydet(s);kariyerEkran();}
 function milliIstifa(){const s=KRY();if(!s.milli||!confirm('Milli takım görevinden istifa edilsin mi?'))return;s.haber.push(`👋 ${MILLI[s.milli.n].ad} milli takım görevinden ayrıldın.`);s.milli=null;delete s.kp.MQ;delete s.kp.MT;krKaydet(s);kariyerEkran('milli');}
