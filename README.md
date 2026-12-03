@@ -9,7 +9,7 @@
 
 ## Özellikler
 - **11'e 11 maç motoru:** faul, frikik ve baraj, penaltı, kart, VAR, hakem, uzatmalar, yazı tura, devrede taraf değişimi
-- **114 lig, 76 ülke, 1.635 takım:** 2026/27 sezonu — Avrupa, Asya ve Amerika ligleri, 154 milli takım, 75 yerel kupa, 56 süper kupa (takım ve oyuncu adları kurgusal, lisanssız) · Veri Paketi 2.9
+- **125 lig, 76 ülke, 1.760 takım:** 2026/27 sezonu — Avrupa, Asya ve Amerika ligleri, 154 milli takım, 75 yerel kupa, 56 süper kupa (takım ve oyuncu adları kurgusal, lisanssız) · Veri Paketi 3.0
 - **Menajer kariyeri:** menajer oluştur, transfer ve kiralık, yönetim güveni, yerel kupa, süper kupa (TFF 4'lü final dahil), Şampiyonlar / Avrupa / Konferans Ligi (ön elemeler dahil), Asya kulüp kupaları, Kuzey-Orta Şampiyonlar Kupası, Avrupa Süper Kupası, milli takım teklifleri (UEFA, Asya, Güney Amerika) ve EURO / Dünya Kupası / Asya Kupası / Copa América
 - **Oyuncu kariyeri:** 17 yaşında başla, sadece kendi oyuncunu yönet, gelişim, transfer teklifleri, milli takım çağrısı, ödüller (gol kralı, Altın Top)
 - **Avrupa kupaları modu:** gerçek 26/27 kura ve fikstür

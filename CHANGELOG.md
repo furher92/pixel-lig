@@ -1,5 +1,11 @@
 # Sürüm notları
 
+## V10.1.2 — 3 Aralık 2026
+- 🏟️ 11 yeni 2. lig: Slovenya (Triglav), Bosna-Hersek (Dinarik), Arnavutluk (Kartal), Gürcistan (Kafkas), Finlandiya (Göller), Ermenistan (Ararat), Kazakistan (Bozkır), Azerbaycan (Hazar), Kıbrıs (Akdeniz), Letonya (Daugava), Litvanya (Nemunas) — her birinde kendi takımları, yükselme/düşme, lig logosu/topu, boş müze ve tarihçe
+- 🏆 Ada Lig Kupası (İngiltere) tarihçesi 1960/61, Tartan Lig Kupası (İskoçya) tarihçesi 1946/47 sezonuna kadar tamamlandı — web doğrulamalı, oyundaki kurgusal kulüp kodlarıyla
+- 📦 Veri Paketi 3.0 · 125 lig
+- ⏭️ Bir sonraki bakım penceresi 10 Aralık 2026 (V10.1.3)
+
 ## V10.1.1 (düzeltme) — 26 Kasım 2026
 - ❄️ Doğu kupalarında tek sayılı gruplarda takımın kendisiyle eşleşip maçın otomatik oynanması hatası giderildi; kendi maçını kendin oynuyorsun
 
