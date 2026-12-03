@@ -4266,6 +4266,7 @@ function milliTurnuvaKur(s){const pl=s.milli.plan;if(!pl||!pl.t||s.kp.MT)return;
  let ids=[];
  if(pl.tip==='NL'){if(!(s.milli.elemeSira===1)){s.haber.push(`🌍 ${pl.t} için grubu lider bitirmek gerekiyordu.`);return;}ids=[m.i].concat(MILLI.filter(x=>x.cf===m.cf&&x.n!==m.n).sort((a,b)=>b.rt-a.rt).slice(0,8).sort(()=>Math.random()-.5).slice(0,3).map(x=>x.i));}
  else if(!gecti){s.haber.push(`😞 ${m.ad} ${pl.t} biletini alamadı.`);return;}
+ else if((()=>{try{const mm=/^(Doğu Dünya Kupası|Doğu Avrupa Kupası|Dünya Piksel Kupası|Avrupa Piksel Kupası) (\d{4})$/.exec(pl.t||'');if(!mm)return false;const tp={'Doğu Dünya Kupası':'DW','Doğu Avrupa Kupası':'DE','Dünya Piksel Kupası':'W','Avrupa Piksel Kupası':'E'}[mm[1]],Y=+mm[2];const T=(tp==='E'||tp==='W')?btListe().find(x=>x.t===tp&&x.y===Y):{t:tp,y:Y,ev:[]};if(!T)return false;const E=btEleme(T);const q=E.q.map(n=>MILLI[n].i);if(!q.includes(m.i)){let j=-1;for(let k=q.length-1;k>=0;k--){const x=MILLI.find(z=>z.i===q[k]);if(x&&x.cf===m.cf&&!E.oto.includes(x.n)){j=k;break;}}if(j<0)return false;q[j]=m.i;}ids=q;return true;}catch(e){return false;}})()){}
  else if(pl.tip==='WC'){const al=(cf,n)=>MILLI.filter(x=>x.cf===cf).sort((a,b)=>b.rt-a.rt).filter(x=>!ids.includes(x.i));ids=host.slice();
   [['UEFA',13],['CONMEBOL',6],['AFC',6],['CAF',4],['CONCACAF',3]].forEach(([cf,n])=>{let v=ids.filter(i=>TT(i).cf===cf).length;for(const x of al(cf)){if(v>=n)break;ids.push(x.i);v++;}});
   if(!ids.includes(m.i)){const ay=ids.filter(i=>TT(i).cf===m.cf&&!host.includes(i));ids[ids.indexOf(ay[ay.length-1])]=m.i;}}
