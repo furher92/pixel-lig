@@ -1694,7 +1694,7 @@ function izleBaslat(a,b){const s=KRY();const h=s.hafta,sz=s.sezon;ekran(null);tr
 function fifaAralari(y){return [[new Date(y,8,5),'Eylül'],[new Date(y,9,10),'Ekim'],[new Date(y,10,14),'Kasım'],[new Date(y+1,2,22),'Mart']];}
 function milliAraSimdi(s){if(!s.fik||s.hafta<=0||s.hafta>=s.fik.length)return null;const once=haftaTarih(s,s.hafta-1),sonra=haftaTarih(s,s.hafta);return fifaAralari(s.sezon).find(([d])=>d>once&&d<=sonra)||null;}
 function kupaYakin(s,w0,w1){const R=[];for(const k of Object.keys(s.kp||{})){const c=s.kp[k];if(!c||c.bitti)continue;let a=c.adim[c.ai];if(!a)continue;const me=c.milli?(s.milli&&s.milli.id):s.ti;if(!(c.ben===true||(Array.isArray(c.ben)&&c.ben.includes(me))))continue;let es=null;try{es=benimEsles(s,c);}catch(e){}if(!es&&!(a.t==='ko'&&!c.es&&a.ayak!==2)){let j=c.ai+1;while(c.adim[j]&&c.adim[j].ayak===2)j++;if(c.adim[j]&&c.adim[j].t==='ko')a=c.adim[j];else continue;}
- const w=Math.max(a.w,w0);if(w>w1)continue;let r=null,ev=null;try{const m=benimEsles(s,c);if(m&&m.length>1){const me=m[0]===s.ti||m[0]===s.ben;ev=me;r=TT(me?m[1]:m[0]);}}catch(e){}R.push({w,c,a,r,ev});}return R.sort((x,y)=>x.w-y.w||(x.c.onc||0)-(y.c.onc||0));}
+ const w=Math.max(a.w,w0);if(w>w1)continue;let r=null,ev=null;try{const m=benimEsles(s,c);if(m&&m.length>1){const me=m[0]===(c.milli?(s.milli&&s.milli.id):s.ti);ev=me;r=TT(me?m[1]:m[0]);}}catch(e){}R.push({w,c,a,r,ev});}return R.sort((x,y)=>x.w-y.w||(x.c.onc||0)-(y.c.onc||0));}
 // Kıta kupalarında lig aşaması rakipleri kura çekilene kadar gizli (gerçekte kura Ağustos sonunda: Avrupa 28 Ağu, Doğu/Asya da benzer)
 function kuraOncesi(s,o){try{if(!o||!o.a||o.a.t!=='lig'||!/^(UCL|UEL|UECL|DK|AKK)$/.test(o.c.kod||''))return false;const bugun=haftaTarih(s,s.hafta||0),kura=new Date((s.sezon||2026),7,28);return bugun<kura||(!o.a.gun&&!(s.kuraG&&s.kuraG[s.sezon+'|'+o.c.kod+'|lig']));}catch(e){return false;}}
 function kupaTkSatir(s,o,d){const _gz=kuraOncesi(s,o);return `${tarihYaz(d)} · ${kpLogo(o.c.ad,12,ULK(s.lig))} <b style="color:${o.c.renk||'#ffd23f'}">${o.c.ad}</b> · ${adimAd(o.c,o.a)}${(o.r&&!_gz)?` · ${o.ev?'🏠':'✈️'} ${chip(o.r)} ${o.r.ad}`:' · rakip kurada belli olur'}`;}
@@ -2861,7 +2861,7 @@ function armaRef(t,sp){const [sek,des,sem,ekx]=sp,EK=String(ekx||'').split('|'),
  if(EK.includes('b')&&!halka)z+=`<path d="M5 26h22l-2 3 2 3H5l2-3z" fill="#d4af37"/><text x="16" y="30.6" font-family="monospace" font-weight="bold" font-size="4" text-anchor="middle" fill="#2a1e00">${kod}</text>`;
  if(EK.includes('g'))z+=`<path d="${P}" fill="none" stroke="#d4af37" stroke-width="2.2"/><path d="${P}" fill="none" stroke="#6b4e00" stroke-width=".5"/>`;return z;})()}</svg>`;}
 
-function arma(t,h){h=h||14;if(!t)return '';const key=(t.kod||'')+'|'+t.c1+'|'+t.c2;let u=ARMA_C[key];
+function arma(t,h){h=h||14;if(!t)return '';if(t.cf&&t.n!=null&&typeof milliBayrak==='function'&&MILLI[t.n]===t)return milliBayrak(t,h-2);const key=(t.kod||'')+'|'+t.c1+'|'+t.c2;let u=ARMA_C[key];
  if(!u&&(t.lig==='TR'||t.lig==='KKTC')&&ARMA_YILDIZ[t.kod]){let ic='';if(ARMA_OZ[t.kod])ic=ARMA_OZ[t.kod]();else if(t.kod==='KAN'){ic=null;}
   if(ic){u=ARMA_C[key]='data:image/svg+xml,'+encodeURIComponent(armaYildizli(ic,ARMA_YILDIZ[t.kod]));}}
  if(!u&&t.kod==='KAN'){// 🎉 Kanarya 120. yıl özel arması (özgün tasarım)
