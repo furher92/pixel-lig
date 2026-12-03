@@ -301,7 +301,8 @@ details summary{color:#ff9fd0}
 <path d="M18 22h4v6h-4z" fill="#e9ecf2"/><path d="M20 22h2v6h-2z" fill="#c4c9d2"/><path d="M15 28h10v2h1v5H14v-5h1z" fill="#e9ecf2"/><path d="M20 28h5v2h1v5h-6z" fill="#c4c9d2"/>
 <path d="M20 11.5l1.1 2.3 2.5.3-1.8 1.7.5 2.5-2.3-1.3-2.3 1.3.5-2.5-1.8-1.7 2.5-.3z" fill="#2a5be0"/>
 <path d="M5 5.5l.8 1.6 1.7.2-1.2 1.2.3 1.7L5 9.4l-1.6.8.3-1.7-1.2-1.2 1.7-.2zM35 5.5l.8 1.6 1.7.2-1.2 1.2.3 1.7-1.6-.8-1.6.8.3-1.7-1.2-1.2 1.7-.2z" fill="#ffd23f"/></svg></span><span class="mt">KARİYER</span><span class="ma">Menajer ol · lig, kupa, Avrupa</span></button>
- <button class="mk kilit " style="--mc:#3a3f55" disabled title="Yakında · 27/28 sezonu"><span class="mi"><svg viewBox="0 0 32 32" width="26" height="26"><rect x="5" y="7" width="14" height="19" rx="2" fill="#c9a54a" stroke="#111" stroke-width="1.5" transform="rotate(-10 12 16)"/><rect x="12" y="5" width="14" height="19" rx="2" fill="#eef0f3" stroke="#111" stroke-width="1.5"/><circle cx="19" cy="12" r="3" fill="#1c2440"/><rect x="15" y="16" width="8" height="5" rx="2" fill="#e8322b"/></svg></span><span class="mt">HIZLI MAÇ DRAFT</span><span class="ma">🔒 Yakında · 27/28</span></button>
+ <button class="mk" style="--mc:#8a5a1a" onclick="draftBasla()" title="FIFA/FC tarzı Draft"><span class="mi"><svg viewBox="0 0 32 32" width="26" height="26"><rect x="5" y="7" width="14" height="19" rx="2" fill="#c9a54a" stroke="#111" stroke-width="1.5" transform="rotate(-10 12 16)"/><rect x="12" y="5" width="14" height="19" rx="2" fill="#eef0f3" stroke="#111" stroke-width="1.5"/><circle cx="19" cy="12" r="3" fill="#1c2440"/><rect x="15" y="16" width="8" height="5" rx="2" fill="#e8322b"/></svg></span><span class="mt">HIZLI MAÇ DRAFT</span><span class="ma">5 kartlık seçim · 4 maç seri</span></button>
+ <button class="mk" style="--mc:#2a6fa8" onclick="KIS.karTopu()" title="Kar topu atmaca"><span class="mi" style="font-size:22px">☃️</span><span class="mt">KAR TOPU</span><span class="ma">Kış mini oyunu · <a onclick="event.stopPropagation();KIS.degistir()" style="color:#9fd4ff;text-decoration:underline">❄️ tema aç/kapa</a></span></button>
  <button class="mk kilit " style="--mc:#3a3f55" disabled title="Yakında · 27/28 sezonu"><span class="mi"><svg viewBox="0 0 32 32" width="26" height="26"><rect x="7" y="5" width="18" height="23" rx="2" fill="#eef0f3" stroke="#111" stroke-width="1.5"/><rect x="12" y="3" width="8" height="4" rx="1" fill="#8a8f99" stroke="#111" stroke-width="1.2"/><path d="M10 12h12M10 16h12M10 20h8" stroke="#1c2440" stroke-width="1.8"/><circle cx="22" cy="21" r="2.2" fill="#1e8a44"/></svg></span><span class="mt">KARİYER DRAFT</span><span class="ma">🔒 Yakında · 27/28</span></button>
  <button class="mk kilit " style="--mc:#3a3f55" disabled title="Kapalı · tarih belirsiz"><span class="mi"><svg viewBox="0 0 32 32" width="26" height="26"><circle cx="16" cy="16" r="12" fill="#1f6fb2" stroke="#111" stroke-width="1.5"/><path d="M4 16h24M16 4q-6 12 0 24M16 4q6 12 0 24" stroke="#bfe3ff" stroke-width="1.3" fill="none"/><path d="M10 9q6 3 12 0M10 23q6-3 12 0" stroke="#bfe3ff" stroke-width="1.1" fill="none"/></svg></span><span class="mt">PİKSEL KULÜBÜM ONLINE</span><span class="ma">🔒 Kapalı · tarih belirsiz</span></button>
  <button class="mk" style="--mc:#6b3fd1" onclick="turnuvaMenu()"><span class="mi"><svg viewBox="0 0 32 32" width="26" height="26"><path d="M10 4h12l-2 9q-1 4-2 6v4h-4v-4q-1-2-2-6z" fill="#dfe3ea" stroke="#111" stroke-width="1"/><path d="M10 4q6 3 12 0l-1 4q-5 2-10 0z" fill="#3a8bff"/><path d="M10.7 8q5 2 10.3 0l-.6 3q-4.5 2-9 0z" fill="#e8322b"/><path d="M11.4 11q4 2 8.6 0l-.5 2.4q-3.8 1.6-7.6 0z" fill="#2fd27a"/><path d="M15 6v14" stroke="#fff" stroke-width=".8" opacity=".6"/><path d="M11 23h10l1.5 5h-13z" fill="#9aa1ad" stroke="#111" stroke-width="1"/><path d="M12 25.5h8" stroke="#d4af37" stroke-width="1"/></svg></span><span class="mt">TURNUVALAR</span><span class="ma">Milli takım turnuvaları</span></button>
@@ -6608,4 +6609,118 @@ const S=(u,c,ad)=>{const [a,b,d,m,sh]=c,st=sh%3;if(st===0)return `<circle cx="30
  return `<path d="M30 3l25 14v26L30 57 5 43V17z" fill="#1d1d2b" stroke="${a}" stroke-width="4"/>`+(M[m]?M[m](a==='#ffffff'?d:a):'')+`<path d="M8 42h44l-4 7H12z" fill="${b===a?d:b}"/>`+T(30,48,5.5,koyu(b===a?d:b)?'#fff':'#111','SÜPER KUPA');};
 Object.entries(C).forEach(([u,c])=>{const ad=(LIG_ON[u]||ULKE_AD[u]||u).toLocaleUpperCase('tr');LIG_LOGO[u]=L(u,c,ad);TURNUVA_LOGO[u]=K(u,c,LIG_ON[u]||ULKE_AD[u]||u);SUPER_LOGO[u]=S(u,c,LIG_ON[u]||ULKE_AD[u]||u);});
 }catch(e){console.warn('avrLogo',e);}})();</script><div id="rozetler" style="position:fixed;left:50%;top:5px;transform:translateX(-50%);z-index:2147483000;display:flex;gap:6px;align-items:flex-start"></div><style>#rozetler>div{position:relative!important;left:auto!important;top:auto!important}</style><script>(()=>{const R=document.getElementById('rozetler');['filistin','ukrayna','dturk'].forEach(i=>{const e=document.getElementById(i);if(e)R.appendChild(e);});})();</script>
+<script id="draftModul">/* ⚽ HIZLI MAÇ DRAFT — FIFA/FC Draft mantığı: 5 dizilişten biri, 5 süperstardan kaptan, her mevki için 5 rastgele kart, uyum, 4 maçlık eleme serisi */
+(function(){
+const MV_AD={KL:'Kaleci',DF:'Defans',OS:'Orta Saha',FV:'Forvet'};
+const DIZ_DR={'4-4-2':['KL','DF','DF','DF','DF','OS','OS','OS','OS','FV','FV'],'4-3-3':['KL','DF','DF','DF','DF','OS','OS','OS','FV','FV','FV'],'3-5-2':['KL','DF','DF','DF','OS','OS','OS','OS','OS','FV','FV'],'4-5-1':['KL','DF','DF','DF','DF','OS','OS','OS','OS','OS','FV'],'5-3-2':['KL','DF','DF','DF','DF','DF','OS','OS','OS','FV','FV'],'4-2-4':['KL','DF','DF','DF','DF','OS','OS','FV','FV','FV','FV']};
+let D=null;
+function havuz(){if(window._drHav)return window._drHav;const ust=LEAGUES.filter(l=>KADEME(l.id)===1).flatMap(l=>l.t);const P=[];ust.forEach(x=>{const i=typeof x==='object'?x.i:x;try{bazKadro(i).forEach(p=>{if(p.g>=66)P.push(Object.assign({},p,{_ti:i}));});}catch(e){}});window._drHav=P;return P;}
+function sec(L,n,f){const A=L.filter(f||(()=>true)),o=[];const used=new Set();while(o.length<n&&used.size<A.length){const k=(Math.random()*A.length)|0;if(used.has(k))continue;used.add(k);o.push(A[k]);}return o;}
+function uyum(){const X=D.x.filter(Boolean);let u=0;X.forEach((a,i)=>X.forEach((b,j)=>{if(j<=i)return;if(a.ul===b.ul)u+=1;if(ALL[a._ti].lig===ALL[b._ti].lig)u+=1;if(a._ti===b._ti)u+=2;}));return Math.min(100,Math.round(u*100/40));}
+function guc(){const X=D.x.filter(Boolean);if(!X.length)return 0;return Math.round(X.reduce((s,p)=>s+p.g,0)/X.length+uyum()/50);}
+function kart(p,on){const tk=ALL[p._ti];return `<button class="drK" onclick="${on}"><b style="font-size:20px">${p.g}</b> <span style="opacity:.8">${p.mv}</span><br><span style="font-weight:700">${p.ad}</span><br><span style="font-size:10px;opacity:.8">${tk?tk.ad:''} · ${p.yas} yaş · ${p.ul}</span></button>`;}
+function pano(ic){let P=document.getElementById('drPanel');if(!P){P=document.createElement('div');P.id='drPanel';document.body.appendChild(P);}P.innerHTML=`<div class="drIc"><div class="drBas">⚽ HIZLI MAÇ DRAFT <span style="float:right;cursor:pointer" onclick="draftKapat()">✕</span></div>${ic}</div>`;}
+function saha(){const P=D.diz?DIZ_DR[D.diz]:[];return `<div class="drSaha">${P.map((m,i)=>{const p=D.x[i];return `<div class="drSl${i===D.slot?' akt':''}">${p?`<b>${p.g}</b> ${soyad(p)}`:`<i>${m}</i>`}</div>`;}).join('')}</div><div style="margin:6px 0">💪 Güç <b>${guc()}</b> · 🤝 Uyum <b>${uyum()}</b>/100${D.kap?` · ©️ Kaptan: <b>${D.kap.ad}</b>`:''}</div>`;}
+window.draftKapat=function(){const P=document.getElementById('drPanel');if(P)P.remove();};
+window.draftBasla=function(){D={x:[],slot:-1,mac:0};const K=Object.keys(DIZ_DR).sort(()=>Math.random()-.5).slice(0,5);D.dizS=K;
+ pano(`<p>1/3 · Dizilişini seç (seri boyunca değişmez):</p><div class="drGrid">${K.map(k=>`<button class="drK" onclick="draftDiz('${k}')"><b style="font-size:20px">${k}</b></button>`).join('')}</div>`);};
+window.draftDiz=function(k){D.diz=k;D.x=DIZ_DR[k].map(()=>null);const H=havuz();const _ust=H.filter(p=>p.mv!=='KL').sort((a,b)=>b.g-a.g).slice(0,120);D.kapS=sec(_ust,5);
+ pano(saha()+`<p>2/3 · Kaptanını seç (5 süperstar):</p><div class="drGrid">${D.kapS.map((p,i)=>kart(p,'draftKap('+i+')')).join('')}</div>`);};
+window.draftKap=function(i){const p=D.kapS[i];D.kap=p;const s=DIZ_DR[D.diz].findIndex((m,j)=>m===p.mv&&!D.x[j]);D.x[s>=0?s:DIZ_DR[D.diz].indexOf('OS')]=p;sonraki();};
+function sonraki(){const s=D.x.findIndex(v=>!v);if(s<0){hazir();return;}D.slot=s;const mv=DIZ_DR[D.diz][s];const al=new Set(D.x.filter(Boolean).map(p=>p.id));D.sec=sec(havuz(),5,p=>p.mv===mv&&!al.has(p.id));
+ pano(saha()+`<p>3/3 · ${s+1}. kart — ${MV_AD[mv]} seç (5 aday):</p><div class="drGrid">${D.sec.map((p,i)=>kart(p,'draftSec('+i+')')).join('')}</div>`);}
+window.draftSec=function(i){D.x[D.slot]=D.sec[i];sonraki();};
+const TUR=['ÇEYREK FİNAL','YARI FİNAL','FİNAL','ŞAMPİYONLUK MAÇI'];
+function hazir(){D.slot=-1;const g=guc();if(!D.rak){const A=ALL.filter(t=>t.rt&&LEAGUES.some(l=>l.id===t.lig&&KADEME(l.id)===1));const pick=hd=>{const L=A.filter(t=>Math.abs(t.rt-hd)<=3);return L[(Math.random()*L.length)|0]||A[(Math.random()*A.length)|0];};D.rak=[pick(g-6),pick(g-2),pick(g+1),pick(g+4)];}
+ const rek=+(localStorage.getItem('pl_draft_rekor')||0);
+ pano(saha()+`<div class="drSeri">${D.rak.map((r,i)=>`<div class="${i<D.mac?'ok':i===D.mac?'akt':''}">${i<D.mac?'✅':i===D.mac?'▶':'·'} ${TUR[i]} — ${r.ad} (${r.rt})</div>`).join('')}</div><p style="font-size:11px;opacity:.8">4 maçı üst üste kazan, Draft şampiyonu ol. Kaybedersen seri biter. 🏆 Rekorun: ${rek} galibiyet</p><button class="drBtn" onclick="draftOyna()">⚽ ${TUR[D.mac]} OYNA</button>`);}
+window.draftOyna=function(){const ben=Object.assign({},ALL.find(t=>t.lig==='DIG')||ALL[0]);const kaynak=ALL[D.kap._ti]||ALL[0];Object.assign(ben,{ad:'Draft XI',kod:'DRF',c1:'#14142b',c2:'#ffd23f',rt:guc(),i:kaynak.i,lig:kaynak.lig});
+ const rak=D.rak[D.mac];draftKapat();const XI=D.x.map(p=>Object.assign({},p,{g:Math.min(99,p.g+Math.round(uyum()/34))}));
+ macOyna(ben,rak,(s,pen)=>{if(!s){ekran('ana');return;}let kaz=s[0]>s[1];if(s[0]===s[1]&&pen)kaz=pen[0]>pen[1];if(s[0]===s[1]&&!pen)kaz=false;
+  if(kaz){D.mac++;const rek=+(localStorage.getItem('pl_draft_rekor')||0);if(D.mac>rek)localStorage.setItem('pl_draft_rekor',D.mac);}
+  ekran('ana');if(kaz&&D.mac>=4){pano(saha()+`<h2 style="color:#ffd23f">🏆 DRAFT ŞAMPİYONU!</h2><p>4/4 galibiyet. Tebrikler!</p><button class="drBtn" onclick="draftBasla()">↻ Yeni Draft</button>`);try{kupaToreni&&0;}catch(e){}}
+  else if(kaz)hazir();else pano(saha()+`<h2 style="color:#ff6b6b">Seri bitti</h2><p>${D.mac} galibiyet aldın.</p><button class="drBtn" onclick="draftBasla()">↻ Yeni Draft</button>`);},{kadro:[XI,null],eleme:{}});};
+const st=document.createElement('style');st.textContent='#drPanel{position:fixed;inset:0;z-index:99990;background:rgba(8,6,20,.92);display:flex;align-items:center;justify-content:center;color:#f2ecff;font-family:monospace}#drPanel .drIc{background:#1a1030;border:2px solid #c9a54a;border-radius:12px;padding:14px;width:min(860px,96vw);max-height:94vh;overflow:auto;text-align:center}.drBas{font-weight:700;color:#ffd23f;margin-bottom:8px;text-align:left}.drGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}.drK{background:linear-gradient(160deg,#c9a54a,#7a5a1a);color:#1a1030;border:2px solid #ffe08a;border-radius:10px;padding:10px 6px;cursor:pointer;font-family:monospace}.drK:hover{transform:translateY(-2px)}.drSaha{display:grid;grid-template-columns:repeat(6,1fr);gap:4px;background:#1e6b34;border-radius:8px;padding:6px}.drSl{background:rgba(0,0,0,.35);border-radius:6px;padding:4px;font-size:10px;min-height:28px}.drSl.akt{outline:2px solid #ffd23f}.drSeri div{padding:4px;border-bottom:1px solid #332a55;text-align:left}.drSeri .ok{color:#7ee08a}.drSeri .akt{color:#ffd23f;font-weight:700}.drBtn{margin-top:8px;padding:10px 22px;border:0;border-radius:10px;background:#ff4fa3;color:#fff;font-weight:700;cursor:pointer;font-family:monospace}';document.head.appendChild(st);
+})();</script>
+<script id="kisModul">window.KIS_OYUN="pixellig";
+/* ❄️ KIŞ TEMASI + ☃️ KAR TOPU ATMACA (Catanadev ortak modül) */
+(function(){
+  if(window.KIS)return;
+  var LS='cd_kis_tema',LSB='cd_kartopu_rekor_'+(window.KIS_OYUN||'oyun');
+  function oku(k,v){try{var x=localStorage.getItem(k);return x==null?v:x;}catch(e){return v;}}
+  function yaz(k,v){try{localStorage.setItem(k,v);}catch(e){}}
+  var ay=new Date().getMonth();
+  function acikMi(){var m=oku(LS,'oto');return m==='acik'||(m==='oto'&&(ay===11||ay<=1));}
+  // --- kar yağışı katmanı ---
+  var cv,cx,par=[],raf=0;
+  function boyut(){if(!cv)return;cv.width=innerWidth;cv.height=innerHeight;}
+  function karBaslat(){
+    if(cv)return;
+    cv=document.createElement('canvas');cv.id='kisKar';
+    cv.style.cssText='position:fixed;inset:0;pointer-events:none;z-index:2147483000';
+    document.body.appendChild(cv);cx=cv.getContext('2d');boyut();addEventListener('resize',boyut);
+    var n=Math.min(140,Math.round(innerWidth*innerHeight/14000));par=[];
+    for(var i=0;i<n;i++)par.push({x:Math.random()*innerWidth,y:Math.random()*innerHeight,r:1+Math.random()*2.6,v:.4+Math.random()*1.1,s:Math.random()*6});
+    document.documentElement.classList.add('kis-tema');
+    (function d(){raf=requestAnimationFrame(d);cx.clearRect(0,0,cv.width,cv.height);var _oy=document.getElementById('oyun');if(_oy&&_oy.style.display&&_oy.style.display!=='none')return;cx.fillStyle='rgba(255,255,255,.85)';
+      for(var i=0;i<par.length;i++){var p=par[i];p.y+=p.v;p.s+=.02;p.x+=Math.sin(p.s)*.5;if(p.y>cv.height+4){p.y=-4;p.x=Math.random()*cv.width;}
+        cx.beginPath();cx.arc(p.x,p.y,p.r,0,6.283);cx.fill();}
+      // zeminde birikmiş kar
+      cx.fillStyle='rgba(255,255,255,.9)';cx.beginPath();cx.moveTo(0,cv.height);
+      for(var x=0;x<=cv.width;x+=24)cx.lineTo(x,cv.height-6-Math.sin(x*.05)*3);
+      cx.lineTo(cv.width,cv.height);cx.fill();})();
+  }
+  function karDurdur(){cancelAnimationFrame(raf);if(cv){cv.remove();cv=null;}document.documentElement.classList.remove('kis-tema');}
+  var st=document.createElement('style');
+  st.textContent='.kis-tema body{background-image:linear-gradient(180deg,rgba(150,200,255,.10),rgba(255,255,255,0) 40%)!important}'+
+   '#kisPanel{position:fixed;inset:0;z-index:2147483100;background:rgba(4,12,28,.88);display:flex;align-items:center;justify-content:center;font-family:system-ui,sans-serif}'+
+   '#kisPanel .k{background:#0d2340;border:2px solid #9fd4ff;border-radius:14px;padding:12px;color:#eaf6ff;text-align:center;max-width:96vw}'+
+   '#kisPanel canvas{display:block;border-radius:10px;touch-action:none;cursor:crosshair;max-width:92vw;height:auto}'+
+   '#kisPanel button{margin:8px 4px 0;padding:8px 16px;border-radius:9px;border:0;font-weight:700;cursor:pointer;background:#4fb3ff;color:#04203a}'+
+   '#kisPanel .ust{display:flex;justify-content:space-between;gap:10px;font-weight:700;margin-bottom:6px}';
+  document.head.appendChild(st);
+  // --- ☃️ kar topu atmaca mini oyunu ---
+  function oyun(){
+    var w=Math.min(720,innerWidth-40),h=Math.round(w*0.6);
+    var P=document.createElement('div');P.id='kisPanel';
+    P.innerHTML='<div class="k"><div class="ust"><span>☃️ KAR TOPU ATMACA</span><span id="kpS">Puan 0</span><span id="kpT">30</span><span>🏆 <b id="kpR">'+oku(LSB,0)+'</b></span></div><canvas width="'+w+'" height="'+h+'"></canvas><div style="font-size:12px;opacity:.8;margin-top:6px">Kardan adamlara ve penguenlere tıkla/dokun · altın hediye kutusu +5 · kediye atma −3</div><button id="kpY">↻ Yeniden</button><button id="kpK">✕ Kapat</button></div>';
+    document.body.appendChild(P);
+    var c=P.querySelector('canvas'),g=c.getContext('2d'),puan=0,sure=30,son=0,H=[],T=[],F=[],bitti=false,id=0,t0=performance.now();
+    var sx=w/2,sy=h-10;
+    function hedefEkle(){var tip=Math.random();var t=tip<.12?'kedi':tip<.22?'hediye':tip<.6?'adam':'peng';
+      var y=h*0.35+Math.random()*h*0.4,dir=Math.random()<.5?1:-1;H.push({t:t,x:dir>0?-30:w+30,y:y,v:dir*(1.2+Math.random()*1.6+puan*.02),r:t==='hediye'?13:18,ol:0});}
+    function ciz(){
+      var gr=g.createLinearGradient(0,0,0,h);gr.addColorStop(0,'#123a66');gr.addColorStop(1,'#5f8fc0');g.fillStyle=gr;g.fillRect(0,0,w,h);
+      g.fillStyle='#eaf6ff';g.beginPath();g.moveTo(0,h*.78);for(var x=0;x<=w;x+=20)g.lineTo(x,h*.78-Math.sin(x*.02)*10);g.lineTo(w,h);g.lineTo(0,h);g.fill();
+      g.fillStyle='rgba(255,255,255,.8)';for(var i=0;i<40;i++){var k=(i*97+performance.now()*.03*(1+i%3))%h;g.fillRect((i*53)%w,k,2,2);}
+      H.forEach(function(o){g.save();g.translate(o.x,o.y);if(o.ol)g.globalAlpha=Math.max(0,1-o.ol/15);
+        if(o.t==='adam'){g.fillStyle='#fff';g.beginPath();g.arc(0,8,14,0,6.3);g.arc(0,-10,10,0,6.3);g.fill();g.fillStyle='#111';g.fillRect(-4,-13,2,2);g.fillRect(3,-13,2,2);g.fillStyle='#ff8a1a';g.fillRect(-1,-9,7,2);g.fillStyle='#c8102e';g.fillRect(-9,-2,18,3);g.fillStyle='#222';g.fillRect(-8,-22,16,4);g.fillRect(-5,-30,10,8);}
+        else if(o.t==='peng'){g.fillStyle='#111';g.beginPath();g.ellipse(0,0,12,17,0,0,6.3);g.fill();g.fillStyle='#fff';g.beginPath();g.ellipse(0,3,7,12,0,0,6.3);g.fill();g.fillStyle='#ffb000';g.fillRect(-2,-8,5,3);g.fillRect(-7,15,5,3);g.fillRect(3,15,5,3);}
+        else if(o.t==='hediye'){g.fillStyle='#ffd23f';g.fillRect(-11,-11,22,22);g.fillStyle='#c8102e';g.fillRect(-2,-11,4,22);g.fillRect(-11,-2,22,4);}
+        else{g.fillStyle='#e0a050';g.beginPath();g.arc(0,4,12,0,6.3);g.fill();g.beginPath();g.moveTo(-10,-4);g.lineTo(-7,-14);g.lineTo(-3,-6);g.moveTo(10,-4);g.lineTo(7,-14);g.lineTo(3,-6);g.fill();g.fillStyle='#111';g.fillRect(-5,0,2,2);g.fillRect(4,0,2,2);}
+        g.restore();});
+      T.forEach(function(b){g.fillStyle='#fff';g.beginPath();g.arc(b.x,b.y,5*(1-b.p*.4),0,6.3);g.fill();g.strokeStyle='#9fc9ee';g.stroke();});
+      F.forEach(function(f){g.fillStyle=f.c;g.font='bold 16px system-ui';g.fillText(f.s,f.x,f.y-f.t);});
+      g.fillStyle='#fff';g.beginPath();g.arc(sx,sy,7,0,6.3);g.fill();
+      if(bitti){g.fillStyle='rgba(0,0,0,.55)';g.fillRect(0,0,w,h);g.fillStyle='#fff';g.font='bold 28px system-ui';g.textAlign='center';g.fillText('Süre bitti! Puan: '+puan,w/2,h/2);g.textAlign='left';}
+    }
+    function adim(now){if(!document.body.contains(P))return;requestAnimationFrame(adim);
+      if(!bitti){sure=Math.max(0,30-Math.floor((now-t0)/1000));P.querySelector('#kpT').textContent='⏱ '+sure;if(sure<=0){bitti=true;if(puan>+oku(LSB,0)){yaz(LSB,puan);P.querySelector('#kpR').textContent=puan;}}
+        if(now-son>Math.max(380,900-puan*12)){son=now;hedefEkle();}}
+      H.forEach(function(o){if(o.ol)o.ol++;else o.x+=o.v;});H=H.filter(function(o){return o.ol<15&&o.x>-60&&o.x<w+60;});
+      T.forEach(function(b){b.p+=0.08;b.x=b.x0+(b.tx-b.x0)*b.p;b.y=b.y0+(b.ty-b.y0)*b.p-Math.sin(b.p*Math.PI)*40;
+        if(b.p>=1){b.bit=1;H.forEach(function(o){if(!o.ol&&Math.hypot(o.x-b.tx,o.y-b.ty)<o.r+8){o.ol=1;var d=o.t==='hediye'?5:o.t==='kedi'?-3:1;puan=Math.max(0,puan+d);F.push({x:o.x,y:o.y,t:0,s:(d>0?'+':'')+d,c:d>0?'#ffd23f':'#ff6b6b'});}});}});
+      T=T.filter(function(b){return !b.bit;});F.forEach(function(f){f.t++;});F=F.filter(function(f){return f.t<30;});
+      P.querySelector('#kpS').textContent='Puan '+puan;ciz();}
+    c.addEventListener('pointerdown',function(e){if(bitti)return;var r=c.getBoundingClientRect(),x=(e.clientX-r.left)*w/r.width,y=(e.clientY-r.top)*h/r.height;T.push({x0:sx,y0:sy,tx:x,ty:y,p:0,x:sx,y:sy});});
+    P.querySelector('#kpK').onclick=function(){P.remove();};
+    P.querySelector('#kpY').onclick=function(){P.remove();oyun();};
+    requestAnimationFrame(adim);
+  }
+  window.KIS={acikMi:acikMi,ac:function(){yaz(LS,'acik');karBaslat();},kapat:function(){yaz(LS,'kapali');karDurdur();},
+    degistir:function(){if(cv){this.kapat();return false;}this.ac();return true;},karTopu:oyun};
+  function basla(){if(acikMi())karBaslat();}
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',basla);else basla();
+})();
+</script>
 </body></html>
