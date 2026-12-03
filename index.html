@@ -1957,7 +1957,7 @@ const TAR_SLOGAN={"TR": ["Akıl ve Ruh ile", "Bir His, Bir Sevda", "Mazinde Bir 
 function cizTaraftarSlogan(){G._slR=[];const U=k=>{try{return ULK((G.T[k].t||{}).lig||'');}catch(e){return '';}};const once=G.faz==='toren'||G.faz==='isinma';const dk=(G.kare/3600)|0;if(!once&&dk%2)return;
  const k=((G.kare/1800)|0)%2,u=U(k),L=(TAR_SLOGAN[u]||[]).concat(TAR_SLOGAN._),seed=((G.T[k].t&&G.T[k].t.kod)||'').split('').reduce((a,c)=>a+c.charCodeAt(0),0);
  cx.font='5px monospace';const t=L[(seed+dk*3)%L.length].toLocaleUpperCase('tr'),w=cx.measureText(t).width+8,c1=G.T[k].c1||'#c8102e',c2=G.T[k].c2||'#ffffff';
- [MT-28,MB+11].forEach((y,r)=>{if(y<0)return;const x=Math.max(4,Math.min(W-w-4,r?W/2+22-w:W/2-w/2)),sw=((G.kare>>3)+r)%2;G._slR.push([x-3,x+w+3,r]);
+ [MT-28,MB+11].forEach((y,r)=>{if(y<0)return;const x=Math.max(4,Math.min(W-w-4,r?Math.min(W*.28-w/2,W/2-40-w):W/2-w/2)),sw=((G.kare>>3)+r)%2;G._slR.push([x-3,x+w+3,r]);
   cx.fillStyle=c1;cx.fillRect(x,y+sw,w,8);cx.fillStyle=c2;cx.fillRect(x,y+7+sw,w,1);cx.fillStyle=c2===c1?'#fff':c2;cx.fillText(t,x+4,y+1+sw);cx.fillStyle='#f1c27d';cx.fillRect(x-1,y+3+sw,1,3);cx.fillRect(x+w,y+3+sw,1,3);});}
 function cizTaraftarBayrak(){if(!G||GRAFIK<0)return;const U=k=>{try{return ULK((G.T[k].t||{}).lig||'');}catch(e){return '';}};const u0=U(0),u1=U(1);
  const tip=k=>{const u=U(k);if(u==='TR')return ['fil','dt'];if(u==='UKR')return ['ua'];if(['KKTC','RUS'].includes(u))return ['fil'];if(['TR','KKTC','RUS'].includes(u0))return ['fil'];if(u0==='UKR')return ['ua'];return null;};
@@ -1996,7 +1996,7 @@ const TOP_DESEN={UPLT:{ad:'Bozkır Yıldız Topu',s:'panel',r:['#1d6fe0','#ffd23
  NED:{ad:'Lale Halka',s:'halka',r:['#ff6a00','#0a3d91','#ff6a00']},POR:{ad:'Luso Damla 26',s:'damla',r:['#1d4f9a','#3fd0e8','#e8e83a','#3fd97a']},BEL:{ad:'Flaman Şevron 26',s:'sevron',r:['#1b2440','#ff3b2a','#c9ccd3']},
  SCO:{ad:'Tartan Kuzey',s:'kapsul',r:['#002b7f','#7fd0ff','#e1002a']},UCL:{ad:'Yıldız Gecesi 26',s:'yildizli',r:['#1c2440','#ff2d8a','#2ee6a0'],taban:'#c9d8ee'},UEL:{ad:'Kıta Alevi 26',s:'capraz',r:['#16161a','#ff3b14','#ff9a1a']},
  UECL:{ad:'Umut Işığı 26',s:'capraz',r:['#1a1a1e','#2ee66b','#e04bd6']},BAYRAK:{ad:'Bayrak Dalgası 26',s:'panel',r:['#1f4fd8','#e8322b','#0b1a4a']},DBAYRAK:{ad:'Doğu Bayrak Dalgası 26',s:'panel',r:['#1e8a44','#16161a','#d4af37']},MILLI:{ad:'Ulus Kupası',s:'yildiz',r:['#c9a227','#1a1a1a','#ffffff']},GENEL:{ad:'Piksel Klasik',s:'klasik',r:['#111111','#111111','#555555']}};
-TOP_DESEN.HKG=TOP_DESEN.HKLT;TOP_DESEN.KSA={ad:'Çöl Pro Topu',s:'halka',r:['#9b7fd6','#111111','#ffffff'],taban:'#ffffff'};TOP_DESEN.JPN={ad:'Sakura Kotohogi Topu',s:'akis',r:['#e8401a','#111111','#c8a165'],taban:'#ffffff'};TOP_DESEN.KOR={ad:'Kaplan Ligi Topu',s:'sivri',r:['#e6328c','#111111','#f28c1a'],taban:'#ffffff'};function topDesen(){const t=G&&G.tema;let u=null;try{u=ULK(t);}catch(e){}return TOP_DESEN[t]||TOP_DESEN[u]||TOP_DESEN.GENEL;}
+TOP_DESEN.HKG=TOP_DESEN.HKLT;TOP_DESEN.KSA={ad:'Çöl Pro Topu',s:'halka',r:['#9b7fd6','#111111','#ffffff'],taban:'#ffffff'};TOP_DESEN.JPN={ad:'Sakura Kotohogi Topu',s:'akis',r:['#e8401a','#111111','#c8a165'],taban:'#ffffff'};TOP_DESEN.KOR={ad:'Kaplan Ligi Topu',s:'sivri',r:['#e6328c','#111111','#f28c1a'],taban:'#ffffff'};function topDesen(){try{if(window._draftTop||(window._krAktif&&(KRY()||{}).draft))return TOP_DESEN.DRAFT||TOP_DESEN.GENEL;}catch(e){}const t=G&&G.tema;let u=null;try{u=ULK(t);}catch(e){}return TOP_DESEN[t]||TOP_DESEN[u]||TOP_DESEN.GENEL;}
 function topPiksel(x,y,don,D,sc){const S=TOP_SEKIL[D.s]||TOP_SEKIL.klasik,R=D.r,bz=D.taban?'#f4f4f4':'#ffffff';sc=sc||1;
  for(let j=0;j<5;j++)for(let i=0;i<5;i++){let a=i,b=j;if(don===1){a=4-j;b=i;}else if(don===2){a=4-i;b=4-j;}else if(don===3){a=j;b=4-i;}const ch=S[b][a];if(ch===' ')continue;
   cx.fillStyle=ch==='w'?(D.taban&&D.s==='yildizli'?bz:'#ffffff'):R[+ch]||'#fff';cx.fillRect(x+(i-2)*sc,y+(j-2)*sc,sc,sc);}}
@@ -6612,6 +6612,7 @@ Object.entries(C).forEach(([u,c])=>{const ad=(LIG_ON[u]||ULKE_AD[u]||u).toLocale
 <script id="draftModul">/* ⚽ HIZLI MAÇ DRAFT — FIFA/FC Draft mantığı: 5 dizilişten biri, 5 süperstardan kaptan, her mevki için 5 rastgele kart, uyum, 4 maçlık eleme serisi */
 (function(){
 const MV_AD={KL:'Kaleci',DF:'Defans',OS:'Orta Saha',FV:'Forvet'};
+try{TOP_DESEN.DRAFT={ad:'Draft Altın 26',s:'yildizli',r:['#c9a54a','#14142b','#ffd23f'],taban:'#fff6dc'};}catch(e){}
 const DIZ_DR={'4-4-2':['KL','DF','DF','DF','DF','OS','OS','OS','OS','FV','FV'],'4-3-3':['KL','DF','DF','DF','DF','OS','OS','OS','FV','FV','FV'],'3-5-2':['KL','DF','DF','DF','OS','OS','OS','OS','OS','FV','FV'],'4-5-1':['KL','DF','DF','DF','DF','OS','OS','OS','OS','OS','FV'],'5-3-2':['KL','DF','DF','DF','DF','DF','OS','OS','OS','FV','FV'],'4-2-4':['KL','DF','DF','DF','DF','OS','OS','FV','FV','FV','FV']};
 let D=null;
 function havuz(){if(window._drHav)return window._drHav;const ust=LEAGUES.filter(l=>KADEME(l.id)===1).flatMap(l=>l.t);const P=[];ust.forEach(x=>{const i=typeof x==='object'?x.i:x;try{bazKadro(i).forEach(p=>{if(p.g>=66)P.push(Object.assign({},p,{_ti:i}));});}catch(e){}});window._drHav=P;return P;}
@@ -6642,9 +6643,9 @@ const TUR=['ÇEYREK FİNAL','YARI FİNAL','FİNAL','ŞAMPİYONLUK MAÇI'];
 function hazir(){D.slot=-1;const g=guc();if(!D.rak){const A=ALL.filter(t=>t.rt&&LEAGUES.some(l=>l.id===t.lig&&KADEME(l.id)===1));const pick=hd=>{const L=A.filter(t=>Math.abs(t.rt-hd)<=3);return L[(Math.random()*L.length)|0]||A[(Math.random()*A.length)|0];};D.rak=[pick(g-6),pick(g-2),pick(g+1),pick(g+4)];}
  const rek=+(localStorage.getItem('pl_draft_rekor')||0);
  pano(saha()+`<div class="drSeri">${D.rak.map((r,i)=>`<div class="${i<D.mac?'ok':i===D.mac?'akt':''}">${i<D.mac?'✅':i===D.mac?'▶':'·'} ${TUR[i]} — ${r.ad} (${r.rt})</div>`).join('')}</div><p style="font-size:11px;opacity:.8">4 maçı üst üste kazan, Draft şampiyonu ol. Kaybedersen seri biter. 🏆 Rekorun: ${rek} galibiyet</p><button class="drBtn" onclick="draftOyna()">⚽ ${TUR[D.mac]} OYNA</button>`);}
-window.draftOyna=function(){const ben=Object.assign({},ALL.find(t=>t.lig==='DIG')||ALL[0]);const kaynak=ALL[D.kap._ti]||ALL[0];Object.assign(ben,{ad:'Draft XI',kod:'DRF',c1:'#14142b',c2:'#ffd23f',rt:guc(),i:kaynak.i,lig:kaynak.lig});
+window.draftOyna=function(){window._draftTop=1;const ben=Object.assign({},ALL.find(t=>t.lig==='DIG')||ALL[0]);const kaynak=ALL[D.kap._ti]||ALL[0];Object.assign(ben,{ad:'Draft XI',kod:'DRF',c1:'#14142b',c2:'#ffd23f',rt:guc(),i:kaynak.i,lig:kaynak.lig});
  const rak=D.rak[D.mac];draftKapat();const XI=D.x.map(p=>Object.assign({},p,{g:Math.min(99,p.g+Math.round(uyum()/34))}));
- macOyna(ben,rak,(s,pen)=>{if(!s){ekran('ana');return;}let kaz=s[0]>s[1];if(s[0]===s[1]&&pen)kaz=pen[0]>pen[1];if(s[0]===s[1]&&!pen)kaz=false;
+ macOyna(ben,rak,(s,pen)=>{window._draftTop=0;if(!s){ekran('ana');return;}let kaz=s[0]>s[1];if(s[0]===s[1]&&pen)kaz=pen[0]>pen[1];if(s[0]===s[1]&&!pen)kaz=false;
   if(kaz){D.mac++;const rek=+(localStorage.getItem('pl_draft_rekor')||0);if(D.mac>rek)localStorage.setItem('pl_draft_rekor',D.mac);}
   ekran('ana');if(kaz&&D.mac>=4){pano(saha()+`<h2 style="color:#ffd23f">🏆 DRAFT ŞAMPİYONU!</h2><p>4/4 galibiyet. Tebrikler!</p><button class="drBtn" onclick="draftBasla()">↻ Yeni Draft</button>`);try{kupaToreni&&0;}catch(e){}}
   else if(kaz)hazir();else pano(saha()+`<h2 style="color:#ff6b6b">Seri bitti</h2><p>${D.mac} galibiyet aldın.</p><button class="drBtn" onclick="draftBasla()">↻ Yeni Draft</button>`);},{kadro:[XI,null],eleme:{}});};
