@@ -2579,7 +2579,7 @@ function guncelle(){if(G.faz==='ozet'){ozetAdim();return;}
     if(!temiz){p.kayK=true;G._dp=dp;faulVer(p,sh,arkadan);return;}
     
     t.sahip=null;t.vx=(p.dx||rnd(-1,1))*2.2+rnd(-.5,.5);t.vy=(p.dy||rnd(-1,1))*2.2+rnd(-.5,.5);t.son=p.k;sh.cool=30;sh.sers=6;sh.vx*=.3;sh.vy*=.3;p.mp=(p.mp||0)+.4;return;}
-   const sans=(p.kay>0?.35:presci?.06:.035)*(p.rt/sh.rt);
+   const sans=(p.kay>0?.35:presci?.06:(sh.k===G.human&&p.k!==G.human&&!G.iki?(.07+ZORLUK*.015)*(IN.kos?1.6:1):.035))*(p.rt/sh.rt);
    if(Math.random()<sans){
     const arkadan=(p.dx*sh.dx+p.dy*sh.dy)>.45;const fp=(p.kay>0?(arkadan?.7:.3):(arkadan?.1:.03))*(p.k===G.human?1:.15);
     if(dp<=5&&Math.random()<fp){p.kayK=p.kay>0;G._dp=dp;faulVer(p,sh,arkadan);return;}
@@ -2641,7 +2641,7 @@ function ai(p,set){
   // yavaş ve yakın serbest topa çık
   if(t.sahip&&t.sahip.k!==k&&!G.restart){const sh=t.sahip,dg=Math.hypot(sh.x-kendiKale(k),sh.y-H/2);
    if(dg<75){const onunde=G.P.some(q=>q.k===k&&q.rol!=='GK'&&Math.hypot(q.x-kendiKale(k),q.y-H/2)<dg-6&&Math.abs(q.y-sh.y)<22);
-    if(!onunde){if(p.cikis==null)p.cikis=Math.random()<.45;// her kaleci her seferinde çıkmaz
+    if(!onunde){if(p.cikis==null)p.cikis=Math.random()<(sh.k===G.human&&!G.iki?.75:.45);// her kaleci her seferinde çıkmaz
      if(p.cikis){const d=Math.hypot(sh.x-p.x,sh.y-p.y),kk=kendiKale(k);if(d<8&&!(p.kayB>0)&&Math.random()<.18){p.dx=(sh.x-p.x)/(d||1);p.dy=(sh.y-p.y)/(d||1);p.kay=7;G.alt='';return;}const ux=kk-sh.x,uy=H/2-sh.y,ud=Math.hypot(ux,uy)||1,tx=sh.x+ux/ud*7,ty=sh.y+uy/ud*7;set((tx-p.x)*.9,(ty-p.y)*.9);return;}}}
   }else p.cikis=null;
   const yakin=!t.sahip&&Math.hypot(t.vx,t.vy)<2&&Math.hypot(t.x-p.x,t.y-p.y)<(Math.abs(t.x-gx)<60?40:18)&&Math.abs(t.x-gx)<60;
@@ -2654,7 +2654,7 @@ function ai(p,set){
  let en=null,ed=1e9;G.P.forEach(q=>{if(q.k!==k||q.rol==='GK'||q.disari>0||q.sedye||(q===ctrlKontrol()))return;const d=Math.hypot(q.x-t.x,q.y-t.y);if(d<ed){ed=d;en=q;}});
  if(!takimTopta&&en===p&&!(k===G.human)){{const sh=t.sahip;if(sh&&!(p.sari>=1)&&!(p.kayB>0)&&G.faz==='oyun'){const hz=Math.hypot(sh.vx||0,sh.vy||0),ileri=(sh.k?-1:1)*(sh.vx||0),arkada=(sh.k?p.x>sh.x:p.x<sh.x),onde=G.P.filter(q=>q.k===k&&q.rol!=='GK'&&(sh.k?q.x<sh.x:q.x>sh.x)).length;if(hz>1.2&&ileri>.7&&arkada&&onde<=2&&Math.hypot(sh.x-p.x,sh.y-p.y)<9&&Math.random()<.025){const dd=Math.hypot(sh.x-p.x,sh.y-p.y)||1;p.dx=(sh.x-p.x)/dd;p.dy=(sh.y-p.y)/dd;p.kay=9;return;}}}if(t.sahip&&Math.hypot(t.x-p.x,t.y-p.y)<11&&!(p.kayB>0)&&((t.sahip.dx||0)*(p.x-t.sahip.x)+(t.sahip.dy||0)*(p.y-t.sahip.y))>3&&Math.random()<(p.sari>=1?.005:.02)){const dd=Math.hypot(t.x-p.x,t.y-p.y)||1;p.dx=(t.x-p.x)/dd;p.dy=(t.y-p.y)/dd;p.kay=9;return;}
   if(t.sahip){const sh=t.sahip,kk=kendiKale(k),dx=kk-sh.x,dy=H/2-sh.y,d=Math.hypot(dx,dy)||1,ds=Math.hypot(sh.x-p.x,sh.y-p.y);
-   if(ds<26){p._presT=(p._presT||0)+1;const geri=p._presT%90>65,j=geri?22:15;set(sh.x+dx/d*j+sh.vx*3-p.x,sh.y+dy/d*j+sh.vy*3-p.y);return;}else p._presT=0;}// jokey: kale tarafında dur, alanı kapat
+   if(ds<26){p._presT=(p._presT||0)+1;const insan=sh.k===G.human,geri=p._presT%90>(insan?80:65),j=geri?22:(insan?9:15);set(sh.x+dx/d*j+sh.vx*3-p.x,sh.y+dy/d*j+sh.vy*3-p.y);return;}else p._presT=0;}// jokey: kale tarafında dur, alanı kapat
   set(t.x+t.vx*6-p.x,t.y+t.vy*6-p.y);return;}
  if(!takimTopta&&(p.rol!=='FW'||(k!==G.human&&t.sahip))){// kademe: ikinci en yakın, top ile kale arasını kapatır (AI: ikinci baskıcı + pas yolları)
   let en2=null,e2=1e9;G.P.forEach(q=>{if(q.k!==k||q.rol==='GK'||q===en||q===ctrlKontrol())return;const d=Math.hypot(q.x-t.x,q.y-t.y);if(d<e2){e2=d;en2=q;}});
