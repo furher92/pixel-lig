@@ -603,12 +603,17 @@ function sahaCiz(){
  else{// tribün derinliği kapasiteye göre: küçük statta dış halka boş (beton/çevre)
   const dis=Math.max(MT-14,ML-14),pistB=ST.pist?3:0,bant=Math.max(3,Math.round((dis-pistB)*clamp(ST.kap/40000,.5,1)));
   const koltuk=stadKoyu(EV&&EV.c1||'#555555',.42),koltuk2=stadKoyu(EV&&EV.c2||'#777777',.35);
-  const ic=(x,y)=>y>MT-14&&y<MB+14&&x>ML-14&&x<MR+14,derin=(x,y)=>Math.min(x-(ML-14)<0?(ML-14)-x:Infinity,y-(MT-14)<0?(MT-14)-y:Infinity,x-(MR+14)>=0?x-(MR+14):Infinity,y-(MB+14)>=0?y-(MB+14):Infinity);
+  const ic=(x,y)=>y>MT-14&&y<MB+14&&x>ML-14&&x<MR+14,derin0=(x,y)=>Math.min(x-(ML-14)<0?(ML-14)-x:Infinity,y-(MT-14)<0?(MT-14)-y:Infinity,x-(MR+14)>=0?x-(MR+14):Infinity,y-(MB+14)>=0?y-(MB+14):Infinity);
+  let _s0=0;for(const ch of String(ST.ad||''))_s0=(_s0*31+ch.charCodeAt(0))>>>0;const _tip=ST.pist?'pist':['kase','dort','atnali','ikikat','kase','dort'][_s0%6];
+  const _cy=(MT+MB)/2,_R=(MB-MT+28)/2,_xl=ML-14+_R,_xr=MR+14-_R;
+  const derin=(x,y)=>{const dx=Math.max(ML-14-x,0,x-(MR+14)),dy=Math.max(MT-14-y,0,y-(MB+14));
+   if(_tip==='pist'||(_tip==='atnali'&&x>W/2)){const cx2=x<_xl?_xl:x>_xr?_xr:x;const d=Math.hypot(x-cx2,y-_cy)-_R;return d<0?-1:d;}
+   if(dx>0&&dy>0&&(_tip==='kase'||_tip==='ikikat'))return Math.hypot(dx,dy);return derin0(x,y);};
   g.fillStyle='#1b1f27';g.fillRect(0,0,W,H);
   /* stad tasarım tipi (gerçek stad tipleri: kase/bowl, 4 ayrı tribün + açık köşe, at nalı, iki katlı, pistli) */
   let _sh=0;for(const ch of String(ST.ad||''))_sh=(_sh*31+ch.charCodeAt(0))>>>0;const TIP=ST.pist?'pist':['kase','dort','atnali','ikikat','kase','dort'][_sh%6];ST.tip=TIP;const KDES=(_sh>>5)%4;/* koltuk deseni: düz, sıra şeritli, dama, karışık */
   const kose=(x,y)=>(x<ML-14||x>=MR+14)&&(y<MT-14||y>=MB+14);
-  for(let y=0;y<H;y+=3)for(let x=0;x<W;x+=3){if(ic(x,y))continue;const d=derin(x,y);if(d<pistB)continue;if(d>bant+pistB)continue;
+  for(let y=0;y<H;y+=3)for(let x=0;x<W;x+=3){if(ic(x,y))continue;const d=derin(x,y);if(d<0){g.fillStyle=_tip==='pist'?(((x+y)>>1)%5?'#a8473a':'#b4574a'):'#2a6130';g.fillRect(x,y,3,3);continue;}if(d<pistB)continue;if(d>bant+pistB)continue;
    if(TIP==='dort'&&kose(x,y)){g.fillStyle=((x+y)>>2)%2?'#3a3f4a':'#343944';g.fillRect(x,y,3,3);continue;}
    if(TIP==='atnali'&&x<ML-14&&y>=MT-14&&y<MB+14&&d>4){g.fillStyle=((x>>2)+(y>>2))%2?'#2f6b34':'#2a6130';g.fillRect(x,y,3,3);continue;}
    if(TIP==='ikikat'&&Math.abs(d-pistB-Math.round(bant*.5))<2){g.fillStyle='#0e1016';g.fillRect(x,y,3,3);continue;}
@@ -2089,7 +2094,10 @@ function rekStil(){if(!G)return REK_STIL.TR;const ev=G.T&&G.T[0]&&G.T[0].t,k=ev&
  if(k>=2&&!['UCL','UEL','UECL','MILLI'].includes(G.tema)){const ul=ULK(ev.lig);return {bg:['#e9e4d8','#2d5d8a','#7a2a2a','#2f6b3a','#d9a400'],fg:['#222','#fff','#fff','#fff','#222'],ad:REK_YEREL[ul==='TR'||ul==='KKTC'?'TR':ul==='RUS'?'RUS':'INT'],sabit:1};}
  {const _u=ev&&ev.lig?ULK(ev.lig):'TR';return REK_STIL[G.tema]||REK_STIL[_u]||(['TR','KKTC'].includes(_u)?REK_STIL.TR:_u==='RUS'?{bg:['#ffffff','#0039a6','#d52b1e'],fg:['#0039a6','#ffffff','#ffffff'],ad:REK_YEREL.RUS}:{bg:['#10204a','#ffffff','#e8b400'],fg:['#ffffff','#10204a','#10204a'],ad:['GLOBAL AIR','NOVA BANK','PIXEL TV','STARLINE','CATANADEV','ORBIT MOTORS']});}}
 function cizReklam(){if(G.derbi&&GRAFIK>0){for(let i=0;i<14;i++){const x=ML+20+i*((MR-ML-40)/13),y=MT-24-(i%3)*5,f=(G.kare+i*17)%40;cx.fillStyle=f<20?'#ff2a00':'#ffb000';cx.fillRect(Math.round(x),y,2,2);cx.fillStyle='rgba(255,60,0,.18)';cx.fillRect(Math.round(x)-3,y-3,8,8);cx.fillStyle='rgba(200,200,210,.25)';cx.fillRect(Math.round(x)-1+Math.round(Math.sin((G.kare+i*9)*.05)*3),y-8-(f%10),4,4);}}if(GRAFIK===0&&G.kare%2)return;const y=MT-12,w=64,n=Math.ceil((MR-ML+40)/w),of=Math.floor(G.kare/420);cx.font='5px monospace';
- const RS=G._rs||(G._rs=rekStil()),O=RS.sabit?0:of;for(let i=0;i<n;i++){const x=ML-20+i*w,ad=RS.ad[(i+O)%RS.ad.length],j=(i+O)%RS.bg.length;cx.fillStyle=RS.bg[j];cx.fillRect(x,y,w-1,7);if(RS.yildiz&&GRAFIK>0){cx.fillStyle='rgba(159,212,255,.35)';cx.fillRect(x+3,y+3,1,1);cx.fillRect(x+w-6,y+2,1,1);}cx.fillStyle=(!RS.sabit&&G.kare%420<12)?'#fff':RS.fg[j%RS.fg.length];const tb=cx.textBaseline;cx.textBaseline='alphabetic';cx.fillText(ad,x+(w-cx.measureText(ad).width)/2,y+6);cx.textBaseline=tb;}ligPano(y);}
+ const RS=G._rs||(G._rs=rekStil()),O=RS.sabit?0:of;for(let i=0;i<n;i++){const x=ML-20+i*w,ad=RS.ad[(i+O)%RS.ad.length],j=(i+O)%RS.bg.length;cx.fillStyle=RS.bg[j];cx.fillRect(x,y,w-1,7);if(RS.yildiz&&GRAFIK>0){cx.fillStyle='rgba(159,212,255,.35)';cx.fillRect(x+3,y+3,1,1);cx.fillRect(x+w-6,y+2,1,1);}cx.fillStyle=(!RS.sabit&&G.kare%420<12)?'#fff':RS.fg[j%RS.fg.length];const tb=cx.textBaseline;cx.textBaseline='alphabetic';cx.fillText(ad,x+(w-cx.measureText(ad).width)/2,y+6);cx.textBaseline=tb;}ligPano(y);
+ /* kale arkası panoları (sol/sağ, dikey) */
+ {const h=40,m=Math.ceil((MB-MT+24)/h);for(const sx of [ML-13,MR+6])for(let i=0;i<m;i++){const yy=MT-12+i*h,hh=Math.min(h-1,MB+12-yy);if(hh<6)continue;const k=(i+O+(sx>W/2?3:0)),ad=RS.ad[k%RS.ad.length],j=k%RS.bg.length;cx.fillStyle=RS.bg[j];cx.fillRect(sx,yy,7,hh);cx.fillStyle='rgba(0,0,0,.25)';cx.fillRect(sx>W/2?sx:sx+6,yy,1,hh);
+  cx.save();cx.translate(sx+(sx>W/2?1:6),yy+hh/2);cx.rotate(sx>W/2?Math.PI/2:-Math.PI/2);cx.fillStyle=RS.fg[j%RS.fg.length];const tb=cx.textBaseline;cx.textBaseline='alphabetic';const tw=Math.min(hh-4,cx.measureText(ad).width);cx.fillText(ad,-tw/2,0,hh-4);cx.textBaseline=tb;cx.restore();}}}
 function ligPano(y){const tm=skbAl(),ad=serTema().ad,x0=W/2-34;cx.fillStyle=tm[0];cx.fillRect(x0,y,68,7);cx.fillStyle=tm[1];cx.fillRect(x0,y,68,1);cx.fillRect(x0,y+6,68,1);ligAmblem(x0+2,y,tm,7);cx.font='5px monospace';const tb=cx.textBaseline;cx.textBaseline='alphabetic';cx.fillStyle='#fff';const w=Math.min(54,cx.measureText(ad).width);cx.fillText(ad,x0+11+(54-w)/2,y+6,54);cx.textBaseline=tb;}
 // 📺 Yayıncı logoları (lisanssız, gerçek kanalların tarzından esinli renk/şekil) — sağ üst köşe, SES/II butonlarının yanında
 const YAYIN_STIL={'PİKSEL SPOR':{bg:'#4b1f86',fg:'#fff',ac:'#ffd23f',ik:'kavis'},'SKYLINE SPORTS':{bg:'#ffffff',fg:'#0a1f5c',ac:['#0072c9','#7a2fb5','#e4003b'],ik:'grad'},'ESTRELLA TV':{bg:'#00a3e0',fg:'#fff',ac:'#ffffff',ik:'yildiz'},
