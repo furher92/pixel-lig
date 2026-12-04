@@ -6164,14 +6164,14 @@ function ilk11Goster(){if(!G||!G.T||!G.P||$('ilk11'))return;const SK=SKB[G.tema]
 // 🚁 STAT MANZARASI (drone çekimi): maç öncesi stat ve şehir havadan — stat biçimi (oval/dikdörtgen/at nalı/pistli), çatı, şehir siluetinin ülkeye göre karakteri, saat ve hava maça göre; atlanabilir
 function statManzara(sonra){if(!G||!G.T||GRAFIK<=0){sonra&&sonra();return;}G.durdu=true;const ST=G.stad||{ad:'Stat',kap:20000},EV=G.T[0].t||{},u=(()=>{try{return ULK(EV.lig||'');}catch(e){return '';}})();
  let h=0;for(const ch of String(ST.ad||''))h=(h*31+ch.charCodeAt(0))>>>0;const TIP=ST.pist?'pist':['kase','dort','atnali','ikikat','kase','dort'][h%6],buyuk=(ST.kap||0)>=35000,cati=buyuk||ST.cati;
- const d=document.createElement('div');d.id='statMz';d.style.cssText='position:fixed;inset:0;z-index:9989;background:#000;cursor:pointer;display:flex;align-items:center;justify-content:center';
- const c=document.createElement('canvas');c.width=384;c.height=216;c.style.cssText='width:min(100vw,177.8vh);height:min(56.25vw,100vh);image-rendering:pixelated';d.appendChild(c);document.body.appendChild(d);
+ const d=document.createElement('div');d.id='statMz';d.style.cssText='position:fixed;inset:0;z-index:9989;background:#000;display:flex;align-items:center;justify-content:center';
+ const K=4,c=document.createElement('canvas');c.width=384*K;c.height=216*K;c.style.cssText='width:min(100vw,177.8vh);height:min(56.25vw,100vh)';d.appendChild(c);const atl=document.createElement('button');atl.textContent='ATLA ▶';atl.style.cssText='position:absolute;right:16px;top:16px;min-height:44px;padding:0 16px;background:rgba(0,0,0,.55);color:#fff;border:1px solid rgba(255,255,255,.3);font:12px monospace;cursor:pointer;z-index:2';d.appendChild(atl);document.body.appendChild(d);
  const g=c.getContext('2d'),vk=G.vakit||'aksam',kar=G.hava==='kar',yag=G.hava==='yagmur';let f=0,bitti=false;const SUR=230;
  const SKY={sabah:['#f7b7a3','#9cc3e6'],ogle:['#7fc0ff','#cfe9ff'],aksam:['#ff8a3d','#2b1f4a'],gece:['#0a0f2a','#1c2450']}[vk]||['#ff8a3d','#2b1f4a'];
  const R=(x0)=>{let r=(h^x0)>>>0;return ()=>{r=(r*1664525+1013904223)>>>0;return r/4294967296;};};
  const CTR={TR:'kule',RUS:'kubbe',KKTC:'deniz',ENG:'tugla',SCO:'tugla',NED:'yel',ITA:'kiremit',ESP:'kiremit',POR:'deniz',GER:'orman',FRA:'kiremit',BEL:'tugla',GRE:'deniz',USA:'kule',JPN:'kule',KOR:'kule',KSA:'kule',QAT:'kule',UAE:'kule'}[u]||'kiremit';
- const kapat=()=>{if(bitti)return;bitti=true;d.remove();if(G)G.durdu=false;sonra&&sonra();};d.onclick=kapat;
- (function kare(){if(bitti)return;f++;const z=1+f/SUR*.35,ox=192,oy=150;g.save();g.translate(ox,oy);g.scale(z,z);g.translate(-ox,-oy);
+ const kapat=()=>{if(bitti)return;bitti=true;d.remove();if(G)G.durdu=false;sonra&&sonra();};atl.onclick=e=>{e.stopPropagation();kapat();};
+ (function kare(){if(bitti)return;f++;g.setTransform(K,0,0,K,0,0);g.imageSmoothingEnabled=true;const z=1+f/SUR*.35,ox=192,oy=150;g.save();g.translate(ox,oy);g.scale(z,z);g.translate(-ox,-oy);
   const gr=g.createLinearGradient(0,0,0,80);gr.addColorStop(0,SKY[1]);gr.addColorStop(1,SKY[0]);g.fillStyle=gr;g.fillRect(-60,-40,520,130);
   if(vk==='aksam'||vk==='sabah'){g.fillStyle=vk==='aksam'?'#ffd27a':'#fff1d0';g.beginPath();g.arc(300,74,9,0,7);g.fill();}if(vk==='gece'){const r=R(7);for(let i=0;i<60;i++){g.fillStyle='#fff';g.fillRect(r()*384,r()*70,1,1);}}
   // uzak arazi
@@ -6214,7 +6214,7 @@ function statManzara(sonra){if(!G||!G.T||GRAFIK<=0){sonra&&sonra();return;}G.dur
   if(kar||yag){g.fillStyle=kar?'#fff':'rgba(200,220,255,.6)';for(let i=0;i<120;i++){const x=(i*41+f*(kar?.6:3))%444-30,y=(i*23+f*(kar?1:5))%240-20;g.fillRect(x,y,1,kar?1:3);}}
   g.restore();
   g.fillStyle='rgba(0,0,0,.55)';g.fillRect(0,196,384,20);g.font='bold 9px "Press Start 2P",monospace';g.fillStyle='#fff';g.textBaseline='middle';g.fillText((ST.ad||'').toLocaleUpperCase('tr'),8,206);g.font='6px monospace';g.fillStyle='#ffd23f';const kap=(ST.kap||0).toLocaleString('tr');const t2=(ULKE_AD&&ULKE_AD[u]?ULKE_AD[u]+' · ':'')+kap+' kişilik';g.fillText(t2,384-8-g.measureText(t2).width,206);
-  g.fillStyle='rgba(255,255,255,.6)';g.font='6px monospace';g.fillText('ATLA ▶',340,8);
+  
   if(f>SUR-20){g.fillStyle='#000';g.globalAlpha=(f-(SUR-20))/20;g.fillRect(0,0,384,216);g.globalAlpha=1;}
   if(f>=SUR){kapat();return;}requestAnimationFrame(kare);})();}
 // 📺 KITA KUPASI AÇILIŞ JENERİĞİ: yayın öncesi kısa jenerik — karanlık stat, yıldızlar logoda birleşir, kupa adı ve eşleşme; kendi bestemiz (koro benzeri akorlar), tıklayınca geçilir
