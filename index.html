@@ -593,6 +593,50 @@ function stadyum(t){if(!t||t.lig==='MİLLİ')return {ad:(t&&t.ad?t.ad:'Ulusal')+
  const cati=o?!!o[2]:(k===1&&kap>=30000&&h%3!==0);const pist=o?!!o[3]:(ULK(t.lig)==='ITA'&&h%3===0)||(k>=2&&h%5===0);
  const dol=clamp((k===1?.82:k===2?.55:.4)+(kap<15000?.12:0)+((h%7)-3)*.02,.25,.98);return {ad,kap,cati,pist,dol};}
 function stadKoyu(c,o){const r=hexRgb(c);return `rgb(${Math.round(r[0]*o)},${Math.round(r[1]*o)},${Math.round(r[2]*o)})`;}
+
+/* 🏟️ STAD DIŞ HALKASI — saha haritasının dışına (E px) gerçek stad şekli çizilir.
+   Tipler (gerçek stadlardan): kase (yuvarlak köşeli bowl), dort (4 ayrı tribün + açık köşe + ışık kuleleri),
+   atnali (U: bir uç açık), ikikat (iki kat + loca sırası), pist (olimpik oval, uçlar yarım daire). */
+const STAD_E=48;
+function stadDis(ic){const E=STAD_E,BW=W+2*E,BH=H+2*E;const c=document.createElement('canvas');c.width=BW;c.height=BH;c.E=E;const g=c.getContext('2d');
+ const ST=(G&&G.stad)||{ad:'x',kap:20000,dol:.6},EV=(G&&G.T&&G.T[0]&&G.T[0].t)||{},DP=(G&&G.T&&G.T[1]&&G.T[1].t)||{};
+ let h=0;for(const ch of String(ST.ad||''))h=(h*31+ch.charCodeAt(0))>>>0;const TIP=ST.pist?'pist':['kase','dort','atnali','ikikat','kase','dort'][h%6];
+ const zem=['#14161b','#191b20','#121a14','#1a1614'][(h>>4)%4];g.fillStyle=zem;g.fillRect(0,0,BW,BH);
+ if(GRAFIK>0){for(let i=0;i<260;i++){const x=(i*97+h)%BW,y=(i*53+(h>>3))%BH;g.fillStyle=i%7?'rgba(255,255,255,.035)':'rgba(255,214,120,.25)';g.fillRect(x,y,1,1);}}
+ const kal=Math.max(18,Math.round((E-8)*clamp(ST.kap/45000,.45,1)));
+ const c1=EV.c1||'#666',c2=EV.c2||'#999';const kt1=stadKoyu(c1,.55),kt2=stadKoyu(c2,.5),kt3=stadKoyu(c1,.38);
+ const KOL=['#e74c3c','#f1c40f','#ecf0f1','#3498db','#2ecc71','#e67e22','#9b59b6','#bdc3c7','#1abc9c'];const DPc=[DP.c1||'#ddd',DP.c2||'#888'];
+ const x0=E,y0=E,x1=E+W,y1=E+H,cy=E+H/2,R=H/2,xl=E+R,xr=E+W-R;
+ const mesafe=(x,y)=>{const dx=Math.max(x0-x,0,x-x1),dy=Math.max(y0-y,0,y-y1);
+  if(TIP==='pist'||(TIP==='atnali'&&x>BW/2)){const cx2=x<xl?xl:x>xr?xr:x;return Math.hypot(x-cx2,y-cy)-R+ (x>x0&&x<x1&&y>y0&&y<y1?-999:0);}
+  if(TIP==='dort'){if(dx>0&&dy>0)return 999;return Math.max(dx,dy);}
+  if(dx>0&&dy>0)return Math.hypot(dx,dy)*(TIP==='kase'||TIP==='ikikat'?1:1.0);return Math.max(dx,dy);};
+ const bosUc=(x,y)=>TIP==='atnali'&&x<x0;
+ const misafirTarafi=(x,y)=>x>x1-40&&y<cy;
+ for(let y=0;y<BH;y+=3)for(let x=0;x<BW;x+=3){if(x>=x0-2&&x<x1+2&&y>=y0-2&&y<y1+2)continue;let d=mesafe(x,y);
+  if(TIP==='pist'&&d<0){d=0;}
+  if(bosUc(x,y)){if(x>x0-kal*.7){g.fillStyle=((x>>2)+(y>>2))%2?'#2f6b34':'#2a6130';g.fillRect(x,y,3,3);}continue;}
+  if(d<0||d>kal+6)continue;
+  if(d>kal){g.fillStyle='rgba(225,228,235,'+(TIP==='dort'?.55:.75)+')';g.fillRect(x,y,3,3);continue;}
+  if(TIP==='ikikat'&&Math.abs(d-kal*.5)<3){g.fillStyle=((x+y)%6<3)?'#9fd3ff':'#2b3a4a';g.fillRect(x,y,3,3);continue;}
+  const merd=((TIP==='dort'||(x>x0&&x<x1)||(y>y0&&y<y1))?(((y>y0&&y<y1)?y:x)%42<3):false);
+  if(merd){g.fillStyle='#3a3d45';g.fillRect(x,y,3,3);continue;}
+  let k=((d/3)|0)%2?kt1:kt2;if(TIP==='dort'&&y>y0&&y<y1)k=x<x0?kt3:kt1;
+  const rn=((x*73856093)^(y*19349663)^h)>>>0;
+  if((rn%1000)/1000<(ST.dol||.6)){g.fillStyle=misafirTarafi(x,y)?DPc[rn%2]:(rn%5<2?(rn%2?c1:c2):KOL[rn%KOL.length]);g.fillRect(x,y,2,2);g.fillStyle='rgba(241,194,125,.7)';g.fillRect(x,y,1,1);}
+  else{g.fillStyle=k;g.fillRect(x,y,2,2);}}
+ /* oyuncu tüneli: ana tribünün içinden dışarı uzanan koridor (dünyadaki tünel ağzıyla hizalı) */
+ {const tx=Math.round(BW/2),tw=18;g.fillStyle='#08090c';g.fillRect(tx-tw/2,y1-2,tw,kal+8);g.fillStyle='#3a3f4a';g.fillRect(tx-tw/2-2,y1-2,2,kal+8);g.fillRect(tx+tw/2,y1-2,2,kal+8);
+  g.fillStyle='rgba(255,236,170,.55)';for(let q=6;q<kal;q+=8)g.fillRect(tx-1,y1+q,2,1);g.fillStyle=c1;g.fillRect(tx-tw/2-2,y1-2,tw+4,2);}
+ /* ışık direkleri / kuleleri */
+ const lamba=(x,y)=>{g.fillStyle='#8a9099';g.fillRect(x-1,y,2,6);g.fillStyle='#2b2f38';g.fillRect(x-4,y-4,8,4);g.fillStyle='#fff6c8';for(let q=0;q<3;q++)g.fillRect(x-3+q*2.5,y-3,2,2);g.fillStyle='rgba(255,246,200,.08)';g.beginPath();g.arc(x,y,14,0,7);g.fill();};
+ if(TIP==='dort')[[x0-kal/2,y0-kal/2],[x1+kal/2,y0-kal/2],[x0-kal/2,y1+kal/2],[x1+kal/2,y1+kal/2]].forEach(([a,b])=>lamba(Math.round(a),Math.round(b)));
+ else for(let i=1;i<6;i++)lamba(Math.round(x0+i*W/6),y0-kal-3);
+ /* ana tribün başlığı: stad adı + kulüp rengi şerit */
+ g.fillStyle=c1;g.fillRect(x0+W*.3,y1+kal-5,W*.4,4);g.fillStyle=c2;g.fillRect(x0+W*.3,y1+kal-2,W*.4,1);
+ g.font='bold 6px monospace';g.textAlign='center';g.fillStyle='#fff';g.fillText(String(ST.ad||'').toLocaleUpperCase('tr'),BW/2,BH-3);g.textAlign='left';
+ if(TIP==='atnali'){const sx=x0-kal*.6-14,sy=cy-12;g.fillStyle='#0b0b0d';g.fillRect(sx,sy,14,24);g.fillStyle=c1;g.fillRect(sx+1,sy+1,12,3);g.fillStyle='#ffd23f';for(let q=0;q<5;q++)g.fillRect(sx+2,sy+7+q*3,10,1);}
+ g.drawImage(ic,E,E);return c;}
 function sahaCiz(){
  const c=document.createElement('canvas');c.width=W;c.height=H;const g=c.getContext('2d');
  // tribün
@@ -1613,7 +1657,7 @@ function sozSezon(s){try{const k=takimKadro(s.ti,s);let n=k.length,mz=0;const L=
   if(!gc&&mt&&n>15&&mz<2&&Math.random()<.5){mz++;const al=dig(),fy=Math.round(p.deger*.75*10)/10;s.tr[p.id]=al;n--;s.butce=Math.round((s.butce+fy)*10)/10;s.haber.push(`😠 ${p.ad} forma bulamadığı için transfer istedi: ${ALL[al].ad} (${para(fy)})`);return;}
   const y=sozYil(s,p.id)-1;if(y<=0){if(!gc&&n>16&&Math.random()<.35){const al=dig();s.tr[p.id]=al;n--;delete s.soz[p.id];s.haber.push(`👋 ${p.ad} sözleşmesi bitti, bedelsiz olarak ${ALL[al].ad} ile anlaştı.`);return;}s.soz[p.id]=gc?3:1;s.haber.push(`📝 ${p.ad} 1 yıllık yeni sözleşme imzaladı.`);}else s.soz[p.id]=y;});s.mutsuzH={};}catch(e){console.warn('soz',e);}}
 function cizKoreo(){if(!G||!G.derbi||GRAFIK===0)return;const on=G.faz==='toren'||G.faz==='yazitura'||(G.faz==='gol'&&G.golK!=null)||(G.devre===1&&G.kare<500);if(!on)return;
- const y0=MB+15;[[0,W/2-2,G.T[0]],[W/2+2,W,G.T[1]]].forEach(([x0,x1,T],i)=>{for(let y=y0;y<H-1;y+=3)for(let x=x0;x<x1;x+=3){if(y<MB+22&&(G._slR||[]).some(r=>r[2]===1&&x>=r[0]-2&&x<=r[1]+2))continue;const dalga=((x/3|0)+(y/3|0)+(G.kare>>3))%8<4;cx.fillStyle=((y-y0)/6|0)%2?(dalga?T.c1:T.c2):(dalga?T.c2:T.c1);cx.fillRect(x,y,2,2);}
+ const y0=MB+15;[[0,W/2-2,G.T[0]],[W/2+2,W,G.T[1]]].forEach(([x0,x1,T],i)=>{for(let y=y0;y<H-1;y+=3)for(let x=x0;x<x1;x+=3){if(Math.abs(x-W/2)<14)continue;if(y<MB+22&&(G._slR||[]).some(r=>r[2]===1&&x>=r[0]-2&&x<=r[1]+2))continue;const dalga=((x/3|0)+(y/3|0)+(G.kare>>3))%8<4;cx.fillStyle=((y-y0)/6|0)%2?(dalga?T.c1:T.c2):(dalga?T.c2:T.c1);cx.fillRect(x,y,2,2);}
   for(let j=0;j<3;j++)if((G.kare+j*17+i*9)%50<25){cx.fillStyle=j%2?'rgba(255,170,40,.9)':'rgba(255,90,30,.9)';cx.fillRect(x0+((G.kare*3+j*97+i*41)%Math.max(4,x1-x0-4)),y0+2+((j*5)%Math.max(2,H-y0-4)),2,2);}});}
 function ozetOynat(){const g=window._sonG;if(!g||!g.ozetK||!g.ozetK.length)return;G=g;G.faz='ozet';G.durdu=false;G.ozI=0;G.ozF=0;G.banner='';G.alt='';G.yorumT=null;G.degB=null;G.hocaT=null;document.querySelectorAll('.ekr').forEach(e=>e.style.display='none');document.getElementById('oyun').style.display='block';try{sesTribun(false);}catch(e){}
  const b=document.createElement('button');b.id='ozetGec';b.className='btn';b.textContent='⏭ ÖZETİ BİTİR';b.style.cssText='position:fixed;right:10px;bottom:10px;z-index:9999';b.onclick=ozetBitir;document.body.appendChild(b);}
@@ -2678,10 +2722,10 @@ function _karis(a,b,t){const x=_rgb(a),y=_rgb(b);return '#'+x.map((v,i)=>Math.ro
 function kaleciRenkAta(T){const tum=[T[0].c1,T[0].c2,T[1].c1,T[1].c2,'#111111','#f5d10a'];for(let k=0;k<2;k++){const tk=T[k].t||{},kod=tk.kod;const c1=tk.c1||T[k].c1,c2=tk.c2||T[k].c2;/* kulüp renginden kaleci forması: ikincil renk, koyu/açık tonları */const kulup=[c2,_karis(c2,'#000',.35),_karis(c1,'#000',.55),_karis(c1,'#fff',.45),_karis(c2,'#fff',.4)];const aday=[...(GK_RENK[kod]||[]),...kulup,...GK_YEDEK];const yasak=tum.concat(k?[T[0].gk]:[]);T[k].gk=aday.find(c=>yasak.every(y=>_rfark(c,y)>70))||T[k].gk;/* desen rengi: kulübün ana rengi, kaleci rengine benziyorsa ikincil/beyaz-siyah */T[k].gkd=[c1,c2,'#ffffff','#1a1a1a'].find(c=>_rfark(c,T[k].gk)>60)||'#ffffff';T[k].gkDes=((tk.i||0)%3);}}
 function armaGorsel(tk){if(!tk)return null;const key=(tk.kod||'')+'|'+(tk.i!=null?tk.i:'');if(_ARMA_IMG[key]!==undefined)return _ARMA_IMG[key];let src=null;try{const h=arma(tk,32),m=/src="([^"]+)"/.exec(h);if(m)src=m[1].replace(/&amp;/g,'&');else if(/^<svg/.test(h))src='data:image/svg+xml,'+encodeURIComponent(h);}catch(e){}if(!src){_ARMA_IMG[key]=null;return null;}const im=new Image();im.src=src;_ARMA_IMG[key]=im;return im;}
 function cizIc(){
- cozunurluk();if(!saha)saha=sahaCiz();const t=G.top;
- const odak=window._odakT||(G.faz==='tekrar'&&G.ofsCizgi?{x:G.ofsCizgi.ax,y:H/2}:G.isinma&&G.faz==='devre'&&G.fazT<450&&G.fazT>150?{x:W/2,y:H/2+20}:G.hocaT!=null&&G.hocaT<200&&(G.faz==='toren'||G.faz==='macsonu')?{x:W/2,y:MB-60}:(G.faz==='basla'&&G.ikinciCikis)||(G.faz==='devre'&&G.devreYuru)?{x:W/2,y:(G.cikisOy||MB)-20}:G.faz==='toren'&&G.toren?{x:W/2,y:G.toren.oy-10}:G.kesinti&&G.mesale?G.mesale:varda()&&G.hakem?{x:VAR_X,y:VAR_Y-20}:G.faz==='gol'&&G.golP&&G.P.indexOf(G.golP)>=0?G.golP:(G.faz==='dur'||G.faz==='macsonu')&&G.kavga?G.kavga:G.faz==='macsonu'&&G.kupaKap?{x:W/2,y:H/2+40}:G.faz==='macsonu'?{x:W/2,y:H/2+40}:t);let camX=clamp(odak.x-VW/2,0,W-VW),camY=clamp(odak.y-VH/2,0,H-VH);
+ cozunurluk();if(!saha){saha=sahaCiz();try{if(GRAFIK>0)saha=stadDis(saha);}catch(e){}}const t=G.top;
+ const odak=window._odakT||(G.faz==='tekrar'&&G.ofsCizgi?{x:G.ofsCizgi.ax,y:H/2}:G.isinma&&G.faz==='devre'&&G.fazT<450&&G.fazT>150?{x:W/2,y:H/2+20}:G.hocaT!=null&&G.hocaT<200&&(G.faz==='toren'||G.faz==='macsonu')?{x:W/2,y:MB-60}:(G.faz==='basla'&&G.ikinciCikis)||(G.faz==='devre'&&G.devreYuru)?{x:W/2,y:(G.cikisOy||MB)-20}:G.faz==='toren'&&G.toren?{x:W/2,y:G.toren.oy-10}:G.kesinti&&G.mesale?G.mesale:varda()&&G.hakem?{x:VAR_X,y:VAR_Y-20}:G.faz==='gol'&&G.golP&&G.P.indexOf(G.golP)>=0?G.golP:(G.faz==='dur'||G.faz==='macsonu')&&G.kavga?G.kavga:G.faz==='macsonu'&&G.kupaKap?{x:W/2,y:H/2+40}:G.faz==='macsonu'?{x:W/2,y:H/2+40}:t);const _E=(saha&&saha.E)||0,_EX=Math.round(_E*.75),_EY=_E;let camX=clamp(odak.x-VW/2,-_EX,W-VW+_EX),camY=clamp(odak.y-VH/2,-_EY,H-VH+_EY);
  if(G.sallan>0){G.sallan--;if(GRAFIK>0){camX+=rnd(-2,2);camY+=rnd(-2,2);}}
- cx.drawImage(saha,Math.round(-camX),Math.round(-camY));
+ cx.drawImage(saha,Math.round(-camX)-_E,Math.round(-camY)-_E);
  cx.save();cx.translate(-Math.round(camX),-Math.round(camY));
  const kp=G.faz==='oyun'?ctrlOyuncu():null;
  const list=[...G.P].sort((a,b)=>a.y-b.y);
