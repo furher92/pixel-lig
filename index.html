@@ -6253,10 +6253,18 @@ function macOnuAnim(sonra){if(!G||!G.T){sonra&&sonra();return;}G.durdu=true;cons
  const kare=()=>{if(bit)return;fr++;x.fillStyle='#0b1530';x.fillRect(0,0,384,216);
   if(fr<210){// sahne 1: stadın önü, otobüsler geliyor
    const g=x.createLinearGradient(0,0,0,120);g.addColorStop(0,'#0a1640');g.addColorStop(1,'#2a3a6a');x.fillStyle=g;x.fillRect(0,0,384,120);
-   x.fillStyle='#3b4258';x.fillRect(40,30,304,90);x.fillStyle='#2b3044';for(let i=0;i<12;i++)x.fillRect(48+i*25,40,14,70);x.fillStyle=SK[1];x.fillRect(40,26,304,6);
-   x.fillStyle='#fff';x.font='8px monospace';const w=x.measureText(st.toUpperCase()).width;x.fillText(st.toUpperCase(),192-w/2,22);
-   [[30,10],[354,10]].forEach(([a,b2])=>{x.fillStyle='#ccc';x.fillRect(a,b2,2,40);x.fillStyle='#fff7c2';x.fillRect(a-6,b2-4,14,5);});
-   x.fillStyle='#555';x.fillRect(0,150,384,40);x.fillStyle='#ddd';for(let i=0;i<12;i++)x.fillRect(i*34+((fr*2)%34),169,16,2);const _kr=G&&G.hava==='kar';x.fillStyle=_kr?'#e9eef5':'#4a6a3a';x.fillRect(0,120,384,30);x.fillRect(0,190,384,26);if(_kr){x.fillStyle='#f4f7fb';x.fillRect(40,28,304,4);x.fillRect(30,10,2,2);x.fillRect(354,10,2,2);x.fillStyle='rgba(235,240,248,.55)';x.fillRect(0,150,384,4);x.fillRect(0,186,384,4);x.fillStyle='rgba(255,255,255,.35)';for(let i=0;i<40;i++)x.fillRect((i*53)%384,152+((i*29)%36),3,1);}
+   {/* kavisli stat cephesi: eğri çatı saçağı, cam giriş, takım renkli LED bant, sütunlar */const EVt=T0.t||{},c1=EVt.c1||SK[1],c2=EVt.c2||'#fff',gece=['gece','aksam'].includes(G.vakit);
+    const yk=(xx)=>{const t=(xx-192)/170;return 34+t*t*26;};/* üst kenar: ortada yüksek, kenarlarda alçak (kavis) */
+    x.fillStyle='#262b3a';x.beginPath();x.moveTo(14,120);for(let xx=14;xx<=370;xx+=4)x.lineTo(xx,yk(xx));x.lineTo(370,120);x.fill();
+    for(let xx=14;xx<370;xx+=4){const y0=yk(xx),hh=120-y0,ac=Math.abs(xx-192)/180;x.fillStyle=`rgba(${gece?'255,230,160':'170,200,235'},${.18+.25*(1-ac)})`;if(((xx/4)|0)%3)x.fillRect(xx,y0+12,3,hh-22);}
+    x.fillStyle='rgba(0,0,0,.35)';for(let xx=22;xx<370;xx+=20)x.fillRect(xx,yk(xx)+10,2,120-yk(xx)-10);
+    x.fillStyle=c1;x.beginPath();for(let xx=14;xx<=370;xx+=4)x.lineTo(xx,yk(xx)+6);for(let xx=370;xx>=14;xx-=4)x.lineTo(xx,yk(xx)+11);x.fill();
+    x.fillStyle=c2;for(let xx=18;xx<370;xx+=8)if(((xx+fr)>>3)%4===0)x.fillRect(xx,yk(xx)+8,3,1);
+    x.fillStyle='#eef1f5';x.beginPath();x.moveTo(6,yk(6)+1);for(let xx=6;xx<=378;xx+=4)x.lineTo(xx,yk(xx)-4);for(let xx=378;xx>=6;xx-=4)x.lineTo(xx,yk(xx)+2);x.fill();
+    x.fillStyle='rgba(0,0,0,.2)';x.beginPath();for(let xx=6;xx<=378;xx+=4)x.lineTo(xx,yk(xx)+2);for(let xx=378;xx>=6;xx-=4)x.lineTo(xx,yk(xx)+5);x.fill();
+    x.fillStyle='#fff';x.font='bold 8px monospace';const w=x.measureText(st.toUpperCase()).width;x.fillStyle='rgba(0,0,0,.55)';x.fillRect(192-w/2-5,yk(192)+13,w+10,11);x.fillStyle='#fff';x.fillText(st.toUpperCase(),192-w/2,yk(192)+21);
+    [[22,4],[362,4]].forEach(([a,b2])=>{x.fillStyle='#9aa2b2';x.fillRect(a,b2+6,2,yk(a)-b2);x.fillStyle=gece?'#fff7c2':'#dfe4ec';x.fillRect(a-6,b2,14,6);if(gece){x.fillStyle='rgba(255,247,194,.12)';x.beginPath();x.moveTo(a-6,b2+6);x.lineTo(a+8,b2+6);x.lineTo(a+40*(a<192?1:-1),120);x.lineTo(a-30*(a<192?1:-1),120);x.fill();}});}
+   x.fillStyle='#555';x.fillRect(0,150,384,40);x.fillStyle='#ddd';for(let i=0;i<12;i++)x.fillRect(i*34+((fr*2)%34),169,16,2);const _kr=G&&G.hava==='kar';x.fillStyle=_kr?'#e9eef5':'#4a6a3a';x.fillRect(0,120,384,30);x.fillRect(0,190,384,26);if(_kr){x.fillStyle='#f4f7fb';x.fillStyle='rgba(235,240,248,.55)';x.fillRect(0,150,384,4);x.fillRect(0,186,384,4);x.fillStyle='rgba(255,255,255,.35)';for(let i=0;i<40;i++)x.fillRect((i*53)%384,152+((i*29)%36),3,1);}
    {const TEN=['#f1c27d','#e0b48a','#c68642','#8d5524'],SAC=['#2a1a0e','#111','#7a4a1e','#d8b25a','#5a3a1e'];const L=[];for(let i=0;i<46;i++){const h=(i*2654435761)>>>0;L.push({i,h,k:(i*7)%384<300?0:1,px:(i*41+((h>>3)%17))%376+4,py:126+((h>>6)%20)});}L.sort((a,b)=>a.py-b.py);
     L.forEach(({i,h,k,px,py})=>{const T=k?T1:T0,c1=T.c1,c2=T.c2,ten=TEN[h%4],sac=SAC[(h>>4)%5],tur=(h>>9)%4,zip=((fr>>2)+i)%8<4?1:0,y=py-(tur===2?zip:0);
      x.fillStyle='#222';x.fillRect(px,y+5,1,2);x.fillRect(px+2,y+5,1,2);x.fillStyle=c1;x.fillRect(px-1,y,5,5);x.fillStyle=c2;x.fillRect(px+1,y,1,5);x.fillStyle=ten;x.fillRect(px,y-3,3,3);x.fillStyle=sac;x.fillRect(px,y-4,3,1);x.fillRect(px,y-3,1,1);x.fillStyle='#111';x.fillRect(px+1,y-2,1,1);x.fillRect(px+2,y-2,1,1);
