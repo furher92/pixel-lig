@@ -1602,7 +1602,7 @@ function cizGolAnim(){if(!G)return;
   cx.fillStyle='rgba(0,0,0,.35)';cx.fillRect(4,y0,28,Hb);maskotCiz(cx,A.m,8,y0+3,1.5);
   cx.fillStyle=T.c2;cx.fillRect(4,y0+Hb-2,Wb,2);
   cx.textBaseline='top';cx.font='10px "Press Start 2P",monospace';const sh=t<40?Math.round(Math.sin(t*.6)*1.5):0;cx.fillStyle='#000';cx.fillText('GOL',37,y0+4+sh);cx.fillStyle=t%10<5&&t<60?'#ffd23f':'#fff';cx.fillText('GOL',36,y0+3+sh);
-  cx.font='6px monospace';cx.fillStyle='#fff';cx.fillText(ad,76,y0+4);cx.fillStyle='rgba(255,255,255,.8)';cx.fillText((dk?dk+' · ':'')+G.skor[0]+'-'+G.skor[1],76,y0+13);
+  cx.font='6px monospace';cx.fillStyle='#fff';cx.fillText(ad,76,y0+4);cx.fillStyle='rgba(255,255,255,.8)';{const _L=G.takas?1:0;cx.fillText((dk?dk+' · ':'')+G.skor[_L]+'-'+G.skor[1-_L],76,y0+13);}
   cx.restore();}}
  maskotCiz(cx,A.m,A.k===(G.takas?1:0)?56:122,18,1);}
 // --- maç önü ekranı ---
@@ -2172,9 +2172,9 @@ function cizStadEk(){const E=saha.E,ST=G.stad||{ad:'x'},T0=G.T[0],T1=G.T[1];let 
  cx.save();cx.beginPath();cx.rect(-E,-E,W/2-38+E,E);cx.rect(W/2+38,-E,W/2-38+E,E);cx.clip();led(-E*.75,W+E*.75,ledY,true);cx.restore();if(buyuk||(h>>>2)%2){cx.save();cx.beginPath();cx.rect(-E,H,W/2-16+E,E);cx.rect(W/2+16,H,W/2-16+E,E);cx.clip();led(-E*.75,W+E*.75,ledB,true);cx.restore();}
  // Skorbord ekran(lar)ı: kale arkası tribünlerin üstünde
  const dk=G.devre>=3?Math.min(120,90+Math.floor((G.kare-G.top_kare)/(G.top_kare/90))):Math.min(90,Math.floor(G.kare/G.top_kare*90));
- const L0=G.takas?1:0,sk=(i)=>String(G.skor[i]);
+ const L0=G.takas?1:0,sk=(i)=>String(G.skor[i?1-L0:L0]);const TA=G.T[L0],TB=G.T[1-L0];
  const ekran=(x,y)=>{const w=30,hh=19;cx.fillStyle='#2a2d36';cx.fillRect(x-1,y-1,w+2,hh+2);cx.fillStyle='#05070c';cx.fillRect(x,y,w,hh);cx.fillStyle='#6b6f7a';cx.fillRect(x+w/2-1,y+hh+1,2,4);
-  cx.font='bold 4px monospace';cx.fillStyle='#ffd23f';cx.fillText(((T0.t&&T0.t.kod)||'EV').slice(0,3),x+2,y+4);cx.fillText(((T1.t&&T1.t.kod)||'DEP').slice(0,3),x+2,y+9);
+  cx.font='bold 4px monospace';cx.fillStyle='#ffd23f';cx.fillText(((TA.t&&TA.t.kod)||'EV').slice(0,3),x+2,y+4);cx.fillText(((TB.t&&TB.t.kod)||'DEP').slice(0,3),x+2,y+9);
   cx.fillStyle='#fff';cx.fillText(sk(0),x+w-6,y+4);cx.fillText(sk(1),x+w-6,y+9);cx.fillStyle='#7fffb0';cx.fillText((dk<10?'0':'')+dk+"'",x+2,y+15);
   if(G.faz==='gol'&&(fr>>3)%2){cx.fillStyle=c1;cx.fillRect(x,y,w,hh);cx.fillStyle=c2;cx.font='bold 6px monospace';cx.fillText('GOL!',x+5,y+hh/2);}cx.font='4px monospace';};
  const sy=H/2-9;ekran(-E+13,sy-38);if(buyuk||(h>>>5)%2)ekran(W+E-43,sy+30);
