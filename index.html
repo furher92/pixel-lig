@@ -1129,7 +1129,7 @@ function ofsCizgiKur(gk,iptal){const sn=G.ofsSnap&&G.ofsSnap.k===gk?G.ofsSnap:nu
  // gerçek SAOT: çizgiler pas anındaki karede GOLCÜNÜN ve sondan ikinci savunmacının gerçek konumundan çekilir
  if(fi!=null&&K[fi]&&sc){const F=K[fi].P,ben=F.find(q=>q[2]===gk&&q[8]===sc.no&&q[3]!=='GK'),def=F.filter(q=>q[2]!==gk).map(q=>q[0]).sort((a,b)=>yon>0?b-a:a-b);if(ben){const ax2=ben[0],dx2=def[1]!=null?def[1]:dx;if(((ax2-dx2)*yon>0)===!!iptal){ax=ax2;dx=dx2;}}}
  return {iptal,ax,dx,fi,gk,no:sc&&sc.no,ad:sc&&sc.ad||''};}
-function golVar(gk,d){const penGol=!!(G.penKontrol&&!G.penKontrol.seri&&G.penKontrol.k===gk)||!!(!G.seri&&G.golKaynak&&G.golKaynak.tip==='PENALTI'&&G.golKaynak.k===gk);let ofsGec=!!(G.ofsGec&&G.ofsGec.k===gk);const kayn=G.golKaynak;G.ofsGec=null;G.golKaynak=null;{const pk=G.penKontrol;if(penGol&&pk&&pk.girAtt){penTekrar(gk,'Hücum oyuncusu ceza sahasına erken girdi',true);return;}}G.penKontrol=null;
+function golVar(gk,d){G.ofsCizgi=null;G.saot=null;const penGol=!!(G.penKontrol&&!G.penKontrol.seri&&G.penKontrol.k===gk)||!!(!G.seri&&G.golKaynak&&G.golKaynak.tip==='PENALTI'&&G.golKaynak.k===gk);let ofsGec=!!(G.ofsGec&&G.ofsGec.k===gk);const kayn=G.golKaynak;G.ofsGec=null;G.golKaynak=null;{const pk=G.penKontrol;if(penGol&&pk&&pk.girAtt){penTekrar(gk,'Hücum oyuncusu ceza sahasına erken girdi',true);return;}}G.penKontrol=null;
  if(penGol){if(gk===G.human)G._penGol=1;G.kuy.push({b:'',t:20,f:()=>{G.alt='';G.restart={tip:'SANTRA',k:d};}});return;}const iptalEt=(ofs,neden)=>{varKarar();itirazBasla(gk,.7);if(ofs){G.bayrak={t:170,k:gk};G.ofsSay=(G.ofsSay||0)+1;}G.skor[gk]--;if(G.ozetK&&G.ozetK.length)G.ozetK.pop();G.olay.length=G.golOlayN!=null?G.golOlayN:G.olay.length;G.alt=neden;sesTon(200,90,1.2,'sawtooth',.06);sesKalabalik(.3,2);
   G.restart=ofs?{tip:'FRİKİK',k:d,x:d===0?ML+60:MR-60,y:H/2+rnd(-40,40)}:{tip:'FRİKİK',k:d,x:d===0?ML+34:MR-34,y:H/2};};
  const golItiraz=()=>itirazBasla(d,.45,[Math.random()<.5?'Oyuncular golden önce ofsayt olduğunu iddia ediyor':'Oyuncular golden önce faul yapıldığını söylüyor','Hakem itirazları kabul etmiyor','Kaptan hakemle tartışıyor']);
@@ -2762,9 +2762,9 @@ function ciz(){if(!G)return;let F=null,et='';G._ozTk=false;
  else if(varTekrarMi()&&G.varKayit&&G.varKayit.length&&(G.varSure||0)>30){F=varKare();et=/ATAK BAŞ/.test(G.banner)?'VAR · ATAK BAŞLANGICI':/ÇİZGİ KONT/.test(G.banner)?'VAR · TOP DIŞARIDA MI?':G.penCizgi?'VAR · KALE ÇİZGİSİ':/ÇİZGİ/.test(G.banner)?'VAR · OFSAYT':'VAR TEKRARI';}
  {const rp=!!F&&G.faz!=='ozet';if(rp!==!!G.repSon){G.repSon=rp;G.stg=STG_T;}}
  if(!F){cizIc();stingerCiz();return;}
- const P0=G.P,T0=G.top,hx=G.hakem.x,hy=G.hakem.y,fz=G.faz,bn=G.banner,al=G.alt;
+ const P0=G.P,T0=G.top,hx=G.hakem.x,hy=G.hakem.y,fz=G.faz,bn=G.banner,al=G.alt;const oc0=G.ofsCizgi,sa0=G.saot;if(fz!=='dur'||!/ÇİZGİ/.test(bn||'')){G.ofsCizgi=null;}G.saot=null;
  G.P=F.P.map(a=>({x:a[0],y:a[1],k:G._ozTk?1-a[2]:a[2],rol:a[3],an:a[4],kay:a[5],sers:a[6],dx:a[7],dy:0,no:a[8],ad:''}));G.top={x:F.t[0],y:F.t[1],z:F.t[2],sahip:null,vx:0,vy:0};G.hakem.x=F.h[0];G.hakem.y=F.h[1];G.faz='tekrar';G.banner='';G.alt='';
- try{cizIc();}finally{G.P=P0;G.top=T0;G.hakem.x=hx;G.hakem.y=hy;G.faz=fz;G.banner=bn;G.alt=al;}
+ try{cizIc();}finally{G.ofsCizgi=oc0;G.saot=sa0;G.P=P0;G.top=T0;G.hakem.x=hx;G.hakem.y=hy;G.faz=fz;G.banner=bn;G.alt=al;}
  cx.setTransform(CS,0,0,CS,0,0);if(F.gecis){const a=F.gecis<4?F.gecis/4:F.gecis>9?(13-F.gecis)/4:1;cx.fillStyle=`rgba(5,7,15,${(.92*a).toFixed(2)})`;cx.fillRect(0,0,VW,VH);cx.globalAlpha=a;cx.font='9px monospace';cx.fillStyle='#ffd23f';const tx='PENALTI ATIŞI';cx.fillText(tx,VW/2-cx.measureText(tx).width/2,VH/2-4);cx.globalAlpha=1;}cx.strokeStyle=et==='GOL TEKRARI'?'#ffd23f':'#4aa3ff';cx.lineWidth=2;cx.strokeRect(1,1,VW-2,VH-2);cx.lineWidth=1;cx.font='8px monospace';const w=cx.measureText(et).width+16;
  cx.fillStyle='rgba(10,14,30,.9)';cx.fillRect(VW-w-6,22,w,12);cx.fillStyle=G.kare%30<15||fz==='gol'&&G.fazT%30<15?'#e30613':'#555';cx.fillRect(VW-w-2,26,4,4);cx.fillStyle='#fff';cx.fillText(et,VW-w+6,24);
  if(fz==='gol'){cx.font='6px monospace';cx.fillStyle='rgba(255,255,255,.7)';cx.fillText('X / A: geç',VW-46,37);}stingerCiz();}
