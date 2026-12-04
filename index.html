@@ -2622,7 +2622,7 @@ function guncelle(){if(G.faz==='ozet'){ozetAdim();return;}
    const sans=(p.kay>0?.35:presci?.06:(p.k!==G.human?(.07+ZORLUK*.015)*(sh.k===G.human&&IN.kos?1.6:1):.035))*(p.rt/sh.rt);
    if(Math.random()<sans){
     const arkadan=(p.dx*sh.dx+p.dy*sh.dy)>.45;const fp=(p.kay>0?(arkadan?.7:.3):(arkadan?.1:.03))*(p.k===G.human?1:.15);
-    if(dp<=5&&Math.random()<fp){p.kayK=p.kay>0;G._dp=dp;faulVer(p,sh,arkadan);return;}
+    if(dp<=5&&p.kay<=0&&!arkadan&&Math.random()<.4){/* omuz omuza çarpışma: faul yok, iki oyuncu sendeler, top açığa düşer */const ax=sh.x-p.x,ay=sh.y-p.y,ad=Math.hypot(ax,ay)||1;sh.vx+=ax/ad*1.2;sh.vy+=ay/ad*1.2;p.vx-=ax/ad*.8;p.vy-=ay/ad*.8;sh.sers=8;p.sers=6;sh.cool=24;p.cool=12;t.sahip=null;t.vx=(ax/ad)*.8+rnd(-1,1);t.vy=(ay/ad)*.8+rnd(-1,1);t.son=sh.k;if(Math.random()<.35)G.alt='Omuz omuza mücadele · hakem devam dedi';try{sesTon(120,60,.08,'square',.04);}catch(e){}return;}if(dp<=5&&Math.random()<fp*.6){p.kayK=p.kay>0;G._dp=dp;faulVer(p,sh,arkadan);return;}
     t.sahip=null;t.vx=(p.dx||rnd(-1,1))*2.2+rnd(-.5,.5);t.vy=(p.dy||rnd(-1,1))*2.2+rnd(-.5,.5);t.son=p.k;sh.cool=30;sh.sers=p.kay>0?6:0;sh.vx*=.3;sh.vy*=.3;p.kay=0;p.mp=(p.mp||0)+.4;
     // VAR (gerçek olay): hakemin çalmadığı arkadan net temas — kendi ceza sahasındaysa kaçan penaltı, değilse atakta faul olarak kaydedilir
     if(arkadan&&dp<=4&&!G.seri){const gxo=p.k?MR:ML;if(Math.abs(sh.x-gxo)<=82&&Math.abs(sh.y-H/2)<=72){varKacanPen(p,sh);return;}G.vFaul={k:p.k,kare:G.kare,ad:p.ad,mag:sh.ad};}}
