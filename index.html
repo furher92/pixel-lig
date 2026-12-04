@@ -6302,7 +6302,16 @@ function macOnuAnim(sonra){if(!G||!G.T){sonra&&sonra();return;}G.durdu=true;cons
    tx.textContent=fr<110?`🚌 ${T0.t.ad} otobüsü stada ulaştı · taraftarlar meşalelerle karşılıyor`:`🚌 ${T1.t.ad} kafilesi de geldi · ${st} hazır!`;}
   else{// sahne 2: stüdyo yorumcuları
    x.fillStyle='#10162e';x.fillRect(0,0,384,216);x.fillStyle=SK[0];x.fillRect(0,0,384,26);x.fillStyle=SK[1];x.fillRect(0,26,384,2);x.fillStyle='#fff';x.font='8px monospace';x.fillText('MAÇ ÖNÜ · STÜDYO',10,17);x.fillStyle='#e30613';x.fillRect(330,8,44,11);x.fillStyle='#fff';x.font='6px monospace';x.fillText('● CANLI',334,16);
-   x.fillStyle='#1b2a55';x.fillRect(110,40,164,80);x.fillStyle='#2e7d32';x.fillRect(114,44,156,72);x.fillStyle='rgba(255,255,255,.6)';x.fillRect(191,44,1,72);x.fillStyle='#fff';x.font='7px monospace';x.fillText(T0.t.kod+'  vs  '+T1.t.kod,150,84);
+   {/* arka plan LED duvarı + kanal logosu */for(let i=0;i<12;i++){x.fillStyle=`rgba(${i%2?'60,90,200':'40,60,160'},.18)`;x.fillRect(i*32,30,32,100);}x.fillStyle='rgba(255,210,63,.08)';x.fillRect(0,30+((fr*.6)%100),384,2);}
+   {/* büyük ekran: iki takımın arması, adı, güç çubukları, form, taktik okları */const A=T0.t,B=T1.t,ia=armaGorsel(A),ib=armaGorsel(B);
+    x.fillStyle='#0b1022';x.fillRect(100,36,184,90);x.fillStyle=A.c1||'#333';x.fillRect(103,39,89,84);x.fillStyle=B.c1||'#333';x.fillRect(192,39,89,84);x.fillStyle='rgba(0,0,0,.45)';x.fillRect(103,39,178,84);
+    const sw=Math.sin(fr*.05)*1;if(ia&&ia.complete&&ia.naturalWidth)x.drawImage(ia,125,46+sw,32,32);if(ib&&ib.complete&&ib.naturalWidth)x.drawImage(ib,227,46-sw,32,32);
+    x.fillStyle='#fff';x.font='bold 9px monospace';x.textAlign='center';x.fillText('VS',192,66);x.font='5px monospace';x.fillText((A.ad||'').slice(0,16),141,86);x.fillText((B.ad||'').slice(0,16),243,86);
+    const gA=A.rt||70,gB=B.rt||70,bar=(xx,v,c)=>{x.fillStyle='#1c2440';x.fillRect(xx,92,60,4);x.fillStyle=c;x.fillRect(xx,92,Math.min(60,(v-40)*1.2),4);};bar(111,gA,A.c2&&A.c2!=='#ffffff'?A.c2:'#ffd23f');bar(213,gB,B.c2&&B.c2!=='#ffffff'?B.c2:'#7fc4ec');
+    x.fillStyle='#cfd6e8';x.fillText('GÜÇ '+gA,141,103);x.fillText('GÜÇ '+gB,243,103);
+    const fm=(t,xx)=>{let hsh=0;for(const ch of String(t.kod||''))hsh=(hsh*31+ch.charCodeAt(0))>>>0;for(let k=0;k<5;k++){const r=(hsh>>(k*3))%3,c=r===0?'#2ecc71':r===1?'#7f8c8d':'#e74c3c';x.fillStyle=c;x.fillRect(xx+k*8,108,6,6);x.fillStyle='#fff';x.font='4px monospace';x.fillText(r===0?'G':r===1?'B':'M',xx+k*8+3,112.5);}};fm(A,123);fm(B,225);
+    x.fillStyle='#9fb3e8';x.font='4px monospace';x.fillText('SON 5 MAÇ',192,113);x.textAlign='left';
+    if((fr>>5)%2){x.strokeStyle='rgba(255,210,63,.8)';x.lineWidth=1;x.beginPath();x.moveTo(150,74);x.quadraticCurveTo(192,58+Math.sin(fr*.1)*3,234,74);x.stroke();x.fillStyle='rgba(255,210,63,.8)';x.fillRect(232,72,3,3);}}
    // 🎙️ daha detaylı stüdyo: arka ekran, ışıklar, masa, mikrofonlar, 2x ölçekli yorumcular
    x.fillStyle='rgba(255,255,255,.05)';for(let i=0;i<6;i++)x.fillRect(20+i*64,30,2,8);x.fillStyle='#ffd23f';x.fillRect(110,121,164,2);
    const kisi=(px,ag,tak,sac,ten,kr)=>{const P=(a,b,w,h,c)=>{x.fillStyle=c;x.fillRect(px+a,b,w,h);};
@@ -6313,6 +6322,15 @@ function macOnuAnim(sonra){if(!G||!G.T){sonra&&sonra();return;}G.durdu=true;cons
     if(ag){const a=(fr%12<6);P(-2,139,4,a?3:1,'#7a2a2a');P(13,a?147:152,4,4,ten);P(12,a?150:155,3,6,tak);}else{P(-2,140,4,1,'#7a2a2a');P(13,160,4,4,ten);}};
    x.fillStyle='#24180f';x.fillRect(48,172,288,26);x.fillStyle='#5a4128';x.fillRect(44,168,296,6);x.fillStyle='#7a5a38';x.fillRect(44,168,296,2);x.fillStyle=SK[1];x.fillRect(150,178,84,12);x.fillStyle='#0d1530';x.font='6px monospace';x.fillText('PİKSEL SPOR',160,187);
    const kim=fr<330?0:1;kisi(130,kim===0,'#20232a','#2b1a10','#e8b98e','#c0392b');kisi(254,kim===1,'#3b1f1f','#111','#d9a67a','#2c7be5');
+   {/* göz kırpma, kaşlar, gözlük, eller, masa üstü eşyalar */const P=(a2,b2,w,h2,c)=>{x.fillStyle=c;x.fillRect(a2,b2,w,h2);};
+    if((fr%90)<4){P(126,133,3,2,'#e8b98e');P(131,133,3,2,'#e8b98e');}if(((fr+40)%110)<4){P(250,133,3,2,'#d9a67a');P(255,133,3,2,'#d9a67a');}
+    const kas=kim===0&&(fr%40)<10?1:0;P(126,130-kas,3,1,'#2b1a10');P(131,130-kas,3,1,'#2b1a10');
+    x.strokeStyle='#111';x.lineWidth=.8;x.strokeRect(249.5,132.5,4,3);x.strokeRect(254.5,132.5,4,3);P(253.5,133,1,1,'#111');
+    if(kim===1&&(fr%60)<30){P(238,146,4,4,'#d9a67a');P(240,150,3,6,'#3b1f1f');}
+    if(kim===0&&(fr%50)<25){P(114,148,4,4,'#e8b98e');P(115,152,3,6,'#20232a');}
+    P(100,160,7,8,'#fff');P(107,162,2,4,'#fff');P(101,161,5,2,'#6b3a1e');if((fr>>3)%2)P(102,156,1,3,'rgba(255,255,255,.35)');
+    P(280,158,16,10,'#111');P(281,159,14,8,(fr>>4)%2?'#2b4a8a':'#24407a');P(283,161,6,1,'#7fc4ec');P(283,163,9,1,'#7fc4ec');
+    P(150,164,12,4,'#f4f4f4');P(151,165,10,1,'#9aa');P(218,163,12,5,'#f4f4f4');P(219,164,8,1,'#9aa');P(219,166,6,1,'#9aa');}
    [[146,160],[270,160]].forEach(([mx,my])=>{x.fillStyle='#222';x.fillRect(mx,my,2,9);x.fillStyle='#444';x.fillRect(mx-2,my-3,6,4);x.fillStyle='#999';x.fillRect(mx-1,my-2,4,1);});
    x.fillStyle='#fff';x.fillRect(116,164,14,4);x.fillStyle='#ddd';x.fillRect(240,164,14,4);
    x.fillStyle='rgba(0,0,0,.65)';x.fillRect(0,196,384,20);x.fillStyle=SK[1];x.fillRect(0,196,4,20);x.fillStyle='#ffd23f';x.font='7px monospace';x.fillText(kim?'YORUMCU · EKREM SAHAKENAR':'SUNUCU · DENİZ MİKROFON',10,209);
