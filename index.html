@@ -2194,7 +2194,7 @@ function cizStadEk0(){const E=saha.E,ST=G.stad||{ad:'x'},T0=G.T[0],T1=G.T[1];let
    if(yat){if(gx>x1||gx+seg<x0)continue;cx.save();cx.beginPath();cx.rect(x0,y-2,L,4);cx.clip();cx.fillStyle=(fr>>4)%7===k%7?c1:RS.bg[j];cx.fillRect(gx,y-1.5,seg-2,3);cx.fillStyle=RS.fg[j%RS.fg.length];cx.fillText(ad,gx+3,y+.3,seg-6);cx.restore();}}
   if(yat&&G.faz==='gol'&&G.golK!=null){const gT=G.T[G.golK].t||{},a1=gT.c1||'#c8102e',a2=gT.c2||'#fff',fl=(fr>>3)%2;cx.save();cx.beginPath();cx.rect(x0,y-2,L,4);cx.clip();cx.fillStyle=fl?a1:a2;cx.fillRect(x0,y-2,L,4);cx.fillStyle=fl?a2:a1;cx.font='bold 4px monospace';const gs=44,go=(fr*1.5)%gs;for(let gx=x0-gs+go;gx<x1;gx+=gs)cx.fillText('GOOOL! '+(gT.kod||''),gx,y+.3);cx.restore();cx.font='4px monospace';}
   if(yat&&GRAFIK>1){cx.fillStyle='rgba(255,80,60,.10)';cx.fillRect(x0,y-4,L,8);}};
- cx.save();cx.beginPath();cx.rect(-E,-E,W/2-38+E,E);cx.rect(W/2+38,-E,W/2-38+E,E);cx.clip();led(-E*.75,W+E*.75,ledY,true);cx.restore();if(buyuk||(h>>>2)%2){cx.save();cx.beginPath();cx.rect(-E,H,W/2-16+E,E);cx.rect(W/2+16,H,W/2-16+E,E);cx.clip();led(-E*.75,W+E*.75,ledB,true);cx.restore();}
+ cx.save();cx.beginPath();cx.rect(-E,-E,W/2-38+E,E);cx.rect(W/2+38,-E,W/2-38+E,E);cx.clip();led(ML-8,MR+8,ledY,true);cx.restore();if(buyuk||(h>>>2)%2){cx.save();cx.beginPath();cx.rect(-E,H,W/2-16+E,E);cx.rect(W/2+16,H,W/2-16+E,E);cx.clip();led(ML-8,MR+8,ledB,true);cx.restore();}
  // Skorbord ekran(lar)ı: kale arkası tribünlerin üstünde
  const dk=G.devre>=3?Math.min(120,90+Math.floor((G.kare-G.top_kare)/(G.top_kare/90))):Math.min(90,Math.floor(G.kare/G.top_kare*90));
  const L0=G.takas?1:0,sk=(i)=>String(G.skor[i?1-L0:L0]);const TA=G.T[L0],TB=G.T[1-L0];
