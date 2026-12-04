@@ -2159,6 +2159,16 @@ const REK_YEREL={RUS:['СВОБОДУ ГАЗЕ','ТАЙГА МАРКЕТ','ВО�
 function rekStil(){if(!G)return REK_STIL.TR;const ev=G.T&&G.T[0]&&G.T[0].t,k=ev&&ev.lig?KADEME(ev.lig):1;
  if(k>=2&&!['UCL','UEL','UECL','MILLI'].includes(G.tema)){const ul=ULK(ev.lig);return {bg:['#e9e4d8','#2d5d8a','#7a2a2a','#2f6b3a','#d9a400'],fg:['#222','#fff','#fff','#fff','#222'],ad:REK_YEREL[ul==='TR'||ul==='KKTC'?'TR':ul==='RUS'?'RUS':'INT'],sabit:1};}
  {const _u=ev&&ev.lig?ULK(ev.lig):'TR';return REK_STIL[G.tema]||REK_STIL[_u]||(['TR','KKTC'].includes(_u)?REK_STIL.TR:_u==='RUS'?{bg:['#ffffff','#0039a6','#d52b1e'],fg:['#0039a6','#ffffff','#ffffff'],ad:REK_YEREL.RUS}:{bg:['#10204a','#ffffff','#e8b400'],fg:['#ffffff','#10204a','#10204a'],ad:['GLOBAL AIR','NOVA BANK','PIXEL TV','STARLINE','CATANADEV','ORBIT MOTORS']});}}
+// 🚩 Tribünde dev kulüp bayrakları: ev sahibi tribünlerinde iki büyük bayrak, deplasman köşesinde bir tane; golde daha hızlı dalgalanır
+function cizDevBayrak(){const E=saha.E,fr=G.kare||0,gol=G.faz==='gol';
+ const bay=(x0,y0,w,h,T,hiz)=>{if(!T)return;const c1=T.c1||'#c8102e',c2=T.c2||'#fff',kod=(T.kod||'').slice(0,3);
+  for(let i=0;i<w;i++){const dy=Math.round(Math.sin((fr*hiz+i*9)/40)*2*(i/w));const sv=i<w/3?c1:i<2*w/3?c2:c1;
+   cx.fillStyle=sv;cx.fillRect(x0+i,y0+dy,1,h);cx.fillStyle='rgba(0,0,0,'+(.12+.12*Math.sin((fr*hiz+i*9)/40))+')';cx.fillRect(x0+i,y0+dy,1,h);}
+  const mx=x0+w/2,my=y0+h/2+Math.round(Math.sin((fr*hiz+w/2*9)/40));cx.fillStyle=c1;cx.beginPath();cx.arc(mx,my,h*.3,0,7);cx.fill();cx.strokeStyle=c2;cx.lineWidth=.8;cx.stroke();
+  cx.fillStyle=c2;cx.font='bold 3px monospace';cx.textBaseline='middle';cx.textAlign='center';cx.fillText(kod,mx,my+.3);cx.textAlign='left';cx.textBaseline='alphabetic';
+  cx.fillStyle='#6b5a3a';cx.fillRect(x0-1,y0-2,1,h+6);cx.fillRect(x0+w,y0-2,1,h+6);};
+ const EV=G.T[0]&&G.T[0].t,DP=G.T[1]&&G.T[1].t,hz=gol?3:1.2;
+ bay(Math.round(W*.27),-18,34,15,EV,hz);bay(Math.round(W*.66),-19,34,15,EV,hz*1.1);bay(-E+8,H-60,22,13,DP,G.golK===1&&gol?3:1);}
 // 🏟️ Stat içi ekler: tribün LED şeridi (sponsor), skorbord ekranı, basın / spiker / scout locası — her stada göre değişir
 function cizStadEk(){const E=saha.E,ST=G.stad||{ad:'x'},T0=G.T[0],T1=G.T[1];let h=0;for(const ch of String(ST.ad||''))h=(h*31+ch.charCodeAt(0))>>>0;
  const fr=G.kare||0,c1=(T0.t&&T0.t.c1)||'#c8102e',c2=(T0.t&&T0.t.c2)||'#fff',buyuk=(ST.kap||20000)>=30000;
@@ -2785,7 +2795,7 @@ function cizIc(){
  cx.save();cx.translate(-Math.round(camX),-Math.round(camY));
  const kp=G.faz==='oyun'?ctrlOyuncu():null;
  const list=[...G.P].sort((a,b)=>a.y-b.y);
- cizReklam();cizTribunCosku();try{if(GRAFIK>0&&saha&&saha.E)cizStadEk();}catch(e){}try{cizTaraftarSlogan();}catch(e){}try{cizTaraftarBayrak();}catch(e){}try{if(G.faz!=='devre')cizTaraftarCanli();}catch(e){}try{if(GRAFIK>0&&saha&&saha.E){const tx=Math.round(W/2),E=saha.E;cx.fillStyle='#08090c';cx.fillRect(tx-9,H,18,E);cx.fillStyle='#3a3f4a';cx.fillRect(tx-11,H,2,E);cx.fillRect(tx+9,H,2,E);cx.fillStyle='rgba(255,236,170,.45)';for(let q=H+6;q<H+E;q+=10)cx.fillRect(tx-1,q,2,1);}}catch(e){}cizDunyaHava();cizIsinma();cizOnIsinma();cizSeremoni();
+ cizReklam();cizTribunCosku();try{if(GRAFIK>0&&saha&&saha.E)cizStadEk();}catch(e){}try{cizTaraftarSlogan();}catch(e){}try{cizTaraftarBayrak();}catch(e){}try{if(G.faz!=='devre')cizTaraftarCanli();}catch(e){}try{if(GRAFIK>0&&saha&&saha.E)cizDevBayrak();}catch(e){}try{if(GRAFIK>0&&saha&&saha.E){const tx=Math.round(W/2),E=saha.E;cx.fillStyle='#08090c';cx.fillRect(tx-9,H,18,E);cx.fillStyle='#3a3f4a';cx.fillRect(tx-11,H,2,E);cx.fillRect(tx+9,H,2,E);cx.fillStyle='rgba(255,236,170,.45)';for(let q=H+6;q<H+E;q+=10)cx.fillRect(tx-1,q,2,1);}}catch(e){}cizDunyaHava();cizIsinma();cizOnIsinma();cizSeremoni();
  
  const _S=1;
  list.forEach(p=>{if(p.gizli||p.sedye)return;const _x0=Math.round(p.x),_y0=Math.round(p.y);cx.save();if(_S!==1){cx.translate(_x0,_y0+1);cx.scale(_S,_S);cx.translate(-_x0,-_y0-1);}try{(()=>{
