@@ -638,7 +638,7 @@ function stadDis(ic){const E=STAD_E,BW=W+2*E,BH=H+2*E;const c=document.createEle
  if(TIP==='atnali'){const sx=x0-kal*.6-14,sy=cy-12;g.fillStyle='#0b0b0d';g.fillRect(sx,sy,14,24);g.fillStyle=c1;g.fillRect(sx+1,sy+1,12,3);g.fillStyle='#ffd23f';for(let q=0;q<5;q++)g.fillRect(sx+2,sy+7+q*3,10,1);}
  g.drawImage(ic,E,E);
  /* saha çevresi (eski ince tribün bandı) → açık kenar alanı: çizgi, pano, kulübe ve tribün arasında boşluk */
- {const ap=(ST.pist?'#a8473a':['#2b6f37','#265f34','#3d434c','#2a5f78','#2d7a3c'][(h>>>3)%5]),ap2=ST.pist?'#b4574a':stadKoyu(ap,.88);
+ {const ap=(G&&G.hava==='kar')?'#e3e8ef':(ST.pist?'#a8473a':['#2b6f37','#265f34','#3d434c','#2a5f78','#2d7a3c'][(h>>>3)%5]),ap2=ST.pist?'#b4574a':stadKoyu(ap,.88);
   const inX0=E+ML-12,inY0=E+MT-12,inX1=E+MR+12,inY1=E+MB+12;
   g.fillStyle=ap;g.fillRect(E,E,W,inY0-E);g.fillRect(E,inY1,W,E+H-inY1);g.fillRect(E,inY0,inX0-E,inY1-inY0);g.fillRect(inX1,inY0,E+W-inX1,inY1-inY0);g.save();g.beginPath();g.rect(E,E,W,H);g.rect(inX0,inY0,inX1-inX0,inY1-inY0);g.clip('evenodd');g.fillStyle=ap2;for(let y=E;y<E+H;y+=8)for(let x=E+((y>>3)%2)*4;x<E+W;x+=8)g.fillRect(x,y,4,4);g.restore();
   g.fillStyle='rgba(0,0,0,.35)';g.fillRect(E-2,E-2,W+4,2);g.fillRect(E-2,E+H,W+4,2);g.fillRect(E-2,E,2,H);g.fillRect(E+W,E,2,H);
@@ -1018,20 +1018,23 @@ function golSevinc(){const g=G.golP;if(!g||G.P.indexOf(g)<0)return;const k=g.k;c
  if(!(g.yer>0)&&!g.sakatlik)yuru(g,kx,ky,1.8);let i=0;G.sevinc.forEach(p=>{if(p===g||p.yer>0||p.sakatlik)return;i++;yuru(p,g.x-(k===0?1:-1)*(5+i*3),g.y+((i%2)?1:-1)*(3+i*2),1.6);});}
 let MAC_AY=null;
 function havaSec(ay){const r=Math.random();if(ay===11||ay<=1)return r<.35?'kar':r<.55?'yagmur':'acik';if(ay>=8&&ay<=10)return r<.45?'yagmur':'acik';if(ay>=2&&ay<=4)return r<.3?'yagmur':'acik';return r<.55?'sicak':'acik';}
-function havaKur(opts){G.ay=opts&&opts.ay!=null?opts.ay:(MAC_AY!=null?MAC_AY:new Date().getMonth());MAC_AY=null;G.hava=(opts&&opts.hava)||havaSec(G.ay);G.tipi=false;if(G.hava==='tipi'){G.hava='kar';G.tipi=true;}else if(G.hava==='kar'&&!(opts&&opts.hava)&&Math.random()<.3)G.tipi=true;G.vakit=(opts&&opts.vakit)||(()=>{const r=Math.random();return r<.4?'gece':r<.7?'aksam':r<.9?'ogle':'sabah';})();G.part=[];G.gorevli=[];G.su=[];G.mesale=null;G.kesinti=null;
+function havaKur(opts){G.ay=opts&&opts.ay!=null?opts.ay:(MAC_AY!=null?MAC_AY:new Date().getMonth());MAC_AY=null;G.hava=(opts&&opts.hava)||havaSec(G.ay);G.tipi=false;G.tipiSecili=false;if(G.hava==='tipi'){G.hava='kar';G.tipi=true;G.tipiSecili=true;}else if(G.hava==='kar'&&!(opts&&opts.hava)&&Math.random()<.3)G.tipi=true;G.vakit=(opts&&opts.vakit)||(()=>{const r=Math.random();return r<.4?'gece':r<.7?'aksam':r<.9?'ogle':'sabah';})();G.part=[];G.gorevli=[];G.su=[];G.mesale=null;G.kesinti=null;
  G.olayPlan=[];const rd=(a,b)=>a+Math.floor(Math.random()*(b-a));
  if(G.hava==='sicak')G.olayPlan.push({dk:30,tip:'su'},{dk:75,tip:'su'});
  if(G.hava==='yagmur'&&Math.random()<.3)G.olayPlan.push({dk:rd(15,85),tip:'saganak'});
  if(G.hava==='kar'&&Math.random()<.35)G.olayPlan.push({dk:rd(15,85),tip:'karTemiz'});
  if(Math.random()<(G.derbi?.45:.1))G.olayPlan.push({dk:rd(8,86),tip:'mesale'});
- if((G.hava==='yagmur'||G.hava==='kar')&&Math.random()<.35)G.olayPlan.push({dk:1,tip:'sahaKontrol'});
+ if(G.tipi&&!G.tipiSecili)G.olayPlan.push({dk:rd(3,10),tip:'tipi'});else if((G.hava==='yagmur'||G.hava==='kar')&&Math.random()<.35)G.olayPlan.push({dk:1,tip:'sahaKontrol'});
  G.havaAd=G.tipi?'TİPİ':{kar:'KAR',yagmur:'YAĞMUR',sicak:'SICAK',acik:''}[G.hava];}
 function gorevli(x,y,hx,hy,is){return {x,y,hx,hy,an:0,is,ok:false};}
 function kesintiBasla(tip){if(G.seri)return;const t=G.top,k=t.sahip?t.sahip.k:t.son;const x=clamp(t.x,ML+24,MR-24),y=clamp(t.y,MT+14,MB-14);t.sahip=null;t.vx=t.vy=t.vz=0;
  G.faz='dur';G.fazT=1;G.kuy=[];G.kesinti={tip,t:0};G.P.forEach(p=>{p.kay=0;p.sers=0;p.duvar=0;});sesDuduk(tip==='su'?2:3);
- const L={su:['SU MOLASI','Sıcak hava: hakem su molası verdi',380],saganak:['MAÇ DURDU: SAĞANAK','Saha görevlileri suyu temizliyor',620],karTemiz:['MAÇ DURDU: YOĞUN KAR','Görevliler çizgileri temizliyor',560],mesale:['MEŞALE ATILDI!','Hakem oyunu durdurdu, görevli sahada',380],sahaKontrol:['HAKEM SAHA KONTROLÜNDE',(G.hava==='kar'?'Yoğun kar':'Yoğun yağmur')+': hakem kaptanlar ve teknik direktörlerle konuştu, topu zıplatıp zemini kontrol ediyor',300]}[tip];
+ const L={su:['SU MOLASI','Sıcak hava: hakem su molası verdi',380],saganak:['MAÇ DURDU: SAĞANAK','Saha görevlileri suyu temizliyor',620],karTemiz:['MAÇ DURDU: YOĞUN KAR','Görevliler çizgileri temizliyor',560],mesale:['MEŞALE ATILDI!','Hakem oyunu durdurdu, görevli sahada',380],tipi:['MAÇ DURDU: TİPİ','Görüş neredeyse sıfır · hakem oyunu durdurdu, kenara gidiyor',200],sahaKontrol:['HAKEM SAHA KONTROLÜNDE',(G.hava==='kar'?'Yoğun kar':'Yoğun yağmur')+': hakem kaptanlar ve teknik direktörlerle konuştu, topu zıplatıp zemini kontrol ediyor',300]}[tip];
  if(tip==='mesale'){const sag=Math.random()<.5;G.mesale={x:sag?MR-rnd(20,60):ML+rnd(20,60),y:MT+rnd(10,40),t:0,tasi:null};sesKalabalik(.35,2);}
  G.kuy.push({b:L[0],t:L[2],f:()=>{G.alt=L[1];kesintiKur(tip);}});
+ if(tip==='tipi'){G.kuy.push({b:'HAKEM 4. HAKEMLE GÖRÜŞÜYOR',t:300,f:()=>{G.alt='Hakem kenar çizgisinde dördüncü hakem ve maç komiseriyle konuşuyor · kaptanlar da orada';}});
+  G.kuy.push({b:'KARAR: MAÇ ERTELENDİ',t:260,f:()=>{G.alt='Tipi nedeniyle maç oynanamıyor · karşılaşma ileri bir tarihte oynanacak';window._ertelendi=1;try{yorum('Tipi bastırdı, top görünmüyor... hakem doğru kararı verdi.',1);}catch(e){}}});
+  G.kuy.push({b:'MAÇ ERTELENDİ',t:20,f:()=>{G.kesinti=null;G.gorevli=[];macSonuBasla(null);}});return;}
  if(tip==='saganak'||tip==='karTemiz')G.kuy.push({b:'HAKEM ZEMİNİ KONTROL EDİYOR',t:200,f:()=>{G.alt='Top zıplıyor mu, yuvarlanıyor mu? Hakem dördüncü hakem ve kaptanlarla görüşüyor';}});
  if(tip==='sahaKontrol'&&Math.random()<.3){G.kuy.push({b:'MAÇ 30 DK ERTELENDİ',t:240,f:()=>{G.alt='Zemin oynanamaz durumda · görevliler '+(G.hava==='kar'?'karı küreyip çizgileri açıyor':'suyu çekiyor')+', saha yarım saat sonra tekrar kontrol edilecek';yorum('Taraftar yağmur altında bekliyor... federasyon hava durumuna bakmayı ne zaman öğrenecek?',1);}});G.kuy.push({b:'HAKEM SAHAYI TEKRAR KONTROL EDİYOR',t:150,f:()=>{G.alt='Top zıplatılıyor, kaptanlar ve dördüncü hakemle son görüşme';}});}
  if(tip==='sahaKontrol')G.kuy.push({b:'KARAR: MAÇ OYNANACAK',t:110,f:()=>{G.alt='Zemin oynamaya uygun · '+(G.hava==='kar'?'turuncu top kullanılacak':'kaygan zemine dikkat');}});
@@ -1043,7 +1046,7 @@ function kesintiKur(tip){const G2=G;G2.gorevli=[];
  if(tip==='mesale'&&G2.mesale){const g=gorevli(G2.mesale.x<W/2?ML-8:MR+8,MB+12,G2.mesale.x,G2.mesale.y,'mesale');G2.gorevli.push(g);}}
 function kesintiGuncelle(){const K=G.kesinti;if(!K)return;K.t++;const ZK=/KONTROL/.test(G.banner||'')&&(K.tip==='sahaKontrol'||K.tip==='saganak'||K.tip==='karTemiz');if(ZK&&!K.kap){K.kap=[0,1].map(k=>(G.kaptan&&G.kaptan[k]&&!G.kaptan[k].gizli?G.kaptan[k]:null)||G.P.find(p=>p.k===k&&p.rol==='MF'&&!p.gizli)||G.P.find(p=>p.k===k&&p.rol!=='GK'&&!p.gizli));}
  const yuru=(p,tx,ty,hz)=>{const dx=tx-p.x,dy=ty-p.y,d=Math.hypot(dx,dy);if(d>1.5){p.x+=dx/d*Math.min(hz,d);p.y+=dy/d*Math.min(hz,d);p.dx=dx/d;p.dy=dy/d;p.an+=.25;return false;}return true;};
- G.P.forEach((p,i)=>{if(p.gizli)return;if(ZK&&K.kap&&K.kap.includes(p))return;let tx,ty;if(K.tip==='su'){tx=kulubeX(p.k)+((i%6)-2.5)*7;ty=MB-6-(i%2)*5;}else if(K.tip==='mesale'){if(G.mesale&&Math.hypot(p.x-G.mesale.x,p.y-G.mesale.y)<40){const dx=p.x-G.mesale.x,dy=p.y-G.mesale.y,d=Math.hypot(dx,dy)||1;tx=G.mesale.x+dx/d*42;ty=G.mesale.y+dy/d*42;}else return;}else{if(!K.slot){K.slot=new Map();const ust=[],alt=[];G.P.forEach(q=>{if(q.gizli)return;(q.y<H/2?ust:alt).push(q);});[[ust,MT+5],[alt,MB-5]].forEach(([L,y])=>{L.sort((a,b)=>a.x-b.x);const n=L.length,ar=Math.min(16,(MR-ML-40)/Math.max(1,n));const bas=clamp(L.reduce((a,q)=>a+q.x,0)/Math.max(1,n)-ar*(n-1)/2,ML+20,MR-20-ar*(n-1));L.forEach((q,k)=>K.slot.set(q,[bas+k*ar,y]));});}const sl=K.slot.get(p);if(!sl)return;tx=sl[0];ty=sl[1];}yuru(p,tx,ty,.9);});
+ G.P.forEach((p,i)=>{if(p.gizli)return;if((ZK||K.tip==='tipi')&&K.kap&&K.kap.includes(p))return;let tx,ty;if(K.tip==='su'){tx=kulubeX(p.k)+((i%6)-2.5)*7;ty=MB-6-(i%2)*5;}else if(K.tip==='mesale'){if(G.mesale&&Math.hypot(p.x-G.mesale.x,p.y-G.mesale.y)<40){const dx=p.x-G.mesale.x,dy=p.y-G.mesale.y,d=Math.hypot(dx,dy)||1;tx=G.mesale.x+dx/d*42;ty=G.mesale.y+dy/d*42;}else return;}else{if(!K.slot){K.slot=new Map();const ust=[],alt=[];G.P.forEach(q=>{if(q.gizli)return;(q.y<H/2?ust:alt).push(q);});[[ust,MT+5],[alt,MB-5]].forEach(([L,y])=>{L.sort((a,b)=>a.x-b.x);const n=L.length,ar=Math.min(16,(MR-ML-40)/Math.max(1,n));const bas=clamp(L.reduce((a,q)=>a+q.x,0)/Math.max(1,n)-ar*(n-1)/2,ML+20,MR-20-ar*(n-1));L.forEach((q,k)=>K.slot.set(q,[bas+k*ar,y]));});}const sl=K.slot.get(p);if(!sl)return;tx=sl[0];ty=sl[1];}yuru(p,tx,ty,.9);});
  G.gorevli.forEach(g=>{
   if(g.is==='su'){if(!g.hedef||g.hedef.r<1){g.hedef=null;let bd=1e9;G.su.forEach(w=>{if(w.r<1||w.al&&w.al!==g)return;const d=Math.hypot(w.x-g.x,w.y-g.y);if(d<bd){bd=d;g.hedef=w;}});if(g.hedef)g.hedef.al=g;}
    if(g.hedef){if(yuru(g,g.hedef.x,g.hedef.y,1.1)){g.hedef.r-=.12;g.an+=.3;}}else yuru(g,g.x,MB+12,1);}
@@ -1051,6 +1054,8 @@ function kesintiGuncelle(){const K=G.kesinti;if(!K)return;K.t++;const ZK=/KONTRO
   else if(g.is==='mesale'&&G.mesale){const m=G.mesale;if(!m.tasi){if(yuru(g,m.x,m.y,1.4))m.tasi=g;}else{m.x=g.x+3;m.y=g.y-6;yuru(g,g.x<W/2?ML-12:MR+12,MB+14,1.1);}}
  });G.su=G.su.filter(w=>w.r>=1);
  if(G.mesale)G.mesale.t++;
+ if(K.tip==='tipi'){const hx=W/2+30,hy=MB-6;G.hakemHedef={x:hx,y:hy};if(!K.dort){K.dort=gorevli(W/2+44,MB+12,0,0,'guv');G.gorevli.push(K.dort);}yuru(K.dort,hx+9,hy+4,.8);
+  if(!K.kap)K.kap=[0,1].map(k=>(G.kaptan&&G.kaptan[k]&&!G.kaptan[k].gizli?G.kaptan[k]:null)||G.P.find(p=>p.k===k&&p.rol==='MF'&&!p.gizli));K.kap.forEach((c,k)=>{if(c)yuru(c,hx-10+k*6,hy-6,1);});}
  // 🌧️ ZEMİN KONTROLÜ: hakem orta yuvarlağa gider, iki kaptan ve dördüncü hakem yanına gelir, hakem topu yere vurup sekmesine bakar (ıslakta/karda top az seker, suda kalır)
  if(ZK){const hx=W/2,hy=H/2+6,h=G.hakem;G.hakemHedef={x:hx,y:hy};
   K.kap.forEach((c,k)=>{if(c)yuru(c,hx+(k?11:-11),hy+3,1);});
@@ -3078,7 +3083,7 @@ function secCiz(){
 function hizliMac(){takimSec('1) SENİN TAKIMIN',a=>{takimSec('2) RAKİP',b=>{if(a===b)return;macOyna(a,b,()=>ekran('ana'));});});}
 function macOyna(ben,rakip,sonra,opts){
  ekran(null);
- onMacBitti=(s,terk,olay,pen)=>{G=null;$('oyun').style.display='none';if(terk){sonra(null);return;}const d=opts&&opts.dep;sonucGoster(d?rakip:ben,d?ben:rakip,d?[s[1],s[0]]:s,()=>sonra(s,pen),d&&pen?[pen[1],pen[0]]:pen,olay);};
+ onMacBitti=(s,terk,olay,pen)=>{if(window._ertelendi){window._ertelendi=0;G=null;$('oyun').style.display='none';alert('🌨️ MAÇ ERTELENDİ\n\n'+ben.ad+' - '+rakip.ad+'\nTipi nedeniyle hakem maçı durdurdu.\nKarşılaşma ileri bir tarihte, sakin havada oynanıyor.');macOyna(ben,rakip,sonra,Object.assign({},opts||{},{hava:'kar'}));return;}G=null;$('oyun').style.display='none';if(terk){sonra(null);return;}const d=opts&&opts.dep;sonucGoster(d?rakip:ben,d?ben:rakip,d?[s[1],s[0]]:s,()=>sonra(s,pen),d&&pen?[pen[1],pen[0]]:pen,olay);};
  macBaslat(ben,rakip,Object.assign({sure:60*150,yt:true},opts||{}));
 }
 function macOzetHtml(olay){const E=(olay||[]).filter(o=>o&&o.ad);if(!E.length)return '';const ik={gol:'⚽',sari:'🟨',kirmizi:'🟥',asist:'🎯',sakat:'🚑'};const sat=k=>{const L=E.filter(o=>o.k===k&&ik[o.tip]&&o.tip!=='asist').sort((x,y)=>(x.dk||0)-(y.dk||0)||(x.tip==='kirmizi')-(y.tip==='kirmizi'));const out=[],sy={};
@@ -6103,7 +6108,7 @@ function macOnuAnim(sonra){if(!G||!G.T){sonra&&sonra();return;}G.durdu=true;cons
    x.fillStyle='#3b4258';x.fillRect(40,30,304,90);x.fillStyle='#2b3044';for(let i=0;i<12;i++)x.fillRect(48+i*25,40,14,70);x.fillStyle=SK[1];x.fillRect(40,26,304,6);
    x.fillStyle='#fff';x.font='8px monospace';const w=x.measureText(st.toUpperCase()).width;x.fillText(st.toUpperCase(),192-w/2,22);
    [[30,10],[354,10]].forEach(([a,b2])=>{x.fillStyle='#ccc';x.fillRect(a,b2,2,40);x.fillStyle='#fff7c2';x.fillRect(a-6,b2-4,14,5);});
-   x.fillStyle='#555';x.fillRect(0,150,384,40);x.fillStyle='#ddd';for(let i=0;i<12;i++)x.fillRect(i*34+((fr*2)%34),169,16,2);x.fillStyle='#4a6a3a';x.fillRect(0,120,384,30);x.fillRect(0,190,384,26);
+   x.fillStyle='#555';x.fillRect(0,150,384,40);x.fillStyle='#ddd';for(let i=0;i<12;i++)x.fillRect(i*34+((fr*2)%34),169,16,2);const _kr=G&&G.hava==='kar';x.fillStyle=_kr?'#e9eef5':'#4a6a3a';x.fillRect(0,120,384,30);x.fillRect(0,190,384,26);if(_kr){x.fillStyle='#f4f7fb';x.fillRect(40,28,304,4);x.fillRect(30,10,2,2);x.fillRect(354,10,2,2);x.fillStyle='rgba(235,240,248,.55)';x.fillRect(0,150,384,4);x.fillRect(0,186,384,4);x.fillStyle='rgba(255,255,255,.35)';for(let i=0;i<40;i++)x.fillRect((i*53)%384,152+((i*29)%36),3,1);}
    {const TEN=['#f1c27d','#e0b48a','#c68642','#8d5524'],SAC=['#2a1a0e','#111','#7a4a1e','#d8b25a','#5a3a1e'];const L=[];for(let i=0;i<46;i++){const h=(i*2654435761)>>>0;L.push({i,h,k:(i*7)%384<300?0:1,px:(i*41+((h>>3)%17))%376+4,py:126+((h>>6)%20)});}L.sort((a,b)=>a.py-b.py);
     L.forEach(({i,h,k,px,py})=>{const T=k?T1:T0,c1=T.c1,c2=T.c2,ten=TEN[h%4],sac=SAC[(h>>4)%5],tur=(h>>9)%4,zip=((fr>>2)+i)%8<4?1:0,y=py-(tur===2?zip:0);
      x.fillStyle='#222';x.fillRect(px,y+5,1,2);x.fillRect(px+2,y+5,1,2);x.fillStyle=c1;x.fillRect(px-1,y,5,5);x.fillStyle=c2;x.fillRect(px+1,y,1,5);x.fillStyle=ten;x.fillRect(px,y-3,3,3);x.fillStyle=sac;x.fillRect(px,y-4,3,1);x.fillRect(px,y-3,1,1);x.fillStyle='#111';x.fillRect(px+1,y-2,1,1);x.fillRect(px+2,y-2,1,1);
@@ -6112,6 +6117,7 @@ function macOnuAnim(sonra){if(!G||!G.T){sonra&&sonra();return;}G.durdu=true;cons
      else if(tur===2){x.fillStyle=ten;x.fillRect(px-2,y-5,1,3);x.fillRect(px+4,y-5,1,3);}
      else{/* meşale */x.fillStyle=ten;x.fillRect(px+4,y-3,1,3);x.fillStyle='#555';x.fillRect(px+4,y-6,1,3);x.fillStyle=(fr+i)%4<2?'#ff4b1a':'#ffb21a';x.fillRect(px+3,y-8,3,2);x.fillStyle='rgba(220,220,220,.35)';x.fillRect(px+3,y-12-((fr+i)%6),3,3);}});}
    const p0=Math.min(70,-60+fr*1.6),p1=Math.max(250,440-fr*1.6);otob(p0,152,T0,1);otob(p1,170,T1,-1);{x.fillStyle='#1a1d28';x.fillRect(170,96,44,24);x.fillStyle='#ffe9a8';x.fillRect(172,98,40,20);x.fillStyle='#c9a64a';x.fillRect(170,94,44,2);x.fillStyle='#fff';x.font='4px monospace';x.fillText('GİRİŞ',184,93);
+   if(G&&G.hava==='kar'){x.fillStyle='#fff';const nn=G.tipi?140:70;for(let i=0;i<nn;i++){const sx=G.tipi?((i*97-fr*(3+(i%3)))%384+384)%384:((i*97+Math.sin(fr*.03+i)*6)%384+384)%384,sy=((i*61+fr*(G.tipi?1.6:0.8)*(1+(i%3)*.3))%216);x.fillRect(Math.round(sx),Math.round(sy),i%4?1:2,i%4?1:2);}if(G.tipi){x.fillStyle='rgba(235,240,250,.22)';x.fillRect(0,0,384,216);}}
     [[T0,82,154,81],[T1,262,172,119]].forEach(([T,bx,by,t0],ti)=>{const e=fr-t0-8;if(e<0)return;for(let j=0;j<9;j++){const u=e-j*9;if(u<0)continue;const dx=192+(j%3-1)*5-bx,dy=116-by,L=Math.hypot(dx,dy),t=Math.min(1,u*1.1/L);if(t>=1)continue;const px=Math.round(bx+dx*t),py=Math.round(by+dy*t),ad=(u>>2)%2;
      x.fillStyle='#111';x.fillRect(px,py+4,1,2-ad);x.fillStyle='#111';x.fillRect(px+2,py+4,1,1+ad);x.fillStyle=j===8?'#1d2330':(T.c1);x.fillRect(px-1,py,5,4);if(j<8){x.fillStyle=T.c2;x.fillRect(px+1,py,1,4);}x.fillStyle='#e0b48a';x.fillRect(px,py-3,3,3);x.fillStyle='#2a1a0e';x.fillRect(px,py-4,3,1);x.fillStyle='#333';x.fillRect(px+3,py+1,2,3);}});}
    tx.textContent=fr<110?`🚌 ${T0.t.ad} otobüsü stada ulaştı · taraftarlar meşalelerle karşılıyor`:`🚌 ${T1.t.ad} kafilesi de geldi · ${st} hazır!`;}
