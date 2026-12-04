@@ -6522,7 +6522,7 @@ function favSVG(t,p){const F=(formalar(t)||[])[0]||{c1:t.c1||'#c8102e',c2:t.c2||
  ${R(10,31,5,5,ten)}${R(17,31,5,4,ten)}
  ${R(10,35,5,8,cor)}${R(17,34,5,7,cor)}${R(10,38,5,1,c2)}${R(17,37,5,1,c2)}
  ${R(9,43,7,3,'#111')}${R(17,41,7,3,'#111')}${R(12,44,3,1,'#ffd23f')}${R(20,42,3,1,'#ffd23f')}
- <g transform="translate(25 42)">${R(-3,0,7,7,'#eef0f3')}${R(-2,-1,5,1,'#eef0f3')}${R(-2,7,5,1,'#eef0f3')}${R(-1,2,2,2,'#e8322b')}${R(2,4,1,1,'#1c2440')}${R(-2,5,1,1,'#1c2440')}${R(2,0,1,1,'#7fc4ec')}</g>
+ ${(()=>{window._favTop=window._favTop||{};const k=t.lig||'GENEL';let u=window._favTop[k];if(u==null){u=window._favTop[k]=(typeof topOnizleme==='function'?topOnizleme(k,72):'')||'';}return u?`<image href="${u}" x="20.5" y="40" width="10" height="10" style="image-rendering:pixelated"/>`:`<g transform="translate(25 42)">${R(-3,0,7,7,'#eef0f3')}${R(-2,-1,5,1,'#eef0f3')}${R(-2,7,5,1,'#eef0f3')}${R(-1,2,2,2,'#e8322b')}${R(2,4,1,1,'#1c2440')}${R(-2,5,1,1,'#1c2440')}${R(2,0,1,1,'#7fc4ec')}</g>`;})()}
  </svg>`;}
 function favSec(){takimSec('FAVORİ OYUNCU: TAKIM SEÇ',t=>{const K=(bazKadro(t.i)||[]).slice().sort((a,b)=>b.g-a.g);
  secimModal('⭐ FAVORİ OYUNCU · '+t.ad,'Ana menüde duracak oyuncuyu seç.',K.slice(0,22).map(p=>({t:`${p.ad} · ${p.mv} · ${p.g}`,f:()=>{favYaz({ti:t.i,id:p.id});ekran('ana');pesMenu();}})).concat([{t:'GERİ',renk:'#555',f:()=>{ekran('ana');pesMenu();}}]));});}
