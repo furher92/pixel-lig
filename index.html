@@ -6180,21 +6180,28 @@ function statManzara(sonra){if(!G||!G.T||GRAFIK<=0){sonra&&sonra();return;}G.dur
    if(kar){g.fillStyle='#f4f7fb';g.fillRect(x,y,w,1);}}
   if(CTR==='kubbe')[60,250].forEach(x=>{g.fillStyle='#c8a440';g.fillRect(x,72,10,26);g.fillStyle='#2f6fb2';g.beginPath();g.arc(x+5,72,6,Math.PI,0);g.fill();g.fillStyle='#d23b3b';g.beginPath();g.arc(x+18,78,4,Math.PI,0);g.fill();g.fillRect(x+14,78,8,20);});
   if(CTR==='yel'){g.fillStyle='#7a5a3a';g.fillRect(330,74,5,24);g.save();g.translate(332,76);g.rotate(f*.05);g.fillStyle='#f4f4f4';for(let k=0;k<4;k++){g.rotate(Math.PI/2);g.fillRect(-1,0,2,12);}g.restore();}
-  // STAT
-  const sx=192,sy=150,rx=TIP==='dort'?92:86,ry=TIP==='dort'?40:44,ana=EV.c1||'#c8102e';
-  g.fillStyle='rgba(0,0,0,.35)';g.beginPath();g.ellipse(sx+6,sy+8,rx,ry,0,0,7);g.fill();
-  const sekil=(k,dol)=>{g.beginPath();if(TIP==='dort'){const w=rx*k,hh=ry*k,r=12*k;g.moveTo(sx-w+r,sy-hh);g.arcTo(sx+w,sy-hh,sx+w,sy+hh,r);g.arcTo(sx+w,sy+hh,sx-w,sy+hh,r);g.arcTo(sx-w,sy+hh,sx-w,sy-hh,r);g.arcTo(sx-w,sy-hh,sx+w,sy-hh,r);}else if(TIP==='atnali'){g.ellipse(sx,sy,rx*k,ry*k,0,-Math.PI*.12,Math.PI*1.12,false);g.lineTo(sx+rx*k*.95,sy-ry*k*.05);}else g.ellipse(sx,sy,rx*k,ry*k,0,0,7);g.fillStyle=dol;g.fill();};
-  sekil(1,'#d7dbe2');sekil(.97,cati?'#eef1f5':'#9aa1ad');
-  // dış cephe şeridi (takım rengi) ve tribün halkası
-  g.save();sekil(1,'rgba(0,0,0,0)');g.clip();g.fillStyle=ana;g.fillRect(sx-rx,sy+ry*.55,rx*2,5);g.fillStyle='rgba(255,255,255,.5)';for(let i=0;i<26;i++)g.fillRect(sx-rx+i*7,sy+ry*.55+1,1,3);g.restore();
-  if(cati){g.save();sekil(.97,'rgba(0,0,0,0)');g.clip();g.fillStyle=vk==='gece'?'#1b2740':'#2b3f63';for(let i=-12;i<12;i++)for(let j=-6;j<6;j++)if((i+j)%2===0||buyuk)g.fillRect(sx+i*7,sy+j*7,6,6);g.restore();}
-  sekil(.66,kar?'#e6ecf3':'#6b4a5a');if(!cati){const r3=R(5);g.save();sekil(.66,'rgba(0,0,0,0)');g.clip();for(let i=0;i<500;i++){g.fillStyle=['#ff4fa3','#ffd23f','#fff',ana,'#2a2d36'][(r3()*5)|0];g.fillRect(sx-rx+r3()*rx*2,sy-ry+r3()*ry*2,1,1);}g.restore();}
-  // saha açıklığı
-  const pw=rx*.62,ph=ry*.56;if(TIP==='pist'){g.fillStyle='#a8473a';g.beginPath();g.ellipse(sx,sy,pw+8,ph+7,0,0,7);g.fill();}
-  g.fillStyle=kar?'#f1f5fa':'#2f9d4a';g.fillRect(sx-pw,sy-ph,pw*2,ph*2);if(!kar){g.fillStyle='#2a8a43';for(let i=0;i<8;i++)if(i%2)g.fillRect(sx-pw+i*pw/4,sy-ph,pw/4,ph*2);}
-  g.strokeStyle=kar?'#e26a1a':'rgba(255,255,255,.85)';g.lineWidth=.6;g.strokeRect(sx-pw+2,sy-ph+2,pw*2-4,ph*2-4);g.beginPath();g.moveTo(sx,sy-ph+2);g.lineTo(sx,sy+ph-2);g.stroke();g.beginPath();g.arc(sx,sy,5,0,7);g.stroke();
-  if(cati){g.fillStyle='rgba(255,255,255,.9)';g.save();g.globalAlpha=.9;g.lineWidth=2;g.strokeStyle='#f6f8fb';sekil(.66,'rgba(0,0,0,0)');g.stroke();g.restore();}
-  if(vk==='gece'||vk==='aksam'){g.fillStyle='rgba(255,240,190,.18)';g.beginPath();g.ellipse(sx,sy,rx*.75,ry*.75,0,0,7);g.fill();[[-1,-1],[1,-1],[-1,1],[1,1]].forEach(([a,b2])=>{g.fillStyle='#fff7c8';g.fillRect(sx+a*rx*.8,sy+b2*ry*.8,3,2);});}
+  // STAT (eğik kuş bakışı: önce cephe yüksekliği, sonra çatı halkası, sonra içerideki saha)
+  const sx=192,sy=146,rx=TIP==='dort'?88:84,ry=TIP==='dort'?34:36,HY=14,ana=EV.c1||'#c8102e',ac2=EV.c2||'#fff';
+  const yol=(k,oy)=>{g.beginPath();if(TIP==='dort'){const w=rx*k,hh=ry*k,r=16*k,y0=sy+oy;g.moveTo(sx-w+r,y0-hh);g.arcTo(sx+w,y0-hh,sx+w,y0+hh,r);g.arcTo(sx+w,y0+hh,sx-w,y0+hh,r);g.arcTo(sx-w,y0+hh,sx-w,y0-hh,r);g.arcTo(sx-w,y0-hh,sx+w,y0-hh,r);g.closePath();}else g.ellipse(sx,sy+oy,rx*k,ry*k,0,0,Math.PI*2);};
+  g.fillStyle='rgba(0,0,0,.35)';g.beginPath();g.ellipse(sx+5,sy+HY+6,rx+4,ry+4,0,0,7);g.fill();
+  // cephe: alt kenardan yukarı katmanlar (yükseklik hissi)
+  for(let k=HY;k>=0;k--){yol(1,k);g.fillStyle=k===HY?'#1d222c':k>HY*.55?(vk==='gece'?'#2b3243':'#8f97a6'):ana;g.fill();}
+  // cephe sütunları
+  g.save();yol(1,HY);g.clip();g.fillStyle='rgba(0,0,0,.25)';for(let a=0;a<40;a++){const x=sx+Math.cos(a/40*Math.PI)*rx;g.fillRect(x-.5,sy,1,HY+ry);}g.restore();
+  if(vk==='gece'||vk==='aksam'){g.save();yol(1,HY*.4);g.clip();g.fillStyle='rgba(255,230,150,.55)';for(let a=0;a<30;a++){const x=sx-rx+a*(rx*2/30);g.fillRect(x,sy+ry*.2,2,ry);}g.restore();}
+  // çatı / üst halka
+  yol(1,0);g.fillStyle=cati?(vk==='gece'?'#cfd6e2':'#eef1f5'):'#a7aebb';g.fill();
+  if(cati){g.save();yol(1,0);g.clip();g.fillStyle=vk==='gece'?'#26334f':'#33486e';for(let a=0;a<36;a++){const t0=a/36*Math.PI*2,t1=(a+.8)/36*Math.PI*2;g.beginPath();g.moveTo(sx+Math.cos(t0)*rx*.72,sy+Math.sin(t0)*ry*.72);g.lineTo(sx+Math.cos(t0)*rx*.95,sy+Math.sin(t0)*ry*.95);g.lineTo(sx+Math.cos(t1)*rx*.95,sy+Math.sin(t1)*ry*.95);g.lineTo(sx+Math.cos(t1)*rx*.72,sy+Math.sin(t1)*ry*.72);g.fill();}g.restore();}
+  // iç tribün (açık çatıda seyirci)
+  yol(.7,0);g.fillStyle=cati?'#3c2f44':'#5a4658';g.fill();if(!cati||true){const r3=R(5);g.save();yol(.7,0);g.clip();for(let i=0;i<420;i++){g.fillStyle=['#ff4fa3','#ffd23f','#fff',ana,ac2,'#2a2d36'][(r3()*6)|0];g.fillRect(sx-rx*.7+r3()*rx*1.4,sy-ry*.7+r3()*ry*1.4,1,1);}g.restore();}
+  if(TIP==='atnali'){g.fillStyle=kar?'#e6ecf3':'#4a5a44';g.beginPath();g.moveTo(sx+rx*.5,sy-ry*.55);g.lineTo(sx+rx*1.02,sy-ry*.2);g.lineTo(sx+rx*1.02,sy+ry*.2);g.lineTo(sx+rx*.5,sy+ry*.55);g.fill();}
+  // saha (iç halkaya oturan dikdörtgen)
+  const pw=rx*.5,ph=ry*.42;if(TIP==='pist'){g.fillStyle='#a8473a';yol(.62,0);g.fill();}
+  g.fillStyle=kar?'#f1f5fa':'#2f9d4a';g.fillRect(sx-pw,sy-ph,pw*2,ph*2);if(!kar){g.fillStyle='#2a8a43';for(let i=0;i<10;i+=2)g.fillRect(sx-pw+i*pw/5,sy-ph,pw/5,ph*2);}
+  g.strokeStyle=kar?'#e26a1a':'rgba(255,255,255,.85)';g.lineWidth=.6;g.strokeRect(sx-pw+1.5,sy-ph+1.5,pw*2-3,ph*2-3);g.beginPath();g.moveTo(sx,sy-ph+1.5);g.lineTo(sx,sy+ph-1.5);g.stroke();g.beginPath();g.ellipse(sx,sy,4,3,0,0,7);g.stroke();
+  // çatı iç kenarı (gölge) ve ışıklar
+  g.strokeStyle='rgba(0,0,0,.35)';g.lineWidth=1.5;yol(.7,0);g.stroke();
+  if(vk==='gece'||vk==='aksam'){g.fillStyle='rgba(255,240,190,.16)';yol(.7,0);g.fill();[[-1,-1],[1,-1],[-1,1],[1,1]].forEach(([a,b2])=>{g.fillStyle='#fff7c8';g.fillRect(sx+a*rx*.62,sy+b2*ry*.62,2,1);});}
   if(kar||yag){g.fillStyle=kar?'#fff':'rgba(200,220,255,.6)';for(let i=0;i<120;i++){const x=(i*41+f*(kar?.6:3))%444-30,y=(i*23+f*(kar?1:5))%240-20;g.fillRect(x,y,1,kar?1:3);}}
   g.restore();
   g.fillStyle='rgba(0,0,0,.55)';g.fillRect(0,196,384,20);g.font='bold 9px "Press Start 2P",monospace';g.fillStyle='#fff';g.textBaseline='middle';g.fillText((ST.ad||'').toLocaleUpperCase('tr'),8,206);g.font='6px monospace';g.fillStyle='#ffd23f';const kap=(ST.kap||0).toLocaleString('tr');const t2=(ULKE_AD&&ULKE_AD[u]?ULKE_AD[u]+' · ':'')+kap+' kişilik';g.fillText(t2,384-8-g.measureText(t2).width,206);
