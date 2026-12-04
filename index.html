@@ -1707,7 +1707,7 @@ function baskanGorusme(s){const B=s.baskanBekle;s.baskanBekle=null;s.baskanSon=B
 
 function hazirlikOyna(){const s=KRY();const gb=takimGucu(s.ti,s),ad=ALL.filter(t=>t.lig!==s.lig&&!HAVUZ(t.lig)&&LEAGUES.some(l=>l.id===t.lig)&&Math.abs(t.rt-gb)<8).sort(()=>Math.random()-.5).slice(0,3);if(ad.length<3){hazirlikAtla();return;}
  secimModal('🏟️ PİKSEL YAZ KUPASI',`Yarı final rakibin: <b>${ad[0].ad}</b><br>Diğer yarı final: ${ad[1].ad} - ${ad[2].ad}`,[{t:'⚽ MAÇLARI OYNA',f:()=>hazirlikCanli(ad)},{t:'⏩ SİMÜLE ET',renk:'#555',f:()=>hazirlikSim()}]);}
-function hazirlikAyar(sonra){const s=KRY();const ben=ALL[s.ti];const st=[[ben,'🏠 '+stadyum(ben).ad]];ALL.filter(t=>KADEME(t.lig||'')===1&&t.i!==s.ti).sort((a,b)=>b.rt-a.rt).slice(0,40).forEach(t=>st.push([t,stadyum(t).ad+' ('+t.kod+')']));
+function hazirlikAyar(sonra,benT,rakT){const s=benT?{ti:benT.i}:KRY();const ben=ALL[s.ti];const st=[[ben,'🏠 '+stadyum(ben).ad]];(rakT?[rakT]:[]).concat(ALL.filter(t=>KADEME(t.lig||'')===1&&t.i!==s.ti&&t!==rakT)).sort((a,b)=>b.rt-a.rt).slice(0,40).forEach(t=>st.push([t,stadyum(t).ad+' ('+t.kod+')']));
  const HV=[['','🎲 Mevsime göre'],['acik','☀️ Açık'],['sicak','🔥 Sıcak'],['yagmur','🌧️ Yağmurlu'],['kar','❄️ Karlı'],['tipi','🌨️ Tipi']];const VK=[['','🎲 Rastgele'],['sabah','🌅 Sabah'],['ogle','☀️ Öğle'],['aksam','🌇 Akşam'],['gece','🌙 Gece']];const TP=[['','⚽ Lig topu'],...Object.keys(TOP_DESEN).map(k=>[k,TOP_DESEN[k].ad])];
  const d=document.createElement('div');d.style.cssText='position:fixed;inset:0;z-index:9995;background:rgba(5,7,15,.92);display:flex;align-items:center;justify-content:center';
  const sel=(id,L)=>`<select id="${id}" style="width:100%;margin:3px 0 9px;padding:5px;background:#1a1f3a;color:#fff;border:1px solid #ffd23f;font-size:10px">${L.map((x,i)=>`<option value="${i}">${x[1]}</option>`).join('')}</select>`;
@@ -3083,7 +3083,7 @@ function secCiz(){
  const L=LEAGUES[secLig];
  $('takimlar').innerHTML=`<div class="ligad">${ligLogo(L.id,18)} ${L.ad} 26/27 · ${L.t.length} takım</div>`+L.t.map(t=>`<button class="tbtn" style="--tc:${t.c1};--tc2:${t.c2}" onclick="secCb(ALL[${t.i}])">${chip(t)}<span class="tad">${t.ad}</span><span class="grc">${t.rt}</span></button>`).join('');
 }
-function hizliMac(){takimSec('1) SENİN TAKIMIN',a=>{takimSec('2) RAKİP',b=>{if(a===b)return;macOyna(a,b,()=>ekran('ana'));});});}
+function hizliMac(){takimSec('1) SENİN TAKIMIN',a=>{takimSec('2) RAKİP',b=>{if(a===b)return;hazirlikAyar(o=>{macOyna(a,b,()=>{window._hzTop=null;ekran('ana');},o);},a,b);});});}
 function macOyna(ben,rakip,sonra,opts){
  ekran(null);
  onMacBitti=(s,terk,olay,pen)=>{if(window._ertelendi){window._ertelendi=0;G=null;$('oyun').style.display='none';alert('🌨️ MAÇ ERTELENDİ\n\n'+ben.ad+' - '+rakip.ad+'\nTipi nedeniyle hakem maçı durdurdu.\nKarşılaşma ileri bir tarihte, sakin havada oynanıyor.');macOyna(ben,rakip,sonra,Object.assign({},opts||{},{hava:'kar'}));return;}G=null;$('oyun').style.display='none';if(terk){sonra(null);return;}const d=opts&&opts.dep;sonucGoster(d?rakip:ben,d?ben:rakip,d?[s[1],s[0]]:s,()=>sonra(s,pen),d&&pen?[pen[1],pen[0]]:pen,olay);};
