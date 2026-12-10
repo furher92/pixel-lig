@@ -6148,7 +6148,7 @@ function tarihceHtml(s){const ULS=Object.keys(MUZE_V),tk=(k,u)=>ALL.find(z=>z.ko
  return `<style>${_css.join('')}</style>`+h;}
 // SSCB dönemi (eski dönem) lig ve kupa şampiyonlukları — kurgusal kulüplerin gerçek karşılıkları
 const SSCB_K={MKR:[12,10],MDN:[11,6],MSO:[7,5],MDY:[0,2],NEV:[1,1]};
-function kupaMuzeHtml(s,tm){const T=TT(s.ti);if(!T)return '';const v=muzeV(T),M=(s.muze||[]);
+function kupaMuzeHtml(s,tm){const T=TT(s.ti);if(!T)return '';const v=muzeV(T);let M=(s.muze||[]);try{const KK=(s.men&&s.men.kupalar)||[];if(KK.length){const X=KK.map(x=>{const r=/^🏆 (.+?) (\d{4})/u.exec(x);if(!r)return null;const o=M.find(m=>m.ad===r[1]);return {ad:r[1],u:o&&o.u};}).filter(Boolean);if(X.length>=M.length)M=X;}}catch(e){}
  const say={};M.forEach(m=>{say[m.ad]=(say[m.ad]||0)+1;});
  const raf=(ik,n,ad)=>`<div style="background:#141c38;border:1px solid #2c3a6a;border-radius:6px;padding:6px 8px;min-width:84px;text-align:center"><div style="font-size:16px">${ik}</div><div style="font-size:12px;color:#ffd23f">×${n}</div><div style="font-size:7px;opacity:.8">${ad}</div></div>`;
  const _u=ULK(T.lig),_LG=LEAGUES.find(l=>ULK(l.id)===_u&&!/\d/.test(l.id)),_lk=_LG?kupaTur(_LG.ad):['kupa',['#d9dde3','#ffd23f']],sv=x=>`<span style="display:inline-block;width:30px;height:30px">${x}</span>`;
