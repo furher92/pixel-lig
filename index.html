@@ -1013,7 +1013,7 @@ function ofsaytVer(p){if(G.seri){G.ofs=null;return;}yorum('Yan hakem bayrağı k
  G.faz='dur';G.fazT=95;G.banner='OFSAYT!';G.alt=(p.ad?p.ad+' · ':'')+G.T[p.k].t.kod;G.kuy=[];G.ofsSay=(G.ofsSay||0)+1;
  G.restart={tip:'FRİKİK',k:1-p.k,x:clamp(p.x,ML+6,MR-6),y:clamp(p.y,MT+6,MB-6)};hakemIsaret('yon',p.k?1:-1);itirazBasla(p.k,.35);try{const sn=G.ofsSnap;if(sn&&sn.k===p.k&&sn.xs[p.id]!=null&&!G.iki){const ax=sn.xs[p.id],cm=Math.max(1,Math.round(Math.abs(ax-sn.hat)*11));const _py=(sn.pz||[]).find(e=>e[0]===p);G.saot={pz:sn.pz,tz:sn.tz,hat:sn.hat,ax,y:_py?_py[2]:p.y,k:p.k,ad:p.ad||'',cm,t:300};G.fazT=60;
   G.kuy.push({b:'YARI OTOMATİK OFSAYT',t:110,f:()=>{G.alt='Sistem: pasın çıktığı anda '+(G.saot?G.saot.ad:'hücumcu')+' son ikinci savunmacının önünde';sesTon(880,60,.15,'square',.04);}});
-  G.kuy.push({b:'OFSAYT · 3D ÇİZGİ',t:130,f:()=>{G.alt='Fark: '+(G.saot?G.saot.cm:'?')+' cm · yan hakemin kararı doğrulandı';}});}}catch(e){}}
+  G.kuy.push({b:'OFSAYT · 3D ANİMASYON',t:130,f:()=>{G.alt='Fark: '+(G.saot?G.saot.cm:'?')+' cm · yan hakemin kararı doğrulandı';}});}}catch(e){}}
 function kavgaAday(k){const K=G.kavga||{x:G.top.x,y:G.top.y};let b=null,bd=1e9;G.P.forEach(p=>{if(p.k!==k||p.rol==='GK'||p.atildi||p.kirBek||p.sari>=1)return;const d=Math.hypot(p.x-K.x,p.y-K.y);if(d<bd){bd=d;b=p;}});return b;}
 function kavgaGuncelle(){const K=G.kavga;if(!K)return;if(--K.t<=0){G.kavga=null;return;}
  G.P.forEach(p=>{if(p.rol==='GK')return;const d=Math.hypot(p.x-K.x,p.y-K.y);if(d>120)return;const tx=K.x+Math.sin(p.id*1.7)*10+rnd(-1.5,1.5),ty=K.y+Math.cos(p.id*2.3)*8+rnd(-1.5,1.5);const dx=tx-p.x,dy=ty-p.y,q=Math.hypot(dx,dy)||1;
