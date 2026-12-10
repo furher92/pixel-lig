@@ -3201,11 +3201,10 @@ function koHtml(L,ben){if(!L||!L.length)return '';const T=[];L.forEach(m=>{let g
   return `<div class="fmKoM ${m.a===ben||m.b===ben?'fmBenK':''}"><span class="${m.w===m.a?'fmW':''}">${ad(m.a)}</span><b>${sk}</b><span class="${m.w===m.b?'fmW':''}" style="text-align:right">${ad(m.b)}</span>${det?`<div class="fmKoD">${det}</div>`:''}</div>`;}).join('')}</div>`).join('')+`</div>`;}
 function koSim(es,tur,iki,seed){const R0=Math.random;Math.random=tohum(seed);const out=[];try{es.forEach(([a,b])=>{if(iki){const r1=simMac({rt:ALL[a].rt},{rt:ALL[b].rt}),r2=simMac({rt:ALL[b].rt},{rt:ALL[a].rt}),t0=r1[0]+r2[1],t1=r1[1]+r2[0];let w=t0>t1?a:t1>t0?b:null,pen=false;if(w==null){pen=true;w=Math.random()<.5+(ALL[a].rt-ALL[b].rt)/120?a:b;}out.push({tur,a,b,r1,r:r2,t:[t0,t1],w,pen});}
  else{const r=simMac({rt:ALL[a].rt},{rt:ALL[b].rt});let w=r[0]>r[1]?a:r[1]>r[0]?b:null,pen=false;if(w==null){pen=true;w=Math.random()<.5+(ALL[a].rt-ALL[b].rt)/120?a:b;}out.push({tur,a,b,r,w,pen});}});}finally{Math.random=R0;}return out;}
-/* Furkan kariyeri: 2028/29 namağlup şampiyon Moskova Mavi-Beyaz Doğu kupasında yenilmez (kullanıcı isteği) */
+/* Furkan kariyeri: 2028/29 şampiyonu Moskova Mavi-Beyaz Kutup Yıldızı Kupası'na alınır; maçları ADİL hesaplanır (zorla galibiyet 10 Ara'da kaldırıldı: "kendi elleriyle kazansınlar") */
 function _mbId(s){try{if(!s||!furkanMi(s))return null;const t=ALL.find(x=>x.ad==='Moskova Mavi-Beyaz');return t?t.i:null;}catch(e){return null;}}
-function _mbKO(L,mb){if(mb==null)return L;L.forEach(o=>{if(o.a!==mb&&o.b!==mb)return;const ev=o.a===mb;o.w=mb;o.pen=false;if(o.r1){o.r1=ev?[2,0]:[0,2];o.r=ev?[0,1]:[1,0];o.t=ev?[3,0]:[0,3];}else o.r=ev?[2,0]:[0,2];});return L;}
 function doguSimKO(s,di,T){const h=s.hafta||0;if(h<=wHes(s,.68))return [];const ls=T.gr.map(g=>sirala(T.tab,g).map(r=>r.i));const sd=(s.sezon||2026)*97+di*13;
- const mb=_mbId(s);const sf=_mbKO(koSim([[ls[1][1],ls[0][0]],[ls[0][1],ls[1][0]]],'Yarı Final',true,sd+1),mb);let L=sf;if(h>wHes(s,.82))L=L.concat(_mbKO(koSim([[sf[0].w,sf[1].w]],'Final',false,sd+2),mb));return L;}
+ const sf=koSim([[ls[1][1],ls[0][0]],[ls[0][1],ls[1][0]]],'Yarı Final',true,sd+1);let L=sf;if(h>wHes(s,.82))L=L.concat(koSim([[sf[0].w,sf[1].w]],'Final',false,sd+2));return L;}
 function avrSimKO(s,kod,T){const h=s.hafta||0,_k=avrKoAc(s),K=[0,0,0,0,0,0,0,0].concat(_k.map(x=>x-1));if(h<=K[8])return [];const sr=sirala(T.tab,T.ids).map(r=>r.i),sd=(s.sezon||2026)*89+kod.length*7;let L=[];
  const po=koSim(Array.from({length:8},(_,i)=>[sr[23-i],sr[8+i]]),'Play-off',true,sd+1);L=L.concat(po);if(h<=K[9])return L;
  const r16=koSim(Array.from({length:8},(_,i)=>[po[i].w,sr[7-i]]),'Son 16',true,sd+2);L=L.concat(r16);if(h<=K[10])return L;
@@ -6708,7 +6707,7 @@ function doguLej(di){return '<div class="lej"><span class="ucl">■</span> Yarı
 function doguSimT(s,di,oyn){const d=DOGU_KUPA[di],key='dg|'+di+'|'+s.sezon+'|'+oyn;window._dtC=window._dtC||{};let T=window._dtC[key];if(T)return T;
  const sr=lig=>doguSira(s,lig);
  const R0=Math.random;Math.random=tohum(9973*(di+1)+(s.sezon||2026)*31);try{const _n=i=>i!==s.ti;const _C=doguKatilim(s).C[di];void sr;const _mb0=_mbId(s),_C2=(di===0&&_mb0!=null&&_mb0!==s.ti&&!_C.includes(_mb0))?[_mb0].concat(_C):_C;const ids=(_C2.includes(s.ti)?_C2.filter(_n):_C2.filter(_n).slice(0,8)).sort((a,b)=>ALL[b].rt-ALL[a].rt),gr=[[],[]];for(let k=0;k<4;k++){const tor=karistir(ids.slice(k*2,k*2+2));tor.forEach((x,j)=>gr[j]&&gr[j].push(x));}
-  const tab={};const _mb=_mbId(s);gr.forEach(g=>{const F=bkFik(g);for(let r=0;r<oyn&&r<F.length;r++)F[r].forEach(([a,b])=>{const rr=simMac({rt:ALL[a].rt},{rt:ALL[b].rt});isle(tab,a,b,a===_mb?[Math.max(2,rr[0]),0]:b===_mb?[0,Math.max(2,rr[1])]:rr);});});T=window._dtC[key]={gr,tab};}finally{Math.random=R0;}return T;}
+  const tab={};gr.forEach(g=>{const F=bkFik(g);for(let r=0;r<oyn&&r<F.length;r++)F[r].forEach(([a,b])=>isle(tab,a,b,simMac({rt:ALL[a].rt},{rt:ALL[b].rt})));});T=window._dtC[key]={gr,tab};}finally{Math.random=R0;}return T;}
 // V10.1: Doğu grubunda 3. olan takım bir alt Doğu kupasına düşer: iki 3. ile alt kupanın grup 2.'leri play-off oynar, kazananlar yarı finalde grup 1.'leriyle eşleşir
 function doguDus(s,c){if(c.kod!=='DK'||!c.lig||!c.lig.siralar||s.kp.DK2)return;const di=DOGU_KUPA.findIndex(d=>d.ad===c.ad);if(di<0||di>1)return;const S=c.lig.siralar,gi=S.findIndex(g=>g.indexOf(s.ti)===2);if(gi<0)return;
  const alt=DOGU_KUPA[di+1],T=doguSimT(s,di+1,6),ls=T.gr.map(g=>sirala(T.tab,g).map(r=>r.i)),u3=S[1-gi][2];
