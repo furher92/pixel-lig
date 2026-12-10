@@ -1,5 +1,15 @@
 # Sürüm notları
 
+## V10.1.3 — 10 Aralık 2026
+- 🌎 Kondor (Libertadores) ve Pampa (Sudamericana) gerçek format: 32 takım, 8x4 grup çift devre; Kondor ilk 2 → Son 16, grup 3.sü → Pampa Eleme Play-off; Pampa grup 1.leri → Son 16, 2.ler Kondor 3.leriyle play-off; Son 16/çeyrek/yarı çift maç, final tek maç
+- 🌳 Turnuva Ağacı ve tarihçe kariyer sonuçlarıyla tutarlı; Kondor/Pampa/Güney Süper Kupası geçmişi (2015→); takvim yılı adlandırma (2026/27 sezonu = 2027 sürümü); Kulüpler Dünya Kupası kontenjan yapısı (KDK_KOTA, turnuva henüz yok)
+- 🏆 G. Amerika 10 ülke 2025 lig/kupa/süper kupa şampiyonları (web doğrulamalı)
+- 👥 Gerçek 26/27 kadrolar: Anadolu'nun kalan 14 kulübü + 12 Avrupa büyüğü (GERCEK_V=7, kayıtlı kariyer geçişi) · 21 yeni hoca (HOCA_AD_V=2)
+- 🚩 VAR faul/el kayıtları gerçek temas geometrisine bağlandı (Math.random yok); SAOT kamera ve alt bant düzeltmesi
+- 🏅 16 Asya ülkesinde süper kupa logoları ülkeye özgü motifle yeniden çizildi
+- 🩺 Transfer videosu sağlık kontrolü sahnesi yenilendi
+- 📦 Veri Paketi 3.2 · 156 lig · ⏭️ sonraki bakım 17 Aralık 2026 (V10.1.4)
+
 ## V10.1.2 — 3 Aralık 2026
 - 🏟️ 11 yeni 2. lig: Slovenya (Triglav), Bosna-Hersek (Dinarik), Arnavutluk (Kartal), Gürcistan (Kafkas), Finlandiya (Göller), Ermenistan (Ararat), Kazakistan (Bozkır), Azerbaycan (Hazar), Kıbrıs (Akdeniz), Letonya (Daugava), Litvanya (Nemunas) — her birinde kendi takımları, yükselme/düşme, lig logosu/topu, boş müze ve tarihçe
 - 🏆 Ada Lig Kupası (İngiltere) tarihçesi 1960/61, Tartan Lig Kupası (İskoçya) tarihçesi 1946/47 sezonuna kadar tamamlandı — web doğrulamalı, oyundaki kurgusal kulüp kodlarıyla
