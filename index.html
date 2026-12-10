@@ -1287,7 +1287,12 @@ function spikerSesDegis(b){try{localStorage.setItem('pl_spkSes',spikerSesAcik()?
 function spikerSes(k,onc){try{if(!SES.acik||!spikerSesAcik()||typeof G==='undefined'||!G)return;const now=Date.now();window._spkSon=window._spkSon||{};
  /* aynı cümle 25 sn içinde tekrar okunmaz (banner gidip gelince tekrara düşüyordu); konuşurken başka cümle araya girmez, sadece öncelikli olan keser */
  if(now-(window._spkSon[k]||0)<25000)return;if(window._spkA&&!window._spkA.ended&&!window._spkA.paused){if(!onc)return;try{window._spkA.pause();}catch(e){}}
- if(!onc&&now-(window._spkT||0)<9000&&k!=='sonDakika')return;window._spkT=now;window._spkSon[k]=now;const a=new Audio('spiker/'+(/^s\d\d$/.test(k)?k:'tr_'+k)+'.m4a?v='+SPK_SURUM);a.volume=.95;window._spkA=a;a.play().catch(()=>{});}catch(e){}}
+ if(!onc&&now-(window._spkT||0)<9000&&k!=='sonDakika')return;window._spkT=now;window._spkSon[k]=now;const a=spkOnYukle(k);try{a.currentTime=0;}catch(e){}a.volume=.95;window._spkA=a;a.play().catch(()=>{});}catch(e){}}
+/* gecikme düzeltmesi: kayıtlar önceden belleğe alınır, olay anında indirme beklenmez */
+const SPK_ON={};function spkYol(k){return 'spiker/'+(/^s\d\d$/.test(k)?k:'tr_'+k)+'.m4a?v='+SPK_SURUM;}
+function spkOnYukle(k){if(!SPK_ON[k]){const a=new Audio();a.preload='auto';a.src=spkYol(k);try{a.load();}catch(e){}SPK_ON[k]=a;}return SPK_ON[k];}
+function spkHepsiniYukle(){if(window._spkYuk||!spikerSesAcik())return;window._spkYuk=1;[...SPK_VAR,'korner','karambol','sonDakika'].forEach((k,i)=>setTimeout(()=>{try{spkOnYukle(k);}catch(e){}},i*60));}
+try{setTimeout(spkHepsiniYukle,2500);}catch(e){}
 function yorum(t,zorla){try{spikerEsle(t,SPK_YOR);}catch(e){}try{if(/^Korner atışı/.test(t))spikerSes(Math.random()<.5?'korner':'karambol');}catch(e){}if(!G||!t)return;if(!zorla&&G.yorumT&&G.yorumT.t>70)return;G.yorumT={txt:t,t:170};}
 const DIZ={'4-4-2':[["DF",.17,.14],["DF",.15,.38],["DF",.15,.62],["DF",.17,.86],["MF",.37,.16],["MF",.34,.4],["MF",.34,.6],["MF",.37,.84],["FW",.56,.38],["FW",.56,.62]],
 '4-3-3':[["DF",.17,.14],["DF",.15,.38],["DF",.15,.62],["DF",.17,.86],["MF",.33,.3],["MF",.31,.5],["MF",.33,.7],["FW",.55,.16],["FW",.58,.5],["FW",.55,.84]],
