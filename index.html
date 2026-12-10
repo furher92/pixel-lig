@@ -6580,6 +6580,20 @@ function statManzara(sonra,ctx){const GG=ctx?{T:[{t:ctx.ev},{t:ctx.ev}],stad:ctx
   if(f>SUR-20){g.fillStyle='#000';g.globalAlpha=(f-(SUR-20))/20;g.fillRect(0,0,384,216);g.globalAlpha=1;}
   if(f>=SUR){kapat();return;}requestAnimationFrame(kare);})();}
 // 📺 KITA KUPASI AÇILIŞ JENERİĞİ: yayın öncesi kısa jenerik — karanlık stat, yıldızlar logoda birleşir, kupa adı ve eşleşme; kendi bestemiz (koro benzeri akorlar), tıklayınca geçilir
+
+/* 10 Ara 2026: LİG İNTROSU — lig maçlarından önce lig amblemi + adı + hafta, ligin kendi maç önü teması çalar (ligMarsi) */
+function ligJenerik(sonra){try{if(!G||!G.T){sonra&&sonra();return;}const lig=G.T[0].t.lig,L=LEAGUES.find(l=>l.id===lig);if(!L){sonra&&sonra();return;}G.durdu=true;
+ let lu='';try{lu=ligMiniUri(lig)||'';}catch(e){}const A=G.T[0].t,B=G.T[1].t,SK=(typeof SKB!=='undefined'&&SKB[G.tema])||['#0b1a4a','#ffd23f'],c1=SK[0]||'#0b1a4a',c2=SK[1]||'#ffd23f';
+ let hf='';try{const s=window._krAktif&&KRY();if(s&&s.lig===lig)hf=`${s.hafta+1}. HAFTA`;}catch(e){}
+ const d=document.createElement('div');d.id='ligJen';d.style.cssText=`position:fixed;inset:0;z-index:9990;cursor:pointer;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 45%,${c1},#04060f 75%);overflow:hidden;transition:opacity .5s`;
+ d.innerHTML=`<style>@keyframes ljIn{from{transform:scale(.4);opacity:0}to{transform:scale(1);opacity:1}}@keyframes ljY{from{transform:translateY(30px);opacity:0}to{transform:none;opacity:1}}@keyframes ljI{0%{transform:translateX(-120%) skewX(-20deg)}100%{transform:translateX(220%) skewX(-20deg)}}</style>
+ <div style="position:absolute;inset:0;background:repeating-linear-gradient(115deg,rgba(255,255,255,.04) 0 40px,transparent 40px 80px)"></div><div style="position:absolute;top:0;bottom:0;width:30%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.18),transparent);animation:ljI 2.2s ease-in-out .3s 2"></div>
+ <div style="text-align:center;color:#fff;font-family:inherit;position:relative">${lu?`<div style="width:120px;height:120px;margin:0 auto;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 0 40px ${c2};animation:ljIn .7s ease-out both"><img src="${lu}" style="width:92px;height:92px;object-fit:contain"></div>`:''}
+ <div style="font-size:24px;letter-spacing:3px;margin-top:18px;text-shadow:3px 3px 0 #000;animation:ljY .6s .5s both">${L.ad.toLocaleUpperCase('tr')}</div>${hf?`<div style="font-size:11px;color:${c2};margin-top:6px;letter-spacing:2px;animation:ljY .6s .8s both">${hf}</div>`:''}
+ <div style="display:flex;align-items:center;justify-content:center;gap:14px;margin-top:20px;font-size:12px;animation:ljY .6s 1.1s both">${chip(A)} ${A.ad} <span style="color:${c2}">VS</span> ${B.ad} ${chip(B)}</div></div>
+ <div style="position:absolute;right:14px;bottom:12px;font:10px monospace;color:#9fb0d8;background:rgba(255,255,255,.08);padding:8px 10px;border-radius:4px">ATLA ▶</div>`;
+ document.body.appendChild(d);try{ligMarsi(G.tema||lig);}catch(e){}let bit=false;const kapat=()=>{if(bit)return;bit=true;document.removeEventListener('keydown',kapat);d.style.opacity='0';setTimeout(()=>{d.remove();sonra&&sonra();},450);};
+ d.addEventListener('pointerdown',kapat);document.addEventListener('keydown',kapat);setTimeout(kapat,6200);}catch(e){sonra&&sonra();}}
 function kupaJenerik(sonra){if(!G||!G.T){sonra&&sonra();return;}G.durdu=true;const tm=G.tema,im=kodLogoImg(tm),T=serTema(),A=G.T[0].t,B=G.T[1].t;
  const d=document.createElement('div');d.id='kupaJen';d.style.cssText='position:fixed;inset:0;z-index:9990;background:#04060f;cursor:pointer;display:flex;align-items:center;justify-content:center';
  const c=document.createElement('canvas');c.width=640;c.height=360;c.style.cssText='width:min(100vw,177.8vh);height:min(56.25vw,100vh);image-rendering:pixelated';d.appendChild(c);
@@ -6699,7 +6713,7 @@ function macOnuAnim(sonra){if(!G||!G.T){sonra&&sonra();return;}G.durdu=true;cons
    x.fillStyle='rgba(0,0,0,.65)';x.fillRect(0,196,384,20);x.fillStyle=SK[1];x.fillRect(0,196,4,20);x.fillStyle='#ffd23f';x.font='7px monospace';x.fillText(kim?'YORUMCU · EKREM SAHAKENAR':'SUNUCU · DENİZ MİKROFON',10,209);
    tx.textContent='🎙️ '+(kim?y2:y1);}
   if(fr>=450){bitir();return;}requestAnimationFrame(kare);};kare();}
-(function(){const _mb=macBaslat;macBaslat=function(){if(window._mbIc)return _mb.apply(this,arguments);window._mbIc=1;let r;try{r=_mb.apply(this,arguments);}finally{window._mbIc=0;}try{if(G&&G.human>=0&&!G.iki&&!document.getElementById('macOnu')){const u=['UCL','UEL','UECL'].includes(G.tema);const _mo=()=>macOnuAnim(()=>{if(u&&G)ilk11Goster();});const _sm=()=>statManzara(_mo);if(['UCL','UEL','UECL','KY','KR','AY','LIB','SUD'].includes(G.tema))kupaJenerik(_sm);else _sm();}}catch(e){}return r;};})();
+(function(){const _mb=macBaslat;macBaslat=function(){if(window._mbIc)return _mb.apply(this,arguments);window._mbIc=1;let r;try{r=_mb.apply(this,arguments);}finally{window._mbIc=0;}try{if(G&&G.human>=0&&!G.iki&&!document.getElementById('macOnu')){const u=['UCL','UEL','UECL'].includes(G.tema);const _ml=G.T.every(T=>milliMi(T.t));const _mo=()=>macOnuAnim(()=>{if(u&&G)ilk11Goster();else if(_ml&&G&&!G._marsOk){G._marsOk=1;marsAni();}});const _sm=()=>statManzara(_mo);if(['UCL','UEL','UECL','KY','KR','AY','LIB','SUD'].includes(G.tema))kupaJenerik(_sm);else if(!_ml&&!G.T.some(T=>T.t.lig==='MİLLİ'))ligJenerik(_sm);else _sm();}}catch(e){}return r;};})();
 
 // ⛈️ KARİYERDE MAÇ ERTELEME: kışın yoğun kar/sağanakta maç ertelenir, sezon sonuna eklenen ek haftada oynanır (sezonda en fazla 2)
 function macErtele(s,hafta,m){try{if(!m||s.hafta>=s.fik.length-1)return false;if(s.ertSz!==s.sezon){s.ertSz=s.sezon;s.ertN=0;}if(s.ertN>=2)return false;
