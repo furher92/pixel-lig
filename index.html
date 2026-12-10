@@ -2831,6 +2831,16 @@ function kupaMarsi(tema){try{const k=tema==='KY'?'UCL':tema;const M=MARS[k];if(!
   for(let j=0;j<8;j++){if(M.dv===1&&j%2===0)sesGurultu(.12,180,.12,'lowpass',t+j*d);if(M.dv===1&&j%4===2)sesGurultu(.08,2500,.06,null,t+j*d);if(M.dv===2&&j%2===1)sesGurultu(.04,7000,.03,null,t+j*d);if(M.dv===0&&j===0&&i%2===0)sesGurultu(.5,120,.10,'lowpass',t);}
   t+=d*8;});
  const son=M.ak[M.ak.length-1];son.concat(son.map(m=>m+12)).forEach(m=>sesTon(nota(m),nota(m),1.6,M.tip,.03,t));sesTon(nota(son[0]-24),nota(son[0]-24),1.8,'triangle',.1,t);if(M.dv!==2)sesGurultu(1.2,150,.14,'lowpass',t);}catch(e){}}
+
+/* 10 Ara 2026: LİG MAÇ ÖNÜ MÜZİKLERİ — her lige kodla üretilen kendine özgü kısa tema (gerçek lig müziği yok); ton/tempo/tını lig kodundan tohumla */
+function ligMarsi(kod){try{if(!kod||MARS[kod]||kod==='KY'||!SES.acik||!sesHazir())return;sesUyandir();const c=SES.ctx;if(!c)return;let hs=7;for(const ch of String(kod))hs=(hs*31+ch.charCodeAt(0))>>>0;const r=()=>{hs=(hs*1103515245+12345)>>>0;return (hs>>>8)/16777216;};
+ const kok=55+Math.floor(r()*10),minor=r()<.45,d=.12+r()*.06,tip=['square','triangle','sawtooth'][Math.floor(r()*3)],dv=Math.floor(r()*3);const S=minor?[0,2,3,5,7,8,10]:[0,2,4,5,7,9,11];
+ const ilerle=[[0,4,5,3],[0,5,3,4],[0,3,4,4],[5,3,0,4]][Math.floor(r()*4)],mel=Array.from({length:16},()=>Math.floor(r()*7));let t=c.currentTime+.1;
+ for(let tur=0;tur<2;tur++)ilerle.forEach((dr,i)=>{const ak=[0,2,4].map(x=>kok+S[(dr+x)%7]+((dr+x)>=7?12:0));sesTon(nota(ak[0]-24),nota(ak[0]-24),d*8,'triangle',.09,t);ak.forEach(m=>sesTon(nota(m),nota(m)*1.002,d*7.5,'triangle',.018,t));
+  for(let j=0;j<8;j++){if(j%2===0||tur===1){const st=mel[(i*4+(j>>1))%16]+dr,m=kok+12+S[st%7]+(st>=7?12:0);sesTon(nota(m),nota(m),d*(j%2?.8:1.6),tip,.03,t+j*d);}
+   if(dv===0&&j%4===0)sesGurultu(.14,160,.12,'lowpass',t+j*d);if(dv===1&&j%2===0)sesGurultu(.1,200,.1,'lowpass',t+j*d);if(dv!==2&&j%4===2)sesGurultu(.06,3000,.05,null,t+j*d);if(dv===2&&j%2===1)sesGurultu(.03,8000,.03,null,t+j*d);}
+  t+=d*8;});
+ const ak=[0,2,4].map(x=>kok+S[x]);ak.concat(ak.map(m=>m+12)).forEach(m=>sesTon(nota(m),nota(m),1.4,tip,.028,t));sesTon(nota(kok-24),nota(kok-24),1.6,'triangle',.1,t);sesGurultu(.9,150,.12,'lowpass',t);}catch(e){}}
 function sesTezahurat(){if(!SES.acik||!SES.kalG)return;sesKalabalik(.22,3);[0,.35,.7,1.35,1.7,2.05].forEach(d=>setTimeout(()=>sesGurultu(.06,1200,.12,'bandpass'),d*1000));}
 function sesAcKapa(){SES.acik=!SES.acik;try{localStorage.setItem('pl_ses',SES.acik?'1':'0');}catch(e){}const b=document.getElementById('bSes');if(b)b.textContent=SES.acik?'SES':'SESSİZ';sesTribun(SES.acik&&G&&!G.durdu);}
 
@@ -6489,7 +6499,7 @@ const TEN_ACIK=['ARG','URU','ESP','ITA','GER','CRO','SRB','POL','CZE','GRE','DEN
 function tenIdx(p){const o=TEN_OZEL[p&&p.ad];if(o)return o[0];const h=_pH(p),u=pUl(p);if(TEN_KOYU.includes(u))return 7+h%3;if(TEN_ACIK.includes(u))return h%5;if(TEN_KARMA.includes(u)){const r=h%10;return r<5?r%5:r<7?5+r%2:7+r%3;}if(u==='MAR'||u==='ALG')return 3+h%4;return h%TEN_P.length;}
 function pTen(p){if(p&&p.id===OY_ID&&window._oyGor&&window._oyGor.ten)return window._oyGor.ten;return TEN_P[tenIdx(p)];}
 function pSac(p){if(p&&p.id===OY_ID&&window._oyGor&&window._oyGor.sac)return window._oyGor.sac;const _o=TEN_OZEL[p&&p.ad];if(_o)return _o[1];const h=_pH(p),t=tenIdx(p);if(t>=7)return (h>>>5)%3?'#1a1a1a':'#2a1a10';return SAC_P[(h>>>5)%SAC_P.length];}
-function ilk11Goster(){if(!G||!G.T||!G.P||$('ilk11'))return;try{kupaMarsi(G.tema);}catch(e){}const SK=SKB[G.tema]||SKB.GENEL,amb=G.temaAd?G.temaAd.toLocaleUpperCase('tr'):(SER_AD[G.tema]||'');G.durdu=true;
+function ilk11Goster(){if(!G||!G.T||!G.P||$('ilk11'))return;try{if(MARS[G.tema==='KY'?'UCL':G.tema])kupaMarsi(G.tema);else if(G.tema&&G.tema!=='MILLI')ligMarsi(G.tema);}catch(e){}const SK=SKB[G.tema]||SKB.GENEL,amb=G.temaAd?G.temaAd.toLocaleUpperCase('tr'):(SER_AD[G.tema]||'');G.durdu=true;
  const yaz=(c)=>{const h=(c||'#000').replace('#','');const r=parseInt(h.substr(0,2),16),g=parseInt(h.substr(2,2),16),b=parseInt(h.substr(4,2),16);return (r*299+g*587+b*114)/1000>140?'#111':'#fff';};
  const panel=k=>{const T=G.T[k],L=G.P.filter(p=>p.k===k);const kap=L.filter(p=>p.rol!=='GK').sort((a,b)=>b.rt-a.rt)[0];
   const sat=['FW','MF','DF','GK'].map(r=>L.filter(p=>p.rol===r).sort((a,b)=>(a.fy||0)-(b.fy||0))).filter(a=>a.length).map(a=>`<div style="display:grid;grid-template-columns:repeat(${a.length},1fr);gap:2px;margin:7px 0">${a.map(p=>{const c=p.rol==='GK'?T.gk:T.c1;return `<div style="text-align:center"><div style="display:inline-block;width:20px;height:16px;line-height:16px;background:${c};color:${yaz(c)};border:1px solid #fff;font-size:8px;position:relative">${p.no||''}${p===kap?'<span style="position:absolute;top:-6px;right:-7px;background:#ffd23f;color:#111;font-size:6px;width:9px;height:9px;line-height:9px;border-radius:50%">C</span>':''}</div><div style="font-size:6px;margin-top:2px;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${((p.ad||'').split(' ').slice(-1)[0])}</div></div>`;}).join('')}</div>`).join('');
