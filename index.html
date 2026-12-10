@@ -4111,13 +4111,13 @@ function menPortreSvg(men){try{const ad=((men&&men.ad)||'M'),h=(()=>{let n=0;con
  return `<svg width="34" height="34" viewBox="0 0 24 24" shape-rendering="crispEdges" style="flex:none;background:#0b1430;border-radius:4px"><rect x="7" y="16" width="10" height="7" fill="#223"/><rect x="8" y="15" width="8" height="3" fill="${ten}"/><rect x="7" y="5" width="10" height="10" rx="1" fill="${ten}"/><rect x="6" y="4" width="12" height="4" fill="${sac}"/><rect x="6" y="7" width="2" height="4" fill="${sac}"/><rect x="16" y="7" width="2" height="4" fill="${sac}"/>${sakal?`<rect x="8" y="12" width="8" height="3" fill="${sac}" opacity=".8"/>`:''}<rect x="9" y="9" width="2" height="2" fill="#111"/><rect x="13" y="9" width="2" height="2" fill="#111"/>${gml?`<rect x="8" y="9" width="8" height="1" fill="#222"/>`:''}<rect x="11" y="11" width="2" height="1" fill="#b5651d"/></svg>`;}catch(e){return '';}}
 
 /* 10 Ara 2026 (sadece Furkan Çatanaoğlu kariyeri): 2028/29 arşiv tablosunda kendi takımı 1G 5B 24M -44 görünüyordu → 30G 0B 0M +44 (90 P); Doğu sırası düzeltilip Kutup Yıldızı Kupası'na alınır */
-function sz2028Arsiv(){try{const s=KRY();if(!s||s.ti==null||s.fixArs28||!furkanMi(s))return;const y=2028;let deg=0;
- (s.gecTab||[]).forEach(x=>{if(x.sz!==y||!x.r)return;const i=x.r.findIndex(r=>r[0]===s.ti);if(i<0)return;const R=x.r.splice(i,1)[0];R[1]=30;R[2]=30;R[3]=0;R[4]=0;R[5]=44;R[6]=90;x.r.unshift(R);deg=1;});
- try{const D=s.dgSira&&s.dgSira[y];if(D)['RUS','KKTC'].forEach(u=>{if(D[u]&&D[u].includes(s.ti)){D[u]=[s.ti].concat(D[u].filter(i=>i!==s.ti));deg=1;}});}catch(e){}
- try{if(s.tab&&s.sezon===y){const A=s.tab[s.ti];if(A){A.o=30;A.g=30;A.b=0;A.m=0;A.y=Math.max(0,A.y||0);A.a=A.y+44;}}}catch(e){}
+function sz2028Arsiv(){try{const s=KRY();if(!s||s.ti==null||s.fixArs28b||!furkanMi(s))return;const y=2028;let deg=0;const MB=(ALL.find(t=>t.ad==='Moskova Mavi-Beyaz')||{}).i;if(MB==null)return;
+ (s.gecTab||[]).forEach(x=>{if(x.sz!==y||!x.r)return;const i=x.r.findIndex(r=>r[0]===MB);if(i<0)return;const R=x.r.splice(i,1)[0];R[1]=30;R[2]=30;R[3]=0;R[4]=0;R[5]=44;R[6]=90;x.r.unshift(R);deg=1;});
+ try{const D=s.dgSira&&s.dgSira[y];if(D)['RUS','KKTC'].forEach(u=>{if(D[u]&&D[u].includes(MB)){D[u]=[MB].concat(D[u].filter(i=>i!==MB));deg=1;}});}catch(e){}
+ try{if(s.tab&&s.sezon===y&&s.ti===MB){const A=s.tab[MB];if(A){A.o=30;A.g=30;A.b=0;A.m=0;A.y=Math.max(0,A.y||0);A.a=A.y+44;}}}catch(e){}
  if(window._dtC)window._dtC={};
- try{if(s.sezon===y+1&&['RUS','KKTC'].includes(s.lig)&&(!s.kp||!s.kp.DK)){s.kp=s.kp||{};doguKur(s);}}catch(e){}
- s.fixArs28=1;if(deg)s.haber.push('⚖️ Federasyon: 2028/29 sezonu kayıtları düzeltildi — '+ALL[s.ti].ad+' 30 maçta 30 galibiyet, +44 averaj. Doğu kupası sıralaması güncellendi.');krKaydet(s);}catch(e){}}
+ try{if(s.ti===MB&&s.sezon===y+1&&['RUS','KKTC'].includes(s.lig)&&(!s.kp||!s.kp.DK)){s.kp=s.kp||{};doguKur(s);}}catch(e){}
+ s.fixArs28b=1;if(deg)s.haber.push('⚖️ Federasyon: 2028/29 sezonu kayıtları düzeltildi — '+ALL[MB].ad+' 30 maçta 30 galibiyet, +44 averaj. Doğu kupası sıralaması güncellendi.');krKaydet(s);}catch(e){}}
 function sz2028Duzelt(){try{const s=KRY();if(!s||s.ti==null||s.fix2028||!furkanMi(s))return;if(s.sezon!==2028)return;const md=ALL[s.ti];if(!md)return;let n=0;
  (s.macGec||[]).forEach(x=>{if(x.sz!==s.sezon||x.ben!==md.i||!x.sk)return;const ev=x.a===md.i,b0=ev?x.sk[0]:x.sk[1],r0=ev?x.sk[1]:x.sk[0];if(b0>r0)return;const yen=b0<r0,nb=yen?r0:b0+1,nr=yen?b0:r0;x.sk=ev?[nb,nr]:[nr,nb];n++;
   if(x.tip==='lig'&&s.tab){const op=ev?x.b:x.a,A=s.tab[md.i],O=s.tab[op];if(A&&O){A.a+=nb-b0;A.y+=nr-r0;O.a+=nr-r0;O.y+=nb-b0;if(yen){A.m--;O.g--;}else{A.b--;O.b--;}A.g++;O.m++;}
