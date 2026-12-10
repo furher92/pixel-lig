@@ -501,7 +501,7 @@ const FINAL_YER={UCL:{2027:['Madrid Metropol Arena','Madrid','ESP'],2028:['Müni
  AE:{2027:['Cidde Kral Arena','Cidde','KSA']},AL:{},AM:{},
  YK_RUS:{0:['Moskova Ulusal Arena','Moskova','RUS']},SK_RUS:{0:['Soçi Sahil Arena','Soçi','RUS']},YK_KKTC:{0:['Lefkoşa Cumhuriyet Stadı','Lefkoşa','KKTC']},SK_KKTC:{0:['Gazimağusa Kale Stadı','Gazimağusa','KKTC']}};
 function finalYer(kod,s){const F=FINAL_YER[kod];if(!F)return '';const y=((s&&s.sezon)||2026)+1,x=F[y]||F[0];if(!x)return (kod==='AL'||kod==='AM')?'🏟️ Final: finalistlerden birinin stadında (AFC henüz açıklamadı)':'<span style="opacity:.7">🏟️ Final: ev sahibi henüz açıklanmadı</span>';return `🏟️ Final: <b>${x[0]}</b>, ${x[1]} ${x[2]?bayrakImg(x[2],9):''}`;}
-function bayrakImg(ul,h){h=h||10;const u=BAYRAK_SVG[ul];return u?`<img src="${u}" alt="${ul}" style="height:${h}px;width:${Math.round(h*1.5)}px;vertical-align:-1px;border-radius:1px;box-shadow:0 0 0 1px rgba(0,0,0,.35)">`:'🌍';}
+function bayrakImg(ul,h){h=h||10;const u=BAYRAK_SVG[ul];return u?`<img src="${u}" alt="${ul}" style="height:${h}px;width:${Math.round(h*1.5)}px;vertical-align:-1px;border-radius:1px;box-shadow:0 0 0 1px rgba(0,0,0,.35)">`:(()=>{try{if(ul&&window.cdNot)cdNot('Bayrak eksik: '+ul);}catch(e){}return '🌍';})();}
 function ligEtiket(id){if(id==='DIG')return '🌍 DİĞER';const k=KADEME(id),g=String(id).replace(/^[A-Z]+[0-9]*/,'');return bayrakImg(ULK(id))+(k>1?` ${k}${g}`:'');}
 // ---- Teknik direktör koltukları: galibiyet alamayan hocalar kovulur
 let HOCA_OZ={};
@@ -7075,15 +7075,21 @@ addEventListener('resize',boyut);if(window.visualViewport)visualViewport.addEven
 <script>
 /* 🐞 Catanadev mini hata bildirme sistemi: hataları kendiliğinden toplar, oyuncu tek tuşla rapor gönderir (e-posta / kopyala / indir) */
 (function(){var OYUN=document.title||'Catanadev',MAIL='furkan8101@outlook.com',L=[];
-function ekle(t){try{L.push(new Date().toISOString().slice(11,19)+' '+String(t).slice(0,300));if(L.length>25)L.shift();}catch(e){}}
+try{L=JSON.parse(localStorage.getItem('cd_bug_L')||'[]')||[];}catch(e){L=[];}
+function ekle(t){try{L.push(new Date().toISOString().slice(11,19)+' '+String(t).slice(0,300));if(L.length>40)L.shift();localStorage.setItem('cd_bug_L',JSON.stringify(L));rozet();}catch(e){}}
+var SEEN={};function rozet(){try{var b=document.getElementById('cdBugBtn');if(b)b.textContent=L.length?'🐞'+(L.length>9?'9+':L.length):'🐞';}catch(e){}}
+/* 🔎 Oto denetçi: oyun içi tutarsızlıkları ve eksikleri kendisi not alır (aynı not bir kez) */
+window.cdNot=function(t){t=String(t);if(SEEN[t])return;SEEN[t]=1;ekle('🔎 '+t);};
+window.cdTemizle=function(){L.length=0;SEEN={};try{localStorage.removeItem('cd_bug_L');}catch(e){}rozet();};
 window.addEventListener('error',function(e){ekle((e.message||'hata')+' @'+(e.filename||'').split('/').pop()+':'+(e.lineno||0));});
 window.addEventListener('unhandledrejection',function(e){ekle('Promise: '+((e.reason&&e.reason.message)||e.reason));});
 function rapor(not){return '🐞 '+OYUN+' HATA RAPORU\nTarih: '+new Date().toLocaleString('tr-TR')+'\nSayfa: '+location.href.split('?')[0]+'\nCihaz: '+navigator.userAgent+'\nEkran: '+innerWidth+'x'+innerHeight+(matchMedia('(pointer:coarse)').matches?' (dokunmatik)':'')+'\n\nOyuncunun notu:\n'+(not||'-')+'\n\nOtomatik yakalanan hatalar ('+L.length+'):\n'+(L.join('\n')||'yok');}
 function ac(){var o=document.getElementById('cdBug');if(o){o.remove();return;}o=document.createElement('div');o.id='cdBug';
  o.style.cssText='position:fixed;inset:0;z-index:2147483646;background:rgba(0,0,0,.72);display:flex;align-items:center;justify-content:center;font-family:sans-serif';
- o.innerHTML='<div style="background:#141a2e;color:#fff;border:2px solid #ff5a5a;border-radius:12px;padding:14px;width:min(92vw,420px)"><div style="font-weight:700;font-size:16px;margin-bottom:6px">🐞 Hata Bildir</div><div style="font-size:12px;opacity:.8;margin-bottom:8px">Ne oldu? Nerede, ne yaparken? (Otomatik yakalanan '+L.length+' hata rapora eklenir)</div><textarea id="cdBugT" rows="5" style="width:100%;box-sizing:border-box;border-radius:8px;border:1px solid #445;background:#0b1020;color:#fff;padding:8px;font-size:13px"></textarea><div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:10px"><button data-b="m" style="flex:1;padding:9px;border:0;border-radius:8px;background:#e53935;color:#fff;font-weight:700">📧 E-posta</button><button data-b="k" style="flex:1;padding:9px;border:0;border-radius:8px;background:#1f6fb2;color:#fff;font-weight:700">📋 Kopyala</button><button data-b="i" style="flex:1;padding:9px;border:0;border-radius:8px;background:#2e7d32;color:#fff;font-weight:700">💾 İndir</button><button data-b="x" style="padding:9px 12px;border:0;border-radius:8px;background:#444;color:#fff">✕</button></div><div id="cdBugD" style="font-size:11px;margin-top:6px;opacity:.85"></div></div>';
+ o.innerHTML='<div style="background:#141a2e;color:#fff;border:2px solid #ff5a5a;border-radius:12px;padding:14px;width:min(92vw,420px)"><div style="font-weight:700;font-size:16px;margin-bottom:6px">🐞 Hata Bildir</div><div style="font-size:12px;opacity:.8;margin-bottom:8px">Ne oldu? Nerede, ne yaparken? (Otomatik yakalanan '+L.length+' hata/eksik not rapora eklenir)'+(L.length?'<div style="max-height:120px;overflow:auto;margin-top:6px;font-size:11px;background:#0b1020;border-radius:6px;padding:6px;text-align:left">'+L.slice().reverse().map(function(x){return x.replace(/</g,'&lt;');}).join('<br>')+'</div>':'')+'</div><textarea id="cdBugT" rows="5" style="width:100%;box-sizing:border-box;border-radius:8px;border:1px solid #445;background:#0b1020;color:#fff;padding:8px;font-size:13px"></textarea><div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:10px"><button data-b="m" style="flex:1;padding:9px;border:0;border-radius:8px;background:#e53935;color:#fff;font-weight:700">📧 E-posta</button><button data-b="k" style="flex:1;padding:9px;border:0;border-radius:8px;background:#1f6fb2;color:#fff;font-weight:700">📋 Kopyala</button><button data-b="i" style="flex:1;padding:9px;border:0;border-radius:8px;background:#2e7d32;color:#fff;font-weight:700">💾 İndir</button><button data-b="t" style="padding:9px 12px;border:0;border-radius:8px;background:#6b4a00;color:#fff" title="Notları temizle">🧹</button><button data-b="x" style="padding:9px 12px;border:0;border-radius:8px;background:#444;color:#fff">✕</button></div><div id="cdBugD" style="font-size:11px;margin-top:6px;opacity:.85"></div></div>';
  document.body.appendChild(o);o.onclick=function(e){if(e.target===o)o.remove();var b=e.target.getAttribute&&e.target.getAttribute('data-b');if(!b)return;var r=rapor(document.getElementById('cdBugT').value),d=document.getElementById('cdBugD');
   if(b==='x')o.remove();
+  if(b==='t'){window.cdTemizle();d.textContent='🧹 Notlar temizlendi.';}
   if(b==='m')location.href='mailto:'+MAIL+'?subject='+encodeURIComponent('🐞 '+OYUN+' hata raporu')+'&body='+encodeURIComponent(r.slice(0,1800));
   if(b==='k'){try{navigator.clipboard.writeText(r).then(function(){d.textContent='✅ Kopyalandı, istediğin yere yapıştır.';},function(){d.textContent='Kopyalanamadı, İndir\'i dene.';});}catch(_){d.textContent='Kopyalanamadı, İndir\'i dene.';}}
   if(b==='i'){var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([r],{type:'text/plain'}));a.download='HataRaporu_'+OYUN.replace(/\W+/g,'')+'.txt';document.body.appendChild(a);a.click();setTimeout(function(){a.remove();},500);d.textContent='✅ Rapor indirildi.';}};}
@@ -7091,7 +7097,15 @@ function ac(){var o=document.getElementById('cdBug');if(o){o.remove();return;}o=
  btn.style.cssText='position:fixed;right:6px;bottom:6px;z-index:2147483645;width:30px;height:30px;border-radius:50%;border:1px solid rgba(255,255,255,.35);background:rgba(20,26,46,.7);color:#fff;font-size:15px;line-height:28px;padding:0;cursor:pointer;opacity:.55';
  btn.onmouseenter=function(){btn.style.opacity='1';};btn.onmouseleave=function(){btn.style.opacity='.55';};
  function koy(){if(!document.getElementById('cdBugBtn'))document.body.appendChild(btn);}setInterval(function(){var g=document.getElementById('oyun');btn.style.display=(g&&g.style.display!=='none'&&getComputedStyle(g).display!=='none')?'none':'';},700);if(document.body)koy();else document.addEventListener('DOMContentLoaded',koy);
- window.hataBildir=ac;})();
+ window.hataBildir=ac;setTimeout(rozet,500);})();
+/* 🔎 Oto denetçi (2 sn'de bir, sadece maç sırasında; oyunu etkilemez) */
+(function(){let fz=null,fzT=0,sonBan='';setInterval(()=>{try{if(typeof G==='undefined'||!G||!G.P||!window.cdNot)return;
+ if(G.P.some(p=>!isFinite(p.x)||!isFinite(p.y)))cdNot('Oyuncu konumu bozuk (NaN) · faz '+G.faz);
+ if(G.top&&(!isFinite(G.top.x)||!isFinite(G.top.y)))cdNot('Top konumu bozuk (NaN) · faz '+G.faz);
+ const k=G.faz+'|'+(G.banner||'');if(k!==fz){fz=k;fzT=Date.now();}else if(G.faz!=='oyun'&&G.faz!=='bitti'&&G.faz!=='macsonu'&&!G.durdu&&Date.now()-fzT>45000)cdNot('Maç takıldı: "'+G.faz+'" fazında 45 sn+ ilerlemedi · bant: '+(G.banner||'-'));
+ const bn=G.banner||'';if(bn&&bn!==sonBan){sonBan=bn;if(typeof SPK_AKTIF!=='undefined'&&SPK_AKTIF&&typeof SPK_BAN!=='undefined'&&!SPK_BAN.some(([r,c])=>new RegExp(r).test(bn)&&SPK_VAR.includes(c)))cdNot('Spikerde kayıt yok: "'+bn.trim()+'"');}
+ if(G.skor&&G.skor.some(x=>!isFinite(x)||x<0))cdNot('Skor bozuk: '+G.skor.join('-'));
+}catch(e){}},2000);})();
 
 // ℹ️ V10: açıklama / lisans ekranı (ilk açılışta bir kez + Ayarlar → Hakkında)
 function hakkindaAc(){if(document.getElementById('hakkinda'))return;const d=document.createElement('div');d.id='hakkinda';
