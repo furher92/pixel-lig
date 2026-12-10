@@ -6452,8 +6452,7 @@ function statManzara(sonra,ctx){const GG=ctx?{T:[{t:ctx.ev},{t:ctx.ev}],stad:ctx
   const r1=R(11);g.fillStyle=kar?'#c9d4e2':CTR==='deniz'?'#3d6e9c':'#3c4f3a';g.beginPath();g.moveTo(-60,86);for(let x=-60;x<=444;x+=16)g.lineTo(x,80-r1()*10);g.lineTo(444,100);g.lineTo(-60,100);g.fill();
   if(CTR==='deniz'||u==='TR'){g.fillStyle=vk==='gece'?'#16233f':'#4f86b8';g.fillRect(-60,86,520,10);g.fillStyle='rgba(255,255,255,.35)';for(let i=0;i<20;i++)g.fillRect((i*37+f)%444-30,88+(i%3)*3,6,1);}
   // zemin + yollar
-  g.fillStyle=kar?'#dde5ee':'#4a5a44';g.fillRect(-60,96,520,140);g.fillStyle=kar?'#9aa7b6':'#3b3f47';g.beginPath();g.moveTo(-60,210);g.quadraticCurveTo(120,150,200,200);g.quadraticCurveTo(300,250,444,170);g.lineTo(444,180);g.quadraticCurveTo(300,262,200,212);g.quadraticCurveTo(120,162,-60,222);g.fill();
-  for(let i=0;i<14;i++){const t=((i*20+f*1.4)%300)/300;g.fillStyle=i%2?'#ffd27a':'#ff4d4d';g.fillRect(-60+t*504,200-Math.sin(t*3.1)*36,2,1);}
+  g.fillStyle=kar?'#dde5ee':'#4a5a44';g.fillRect(-60,96,520,140);/* 10 Ara 2026: stadın önündeki otoban + akan araba ışıkları kaldırıldı (kullanıcı: 'otoban değil burası') */
   // şehir siluetleri
   const r2=R(23);for(let i=0;i<46;i++){const x=-40+i*11+r2()*6,w=6+r2()*8,yk=CTR==='kule'&&i%9===3?46+r2()*14:10+r2()*(CTR==='kule'?24:14),y=98-yk;
    g.fillStyle=CTR==='tugla'?'#7a3b2a':CTR==='kiremit'?'#d8c3a0':'#59627a';if(vk==='gece')g.fillStyle='#1e2338';g.fillRect(x,y,w,yk);
@@ -6584,7 +6583,7 @@ function macOnuAnim(sonra){if(!G||!G.T){sonra&&sonra();return;}G.durdu=true;cons
     x.fillStyle='#fff';x.font='bold 9px monospace';x.textAlign='center';x.fillText('VS',192,66);x.font='5px monospace';x.fillText((A.ad||'').slice(0,16),141,86);x.fillText((B.ad||'').slice(0,16),243,86);
     const gA=A.rt||70,gB=B.rt||70,bar=(xx,v,c)=>{x.fillStyle='#1c2440';x.fillRect(xx,92,60,4);x.fillStyle=c;x.fillRect(xx,92,Math.min(60,(v-40)*1.2),4);};bar(111,gA,A.c2&&A.c2!=='#ffffff'?A.c2:'#ffd23f');bar(213,gB,B.c2&&B.c2!=='#ffffff'?B.c2:'#7fc4ec');
     x.fillStyle='#cfd6e8';x.fillText('GÜÇ '+gA,141,103);x.fillText('GÜÇ '+gB,243,103);
-    const fm=(t,xx)=>{let hsh=0;for(const ch of String(t.kod||''))hsh=(hsh*31+ch.charCodeAt(0))>>>0;for(let k=0;k<5;k++){const r=(hsh>>(k*3))%3,c=r===0?'#2ecc71':r===1?'#7f8c8d':'#e74c3c';x.fillStyle=c;x.fillRect(xx+k*8,108,6,6);x.fillStyle='#fff';x.font='4px monospace';x.fillText(r===0?'G':r===1?'B':'M',xx+k*8+3,112.5);}};fm(A,123);fm(B,225);
+    const fm=(t,xx)=>{/* gerçek son 5 maç (kariyer formu); yoksa hiç çizme — eskiden takım kodundan uydurma form çıkıyordu */let F=[];try{const s=(G&&G.krMac&&typeof KRY==='function')?KRY():null;F=((s&&s.form&&s.form[t.i])||[]).slice(-5);}catch(e){}for(let k=0;k<F.length;k++){const r=F[k].r==='G'?0:F[k].r==='B'?1:2,c=r===0?'#2ecc71':r===1?'#7f8c8d':'#e74c3c';x.fillStyle=c;x.fillRect(xx+k*8,108,6,6);x.fillStyle='#fff';x.font='4px monospace';x.fillText(r===0?'G':r===1?'B':'M',xx+k*8+3,112.5);}};fm(A,123);fm(B,225);
     x.fillStyle='#9fb3e8';x.font='4px monospace';x.fillText('SON 5 MAÇ',192,113);x.textAlign='left';
     if((fr>>5)%2){x.strokeStyle='rgba(255,210,63,.8)';x.lineWidth=1;x.beginPath();x.moveTo(150,74);x.quadraticCurveTo(192,58+Math.sin(fr*.1)*3,234,74);x.stroke();x.fillStyle='rgba(255,210,63,.8)';x.fillRect(232,72,3,3);}}
    // 🎙️ daha detaylı stüdyo: arka ekran, ışıklar, masa, mikrofonlar, 2x ölçekli yorumcular
