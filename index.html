@@ -7665,7 +7665,7 @@ function ac(){var o=document.getElementById('cdBug');if(o){o.remove();return;}o=
 (function(){let fz=null,fzT=0,sonBan='';setInterval(()=>{try{if(typeof G==='undefined'||!G||!G.P||!window.cdNot)return;
  if(G.P.some(p=>!isFinite(p.x)||!isFinite(p.y)))cdNot('Oyuncu konumu bozuk (NaN) · faz '+G.faz);
  if(G.top&&(!isFinite(G.top.x)||!isFinite(G.top.y)))cdNot('Top konumu bozuk (NaN) · faz '+G.faz);
- const k=G.faz+'|'+(G.banner||'');if(k!==fz){fz=k;fzT=Date.now();}else if(G.faz!=='oyun'&&G.faz!=='bitti'&&G.faz!=='macsonu'&&!G.durdu&&Date.now()-fzT>45000)cdNot('Maç takıldı: "'+G.faz+'" fazında 45 sn+ ilerlemedi · bant: '+(G.banner||'-'));
+ const k=G.faz+'|'+(G.banner||'');if(k!==fz){fz=k;fzT=Date.now();}else if(G.faz!=='oyun'&&G.faz!=='bitti'&&G.faz!=='macsonu'&&G.faz!=='yazitura'&&!G.durdu&&Date.now()-fzT>45000)cdNot('Maç takıldı: "'+G.faz+'" fazında 45 sn+ ilerlemedi · bant: '+(G.banner||'-'));
  const bn=G.banner||'';if(bn&&bn!==sonBan){sonBan=bn;if(typeof SPK_AKTIF!=='undefined'&&SPK_AKTIF&&typeof SPK_BAN!=='undefined'&&!SPK_BAN.some(([r,c])=>new RegExp(r).test(bn)&&SPK_VAR.includes(c)))void 0;}
  if(G.skor&&G.skor.some(x=>!isFinite(x)||x<0))cdNot('Skor bozuk: '+G.skor.join('-'));
 }catch(e){}},2000);})();
