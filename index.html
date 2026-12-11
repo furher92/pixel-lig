@@ -1624,6 +1624,18 @@ function ligDuzen(){let u=null;try{u=ULK(G.tema);}catch(e){}return LIG_DUZEN[u]|
 /* V10.1.1: yerel kupa ve süper kupa maçları — ligin skorbord düzeni, kupanın renkleriyle */
 function kupaRenkleri(){if(!G||!G.temaAd)return null;const sup=/ Süper/.test(G.temaAd);try{const v=kpLogo(G.temaAd,16,ULK(G.tema));const m=v&&v.match(/#[0-9a-fA-F]{6}/g);if(m&&m.length){const ac=m.find(c=>parlak(c)<210&&parlak(c)>40)||m[0];return {ac,sk:sup?'#ffd23f':'#e9ecf2'};}}catch(e){}return {ac:sup?'#5a0f18':'#b8860b',sk:'#ffd23f'};}
 function ligDuzenKupa(){const D=ligDuzen();if(!D||!yerelKupaMi())return D;const R=kupaRenkleri();if(!R)return D;return Object.assign({},D,{ac:R.ac,sk:R.sk,sf:parlak(R.sk)>150?'#111':'#fff'});}
+function pkoSkb(T0,T1,L0){const Y='#ffe600',N='#0a1a8c',dk=G.devre>=3?Math.min(120,90+Math.floor((G.kare-G.top_kare)/(G.top_kare/90))):Math.min(90,Math.floor(G.kare/G.top_kare*90));let sure=(dk<10?'0':'')+dk+"'";if(G.uzT!=null){const ek=Math.max(1,Math.min(G.uzDk+2,1+Math.floor(G.uzS/(G.top_kare/90*1.05))));sure=([0,45,90,105,120][G.devre]||120)+'+'+ek;}
+ const x=4,y=4;cx.save();cx.textBaseline='top';
+ cx.fillStyle=Y;cx.fillRect(x,y,30,14);cx.fillStyle=N;cx.font='6px monospace';cx.fillText(sure,x+4,y+4);
+ cx.fillStyle=Y;cx.beginPath();cx.moveTo(x+30,y);cx.lineTo(x+36,y);cx.lineTo(x+32,y+14);cx.lineTo(x+30,y+14);cx.fill();
+ cx.fillStyle=N;cx.beginPath();cx.moveTo(x+36,y);cx.lineTo(x+150,y);cx.lineTo(x+146,y+14);cx.lineTo(x+32,y+14);cx.fill();
+ cx.fillStyle=T0.c1;cx.fillRect(x+38,y+12,32,2);cx.fillStyle=T1.c1;cx.fillRect(x+106,y+12,32,2);
+ cx.fillStyle='#ff1f8f';cx.fillRect(x+72,y,32,14);cx.fillStyle=Y;cx.fillRect(x+74,y+1,28,12);
+ cx.font='7px "Press Start 2P",monospace';cx.fillStyle=Y;cx.fillText(T0.t.kod,x+42,y+3);cx.fillText(T1.t.kod,x+110,y+3);cx.fillStyle=N;cx.fillText(G.skor[L0]+'-'+G.skor[1-L0],x+76,y+3);
+ cx.fillStyle=Y;cx.fillRect(x,y+15,146,2);cx.fillStyle=N;cx.fillRect(x+40,y+15,40,2);
+ if(G.uzG>0&&G.uzT!=null){G.uzG--;cx.fillStyle=Y;cx.fillRect(x+150,y,18,14);cx.fillStyle=N;cx.font='6px monospace';cx.fillText('+'+G.uzDk,x+152,y+4);}
+ for(let k=0;k<2;k++)for(let i=0;i<G.kirmizi[k===0?L0:1-L0];i++){cx.fillStyle='#e30613';cx.fillRect((k?x+136:x+38)+i*4*(k?-1:1),y+18,3,4);}
+ cx.restore();}
 function ligSkb(D,T0,T1,L0){const dk=G.devre>=3?Math.min(120,90+Math.floor((G.kare-G.top_kare)/(G.top_kare/90))):Math.min(90,Math.floor(G.kare/G.top_kare*90));
  let sure=(dk<10?'0':'')+dk+"'";if(G.uzT!=null){const ek=Math.max(1,Math.min(G.uzDk+2,1+Math.floor(G.uzS/(G.top_kare/90*1.05))));sure=([0,45,90,105,120][G.devre]||120)+'+'+ek;}
  const tm=skbAl();cx.save();cx.textBaseline='top';
@@ -3086,7 +3098,7 @@ function cizIc(){tribunGaranti();
   cx.font='7px monospace';cx.fillStyle=G.kare%30<15?'#ff3b1f':'#ffd23f';cx.fillText('DERBİ',VW-42,VH-24);}
  // HUD
  const L0=G.takas?1:0,T0=G.T[L0],T1=G.T[1-L0];
- const SX=46;const _LD=(!kupaSkbK())&&(yerelKupaMi()?ligDuzenKupa():ligDuzen());if(_LD)ligSkb(_LD,T0,T1,L0);else{{const tm=skbAl();cx.fillStyle='rgba(12,14,24,.92)';cx.fillRect(SX,4,96,13);cx.fillStyle=tm[0];cx.fillRect(SX+30,3,36,15);cx.fillStyle=tm[1];cx.fillRect(SX+30,17,36,1);}
+ const SX=46;const _LD=(!kupaSkbK())&&(yerelKupaMi()?ligDuzenKupa():ligDuzen());if(G.pko)pkoSkb(T0,T1,L0);else if(_LD)ligSkb(_LD,T0,T1,L0);else{{const tm=skbAl();cx.fillStyle='rgba(12,14,24,.92)';cx.fillRect(SX,4,96,13);cx.fillStyle=tm[0];cx.fillRect(SX+30,3,36,15);cx.fillStyle=tm[1];cx.fillRect(SX+30,17,36,1);}
  cx.fillStyle=T0.c1;cx.fillRect(SX,15,30,2);cx.fillStyle=T1.c1;cx.fillRect(SX+66,15,30,2);
  cx.font='8px "Press Start 2P",monospace';cx.textBaseline='top';cx.fillStyle='#fff';
  cx.fillText(T0.t.kod,SX+3,6);cx.fillText(T1.t.kod,SX+69,6);cx.fillText(String(G.skor[L0]),SX+33,6);cx.fillText(String(G.skor[1-L0]),SX+55,6);cx.fillStyle='rgba(255,255,255,.6)';cx.fillRect(SX+47,7,1,7);
