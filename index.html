@@ -7544,7 +7544,7 @@ function pesMenu(sek){const A=$('ana');if(!A)return;A.classList.add('pes');windo
   4:kart(null,{buyuk:1,ad:'FAVORİ OYUNCU',ac:'Ana menüde duracak oyuncuyu seç (her takımdan).',ik:yildiz,f:favSec})+kart(null,{ad:'DÜZENLE',ac:'Takımlar, kadrolar, formalar · sadece görüntüleme',ik:kalem,f:()=>{window._dunyaGeri=null;dunyaAc('ligler');}})+kart('yenilikAc',{ad:'GÜNCELLEMELER'})+kart(null,{ad:'VERİ PAKETİ',ac:'Veri Paketi 3.1',ik:paket,f:veriPaketi})+kart('basarimEkran')+kart('zorDegis')+kart('grfDegis')+kart('hafifDegis')+kart("ekran('nasil')")+kart('hakkindaAc')+kart('kayitIndir')+kart('kayitYukle')+kart('statManzaraIzle',{ad:'STAT MANZARALARI',ac:'Herhangi bir kulübün stadını drone çekimiyle izle'})
  };
  const {t,p}=favOyuncu();
- M.innerHTML=`<div class="pmUst"><div class="pmLogo">PİKSEL <b>LİG</b> <small>26/27</small></div><div class="pmSur">⚽ Sürüm V10.1.3 · Veri Paketi 3.2</div></div>
+ M.innerHTML=`<div class="pmUst"><div class="pmLogo">PİKSEL <b>LİG</b> <small>26/27</small></div><div style="display:flex;flex-direction:column;gap:4px;align-items:flex-end"><div class="pmSur">⚽ Sürüm V10.1.3 · Veri Paketi 3.2</div><div class="pmSur" style="cursor:pointer;${pkoIzin()?'border-color:#39ff6a;color:#9fffb0':'opacity:.8'}" onclick="pkoGiris()">🌐 Piksel Kulübüm Online v0.1 · ${pkoIzin()?'🟢 AÇIK (geliştirici)':'🔒 KAPALI BETA'}</div></div></div>
  <div class="pmTab">${PES_TAB.map((n,i)=>`<button class="${i===window._pesT?'akt':''}" onclick="pesMenu(${i})">${n}</button>`).join('')}</div>
  <div class="pmGov"><div class="pmIz">${G[window._pesT]||G[0]}</div><div class="pmOy" title="Favori oyuncu · EKSTRA › FAVORİ OYUNCU"><div class="pmFig">${favSVG(t,p)}</div><div class="pmAd">${chip(t)} ${p.ad}</div></div></div>
  <div class="pmAc" id="pmAc"></div>
