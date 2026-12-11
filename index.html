@@ -2,7 +2,7 @@
 <html lang="tr"><head><meta charset="utf-8">
 <link rel="manifest" href="manifest.json">
 <meta name="theme-color" content="#0b1020">
-<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192_kis.png">
 
 <script>/* Vista/XP eski tarayıcı yamaları */
 (function(){if(!Object.values)Object.values=function(o){return Object.keys(o).map(function(k){return o[k];});};
@@ -3766,7 +3766,7 @@ function pkoHocaAl(k){const d=pkoY(),H=PKO_HOCA.find(x=>x.k===k);if(!H)return;d.
 
 /* 11 Ara 2026: HAFTALIK İÇERİK / ETKİNLİKLER (Perşembe güncellemesi tarzı, lisanssız) */
 function pkoHafta(){const t=new Date(),j=new Date(Date.UTC(t.getFullYear(),0,1));return t.getFullYear()+'-'+Math.ceil(((t-j)/864e5+j.getUTCDay()+1)/7);}
-const PKO_ETK=[{k:'giris',ik:'🤝',a:'Hep Birlikte Oyna · haftalık giriş bonusu',o:'+150 PC (haftada 1)'},{k:'kulup',ik:'🔵🔴',a:'Barselona Bordo Kulüp Etkinliği · 5 galibiyet',o:'Şov Zamanı João Cancela kartı'},{k:'turk',ik:'🇹🇷',a:'Haftalık Tur · Anadolu kulübüne karşı kazan',o:'Türk Kulüpleri Paketi ücretsiz çevirme'},{k:'arkadas',ik:'⚽',a:'Kampanya · bu hafta 3 maç oyna',o:'+50 PC'}];
+const PKO_ETK=[{k:'giris',ik:'🤝',a:'Hep Birlikte Oyna · haftalık giriş bonusu',o:'+150 PC (haftada 1)'},{k:'kulup',ik:'🔵🔴',a:'Barselona Bordo Kulüp Etkinliği · 5 galibiyet',o:'Şov Zamanı João Cancela kartı'},{k:'turk',ul:'TR',ik:'🇹🇷',a:'Haftalık Tur · Anadolu kulübüne karşı kazan',o:'Türk Kulüpleri Paketi ücretsiz çevirme'},{k:'arkadas',ik:'⚽',a:'Kampanya · bu hafta 3 maç oyna',o:'+50 PC'}];
 function pkoEtkDurum(d,k){const w=pkoHafta();d.etk=d.etk||{};const E=d.etk[w]=d.etk[w]||{m:0,g:0,al:{}};const top=d.mac.g;
  if(k==='giris')return {ok:!E.al.giris,ilerle:'hazır'};if(k==='kulup'){const g=top-(d.etkG0==null?0:d.etkG0);return {ok:!d.cancela&&g>=5,ilerle:Math.min(5,g)+'/5',bitti:!!d.cancela};}
  if(k==='turk')return {ok:false,ilerle:E.turk?'kazandın ✔':'oyna',mac:1};if(k==='arkadas')return {ok:!E.al.arkadas&&E.m>=3,ilerle:Math.min(3,E.m)+'/3'};return {};}
@@ -3777,7 +3777,7 @@ function pkoEtkAl(k){const d=pkoY(),w=pkoHafta(),S=pkoEtkDurum(d,k),E=d.etk[w];i
  pkoK(d);pkoAc('ana');}
 function pkoEtkHtml(d){if(d.etkG0==null){d.etkG0=d.mac.g;pkoK(d);}return `<div style="margin-top:14px;background:rgba(10,14,40,.8);border:1px solid #2c3a6a;border-radius:14px;padding:12px"><div style="font:bold 13px system-ui;margin-bottom:8px">📢 BU HAFTA · Perşembe güncellemesi</div>
  <div style="font:11px system-ui;opacity:.85;margin-bottom:8px;line-height:1.6">🆕 <b>Yeni paketler:</b> Münih Kırmızı Efsane (Lahmann · Riberri · Götzi) · Şov Zamanı Gavino · Haftanın Oyuncuları · Türk Kulüpleri Özel Paketi <button class="tab" style="margin:0 0 0 6px;font-size:8px" onclick="pkoAc('magaza')">MAĞAZA ›</button></div>
- ${PKO_ETK.map(e=>{const S=pkoEtkDurum(d,e.k);return `<div style="display:flex;align-items:center;gap:10px;background:#141c38;border-radius:10px;padding:8px 10px;margin-top:6px;font:12px system-ui"><span style="font-size:18px">${e.ik}</span><div style="flex:1;min-width:0"><b>${e.a}</b><div style="font-size:10px;opacity:.7">Ödül: ${e.o} · ${S.ilerle||''}</div></div>${S.mac?`<button class="tab" style="margin:0" onclick="pkoMac(0,'TR')">OYNA</button>`:S.bitti?'<span style="opacity:.6">✔</span>':S.ok?`<button class="tab" style="margin:0;background:#1e7a3a;color:#fff" onclick="pkoEtkAl('${e.k}')">AL</button>`:'<span style="font-size:10px;opacity:.6">devam</span>'}</div>`;}).join('')}</div>`;}
+ ${PKO_ETK.map(e=>{const S=pkoEtkDurum(d,e.k);return `<div style="display:flex;align-items:center;gap:10px;background:#141c38;border-radius:10px;padding:8px 10px;margin-top:6px;font:12px system-ui"><span style="font-size:18px">${e.ul?bayrakImg(e.ul,16):e.ik}</span><div style="flex:1;min-width:0"><b>${e.a}</b><div style="font-size:10px;opacity:.7">Ödül: ${e.o} · ${S.ilerle||''}</div></div>${S.mac?`<button class="tab" style="margin:0" onclick="pkoMac(0,'TR')">OYNA</button>`:S.bitti?'<span style="opacity:.6">✔</span>':S.ok?`<button class="tab" style="margin:0;background:#1e7a3a;color:#fff" onclick="pkoEtkAl('${e.k}')">AL</button>`:'<span style="font-size:10px;opacity:.6">devam</span>'}</div>`;}).join('')}</div>`;}
 const PKO_GOREV=[{k:'m1',ik:'⚽',a:'İlk maçını oyna',n:1,p:100,f:d=>d.mac.g+d.mac.b+d.mac.m},{k:'g1',ik:'🏆',a:'İlk galibiyetini al',n:1,p:150,f:d=>d.mac.g},{k:'m5',ik:'📅',a:'5 maç oyna',n:5,p:300,f:d=>d.mac.g+d.mac.b+d.mac.m},{k:'g5',ik:'🔥',a:'5 galibiyet',n:5,p:500,f:d=>d.mac.g},{k:'k15',ik:'🃏',a:'15 karta ulaş',n:15,p:400,f:d=>d.kart.length},{k:'m20',ik:'💪',a:'20 maç oyna',n:20,p:1000,f:d=>d.mac.g+d.mac.b+d.mac.m},{k:'g15',ik:'👑',a:'15 galibiyet',n:15,p:2000,f:d=>d.mac.g}];
 function pkoGorevIlerle(d,g){try{return g.f(d)||0;}catch(e){return 0;}}
 function pkoGorevAl(k){const d=pkoY(),g=PKO_GOREV.find(x=>x.k===k);if(!g)return;d.gorev=d.gorev||{};if(d.gorev[k]||pkoGorevIlerle(d,g)<g.n)return;d.gorev[k]=1;d.pc+=g.p;pkoK(d);pkoAc('gorev');pkoBilgi(`🎯 Görev tamamlandı: ${g.a}\n🪙 +${g.p} PC`);}
