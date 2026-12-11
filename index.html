@@ -1289,7 +1289,7 @@ function spikerSesAcik(){if(!SPK_AKTIF)return false;try{return localStorage.getI
 function spikerSesDegis(b){try{localStorage.setItem('pl_spkSes',spikerSesAcik()?'0':'1');}catch(e){}if(b)b.textContent='🎙️ Maçta sesli spiker: '+(spikerSesAcik()?'AÇIK':'KAPALI');}
 function spikerSes(k,onc){try{if(!SES.acik||!spikerSesAcik()||typeof G==='undefined'||!G)return;const now=Date.now();window._spkSon=window._spkSon||{};
  /* aynı cümle 25 sn içinde tekrar okunmaz (banner gidip gelince tekrara düşüyordu); konuşurken başka cümle araya girmez, sadece öncelikli olan keser */
- if(now-(window._spkSon[k]||0)<25000)return;if(window._spkA&&!window._spkA.ended&&!window._spkA.paused){if(!onc)return;try{window._spkA.pause();}catch(e){}}
+ if(now-(window._spkSon[k]||0)<25000)return;if(window._spkA&&!window._spkA.ended&&!window._spkA.paused){/* 11 Ara: konuşan cümle kesilmez (İyi akşamlar… yarıda kalıyordu) — öncelikliyse bitince okunur; sadece GOL keser */if(k==='s05'){spkDur();}else{if(onc){window._spkQ={k,t:now};clearInterval(window._spkQi);window._spkQi=setInterval(()=>{const A=window._spkA,Q=window._spkQ;if(!Q){clearInterval(window._spkQi);return;}if(Date.now()-Q.t>7000){window._spkQ=null;return;}if(!A||A.ended||A.paused){window._spkQ=null;clearInterval(window._spkQi);window._spkSon[Q.k]=0;window._spkT=0;spikerSes(Q.k,1);}},150);}return;}}
  if(!onc&&now-(window._spkT||0)<9000&&k!=='sonDakika')return;window._spkT=now;window._spkSon[k]=now;spkCal(k);}catch(e){}}
 /* gecikme düzeltmesi: kayıtlar önceden belleğe alınır, olay anında indirme beklenmez */
 /* Spiker sesleri Web Audio ile: 56 ayrı <audio> öğesi telefonda medya oynatıcı sınırına takılıp sesi tamamen kesiyordu */
