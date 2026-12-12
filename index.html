@@ -509,6 +509,21 @@ const FINAL_YER={UCL:{2027:['Madrid Metropol Arena','Madrid','ESP'],2028:['Müni
  YK_RUS:{0:['Moskova Ulusal Arena','Moskova','RUS']},SK_RUS:{0:['Soçi Sahil Arena','Soçi','RUS']},YK_KKTC:{0:['Lefkoşa Cumhuriyet Stadı','Lefkoşa','KKTC']},SK_KKTC:{0:['Gazimağusa Kale Stadı','Gazimağusa','KKTC']}};
 function finalYer(kod,s){const F=FINAL_YER[kod];if(!F)return '';const y=((s&&s.sezon)||2026)+1,x=F[y]||F[0];if(!x)return (kod==='AL'||kod==='AM')?'🏟️ Final: finalistlerden birinin stadında (AFC henüz açıklamadı)':'<span style="opacity:.7">🏟️ Final: ev sahibi henüz açıklanmadı</span>';return `🏟️ Final: <b>${x[0]}</b>, ${x[1]} ${x[2]?bayrakImg(x[2],9):''}`;}
 function bayrakImg(ul,h){h=h||10;const u=BAYRAK_SVG[ul];return u?`<img src="${u}" alt="${ul}" style="height:${h}px;width:${Math.round(h*1.5)}px;vertical-align:-1px;border-radius:1px;box-shadow:0 0 0 1px rgba(0,0,0,.35)">`:(()=>{try{if(ul&&window.cdNot)cdNot('Bayrak eksik: '+ul);}catch(e){}return '🌍';})();}
+
+/* 12 Ara 2026: Windows bayrak emojisi göstermiyor (🇪🇺 → "EU" harfleri) — bayrak emojilerini SVG bayraklarla değiştir */
+(function(){if(!/Windows/i.test(navigator.userAgent))return;
+ try{BAYRAK_SVG.EU=BAYRAK_SVG.EU||'data:image/svg+xml,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 20"><rect width="30" height="20" fill="#003399"/>'+Array.from({length:12},(_,i)=>{const a=i*Math.PI/6;return `<circle cx="${(15+6*Math.sin(a)).toFixed(2)}" cy="${(10-6*Math.cos(a)).toFixed(2)}" r="0.9" fill="#ffcc00"/>`;}).join('')+'</svg>');}catch(e){}
+ const A={GB:'ENG',US:'USA',SA:'KSA',HK:'HKG',IE:'IRL',KR:'KOR',JP:'JPN',CN:'CHN',DE:'GER',NL:'NED',PT:'POR',CH:'SUI',HR:'CRO',GR:'GRE',DK:'DEN'};
+ const RX=/([\u{1F1E6}-\u{1F1FF}])([\u{1F1E6}-\u{1F1FF}])/gu;
+ const kod=(a,b)=>String.fromCharCode(a.codePointAt(0)-0x1F1E6+65,b.codePointAt(0)-0x1F1E6+65);
+ const src=k=>{const c=[k,A[k]];try{for(const x of c)if(x&&BAYRAK_SVG[x])return BAYRAK_SVG[x];}catch(e){}return null;};
+ function isle(root){const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:n=>RX.test(n.nodeValue)?(RX.lastIndex=0,1):(RX.lastIndex=0,2)});const L=[];let n;while(n=w.nextNode())L.push(n);
+  L.forEach(t=>{if(!t.parentNode||/^(SCRIPT|STYLE|TEXTAREA|INPUT|OPTION|TITLE)$/.test(t.parentNode.nodeName))return;const s=t.nodeValue,f=document.createDocumentFragment();let i=0,m;RX.lastIndex=0;
+   while(m=RX.exec(s)){const k=kod(m[1],m[2]),u=src(k);if(!u)continue;f.appendChild(document.createTextNode(s.slice(i,m.index)));const im=document.createElement('img');im.src=u;im.alt=k;im.style.cssText='height:0.85em;width:auto;vertical-align:-0.1em;border-radius:1px';f.appendChild(im);i=m.index+m[0].length;}
+   if(i){f.appendChild(document.createTextNode(s.slice(i)));t.parentNode.replaceChild(f,t);}});}
+ const go=()=>{try{isle(document.body);}catch(e){}};let zz=0;
+ new MutationObserver(()=>{if(zz)return;zz=1;requestAnimationFrame(()=>{zz=0;go();});}).observe(document.documentElement,{childList:true,subtree:true,characterData:true});
+ document.readyState==='loading'?document.addEventListener('DOMContentLoaded',go):go();})();
 function ligEtiket(id){if(id==='DIG')return '🌍 DİĞER';const k=KADEME(id),g=String(id).replace(/^[A-Z]+[0-9]*/,'');return bayrakImg(ULK(id))+(k>1?` ${k}${g}`:'');}
 // ---- Teknik direktör koltukları: galibiyet alamayan hocalar kovulur
 let HOCA_OZ={};
