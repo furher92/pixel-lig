@@ -1,5 +1,16 @@
 # Sürüm notları
 
+## V10.1.4 — 17 Aralık 2026 (Kaleci & Hakem & AI)
+- 🧤 IFAB 12: kaleci topu eliyle sadece kendi ceza sahasında alır (t.el); dışarıda / takım arkadaşının ayak pasında ayakla kontrol, rakip kapabilir. Elindeki topla ceza sahası dışına çıkan kaleci → ELLE OYNAMA (gkElleOynama): direkt serbest vuruş + sarı kart (gerçek olay, Math.random yok). AI kaleci elindeki topla ceza sahasından çıkmaz
+- 🥅 AI kaleci: çıkış/serbest top kovalaması ceza sahasıyla sınırlı; dışarı taşarsa ya da top uzaktayken (>170 px) kale ağzından açılmışsa tam hızla kale ağzına döner
+- 🎯 D ile gol: kaleci kale alanına düşen yüksek ortayı karşılar (iniş noktası tahmini, yakalama yüksekliği 19, menzil 12); kafa vuruşu gücü 4.7–6.2, yönsel hata, kurtarış bonusu +0.16, kafayla kaleye vurma %75→%62. Test (400 ideal orta): orta→gol %6 → %0.75
+- 🤖 Pres döngüsü: jokey (~2 m, kapma yok) → 14 kare kapma denemesi → ~4 m geri çekilme; sürekli yapışma/temas yok
+- 🧑‍⚖️ Hakem: arbede kartı yakınlığa bağlı (rastgele değil); rastgele %4 "itirazdan sarı" kaldırıldı; korner öncesi uyarı/tartışma sadece gerçek temas (≤1 m) ile; hakem diyagonalde ~10 m geride, uzaktaysa sprint. Ofsayt/VAR kayıt akışına dokunulmadı
+- 📋 LIG_KURAL_ID (lig kimliğine özel): TR2 8 yabancı, FRA 4 AB dışı, RUS 13/sahada 8, KSA 10/8, JPN sahada 5, BRA maçta 9, ARG 6/5, MEX 9/7, USA+USAB 8 uluslararası slot; maç günü sınırı (mac) ilk 11'de (yabMacDuzelt) ve oyuncu değişikliğinde (degYap). Kayıtlı kariyerde mevcut sezon listesi korunur, yeni kural sezon başında tam uygulanır
+- 🌍 FIFA: 18 yaş altı uluslararası transfer yok (AB içi 16-18 istisnası; AI transferleri dahil), 21 yaş üstü en fazla 6 kiralık alma (fifaUygun); son 6 ay ön sözleşme zaten vardı (bosmanUygun)
+- 🧪 Test: AI-AI ~50 maç ort. gol 1.4–1.9 (önceki sürüm aynı eşleşmelerde 1.17; AI-AI testinde iki AI kaleci de insan rakibe karşı kurtarış bonusu aldığı için gerçek maçtan düşük çıkar); AI şut eşiği hafif artırıldı (.035→.042), sayfa hatası 0, kaleci dışarıda elle tutma 0; 11 ligde kariyer + lisans ekranı hatasız
+- ⏭️ Veri Paketi 3.3 · sonraki bakım 24 Aralık 2026 (V10.1.5) · sw pikselig-v1021
+
 ## V10.1.3 — 10 Aralık 2026
 - 🌎 Kondor (Libertadores) ve Pampa (Sudamericana) gerçek format: 32 takım, 8x4 grup çift devre; Kondor ilk 2 → Son 16, grup 3.sü → Pampa Eleme Play-off; Pampa grup 1.leri → Son 16, 2.ler Kondor 3.leriyle play-off; Son 16/çeyrek/yarı çift maç, final tek maç
 - 🌳 Turnuva Ağacı ve tarihçe kariyer sonuçlarıyla tutarlı; Kondor/Pampa/Güney Süper Kupası geçmişi (2015→); takvim yılı adlandırma (2026/27 sezonu = 2027 sürümü); Kulüpler Dünya Kupası kontenjan yapısı (KDK_KOTA, turnuva henüz yok)
