@@ -6964,8 +6964,10 @@ function ayKontrol(s){if(!s.fik||!s.fik.length)return;const w=Math.min(s.hafta,s
  const R={ay:ayAd,bas:r1(s.ayB),son:r1(s.butce),sp:sp.aylik,spAd:sp.ad,alim:r1(alim),satis:r1(satis),tk:r1(tk),diger:r1(once-s.ayB-satis+alim)};
  s.ayRaporlar=(s.ayRaporlar||[]).concat([R]).slice(-24);s.ayRaporBekle=R;s.haber.push(`🤝 ${sp.ad} sponsorluk ödemesi kasaya girdi: +${para(sp.aylik)}`);s.haber.push(`📊 ${ayAd} mali raporu yayınlandı.`);
  s.ayK=key;s.ayB=s.butce;s.ayW=s.hafta;s.aySz=s.sezon;}
-function ayRaporSatir(R){const sn=(v,c)=>`<b style="color:${c}">${v>=0?'+':''}${para(v)}</b>`;return `💼 Ay başı kasa: <b>${para(R.bas)}</b><br>🤝 Sponsor (${R.spAd}): ${sn(R.sp,'#7dffb9')}<br>📈 Oyuncu satışı: ${sn(R.satis,'#7dffb9')}<br>📉 Oyuncu alımı: ${sn(-R.alim,'#ff9a9a')}<br>💸 Erken taksit (bütçe dışı): <b style="color:#ffd23f">${para(R.tk)}</b><br>🏟️ Maç günü, ödüller, diğer: ${sn(R.diger,R.diger>=0?'#7dffb9':'#ff9a9a')}<br>━━━━━━━━━━<br>💰 Ay sonu kasa: <b>${para(R.son)}</b> (${sn(Math.round((R.son-R.bas)*10)/10,R.son>=R.bas?'#7dffb9':'#ff9a9a')})`;}
-function ayRaporGoster(){const s=KRY();const R=s&&s.ayRaporBekle;if(!R)return;delete s.ayRaporBekle;krKaydet(s);setTimeout(()=>secimModal(`📊 ${R.ay.toUpperCase()} · AY SONU MALİ RAPOR`,`<div style="text-align:left;font-size:9px;line-height:1.9">${ayRaporSatir(R)}</div>`,[{t:'TAMAM',f:()=>{}}]),300);}
+function ayRaporSatir(R){const sn=(v,c)=>`<b style="color:${c}">${v>0?'+':''}${para(v||0)}</b>`;return `💼 Ay başı kasa: <b>${para(R.bas)}</b><br>🤝 Sponsor (${R.spAd}): ${sn(R.sp,'#7dffb9')}<br>📈 Oyuncu satışı: ${sn(R.satis,'#7dffb9')}<br>📉 Oyuncu alımı: ${sn(-R.alim,'#ff9a9a')}<br>💸 Erken taksit (bütçe dışı): <b style="color:#ffd23f">${para(R.tk)}</b><br>🏟️ Maç günü, ödüller, diğer: ${sn(R.diger,R.diger>=0?'#7dffb9':'#ff9a9a')}<br>━━━━━━━━━━<br>💰 Ay sonu kasa: <b>${para(R.son)}</b> (${sn(Math.round((R.son-R.bas)*10)/10,R.son>=R.bas?'#7dffb9':'#ff9a9a')})`;}
+function ayRaporGoster(){const s=KRY();const R=s&&s.ayRaporBekle;if(!R)return;delete s.ayRaporBekle;krKaydet(s);setTimeout(()=>krBildir('📊',`${R.ay} mali raporu geldi`,`Kasa: ${para(R.bas)} → ${para(R.son)}`,()=>{const x=k5Mesajlar(KRY()).find(m=>m.rap===R.ay);if(x)k5MsgSec(x.id);else kariyerEkran('mali');}),600);}
+/* 24 Ara 2026: ekranı kapatmayan küçük bildirim (köşeden kayar, dokununca açılır, 7 sn sonra kendiliğinden gider) */
+function krBildir(ik,bas,alt,f){document.querySelectorAll('.krBld').forEach(x=>x.remove());const d=document.createElement('button');d.className='krBld';d.innerHTML=`<span class="i">${ik}</span><span><b>${bas}</b><small>${alt}</small></span><em>BAK ▶</em>`;const git=()=>{d.classList.remove('on');setTimeout(()=>d.remove(),350);};d.onclick=()=>{git();if(KRY()&&$('kar').style.display!=='none')f();};document.body.appendChild(d);setTimeout(()=>d.classList.add('on'),30);setTimeout(git,7000);}
 // 🗓️ MAÇ GEÇMİŞİ: oynanan/simüle edilen tüm resmi maçlar (lig + kupa + milli)
 // V10.1: maç tarihleri — kupa hafta içi, rövanş +7 gün, aynı güne iki maç düşmez; eski tarihsiz kayıtlar tamamlanır
 function mgTarihAyr(d){const m=/^(\d+) (\S+) (\d{4})$/.exec(d||'');if(!m)return null;const ay=AYLAR.indexOf(m[2]);return ay<0?null:new Date(+m[3],ay,+m[1]);}
@@ -8336,6 +8338,11 @@ body .secModal.k5M .tab.akt{background:var(--sa)!important;color:#1a1300!importa
 body .secModal.k5M table{background:linear-gradient(180deg,var(--k1),var(--k2))!important;border:3px solid var(--kk)!important;border-radius:0!important;box-shadow:none!important}
 body .secModal.k5M th{background:#0a160e!important;color:var(--sa)!important}body .secModal.k5M tr,body .secModal.k5M td{background:transparent!important;border-color:rgba(255,255,255,.07)!important}
 body .secModal.k5M tr.ben td{background:rgba(242,194,48,.16)!important}
+.krBld{position:fixed;right:14px;bottom:88px;z-index:70;display:flex;align-items:center;gap:12px;max-width:min(380px,calc(100vw - 28px));text-align:left;cursor:pointer;background:linear-gradient(180deg,#13281A,#0E1F14);border:3px solid #23452E;border-left:6px solid #F2C230;box-shadow:6px 6px 0 #04100A;color:#E8F2EA;padding:12px 14px;font-family:system-ui,sans-serif;font-size:14px;opacity:0;transform:translateX(40px);transition:transform .3s ease-out,opacity .3s}
+.krBld.on{opacity:1;transform:none}.krBld .i{font-size:22px}.krBld small{display:block;color:#8FB59A;font-size:12px;margin-top:2px}.krBld em{font-style:normal;color:#F2C230;font-weight:700;font-size:12px;white-space:nowrap}
+.secModal{animation:smGel .18s ease-out}@keyframes smGel{from{opacity:0}}
+@media (prefers-reduced-motion:reduce){.krBld{transition:none}.secModal{animation:none}}
+body.k5Acik:has(.krBld) #cdBugBtn,body.k5Acik:has(.krBld) #kisBtn{opacity:0!important;pointer-events:none!important}
 /* Legacy / düşük grafik: ağır gölge ve gradyanlar azaltılır */
 .k5.k5Lite .k5K,.k5.k5Lite .k5Gk{box-shadow:none;background:#11241A}.k5.k5Lite .k5Ust{box-shadow:none}
 .k5.k5Lite .k5Tus{box-shadow:none}
@@ -8391,7 +8398,8 @@ function k5Mesajlar(s){const M=[];const bug=(()=>{try{return tarihYaz(haftaTarih
  try{if(s.araTeklif&&ALL[s.araTeklif.i]){const T=ALL[s.araTeklif.i];M.push({id:'ara'+s.araTeklif.i+'_'+s.sezon,g:'kul',konu:`İş teklifi: ${T.ad}`,tr:bug,yeni:1,gv:`<b>${k5Esc(T.ad)}</b> hocasız kaldı ve seni hemen göreve çağırıyor. Sözleşmen devam ederken bile kabul edebilirsin.`,tus:[['✔ KABUL','k5Ara(1)','k5Ye'],['✖ REDDET','k5Ara(0)','k5Kr']]});}}catch(e){}
  try{if(s.hocaSoz&&s.hocaSoz.teklif){const z=s.hocaSoz;M.push({id:'soz'+s.sezon,g:'yon',konu:'Sözleşme yenileme teklifi',tr:bug,yeni:1,gv:`Yönetim sözleşmeni <b>${z.teklif.yil} yıl</b> uzatmak istiyor (30 Haziran ${s.sezon+1+z.teklif.yil} tarihine kadar).<br>Beklenti: ${k5Esc(z.teklif.hedef)}`,tus:[['✍️ İMZALA',"k5Git(()=>sozYenile('kabul'))",'k5Ye'],['MENAJER EKRANI',"kariyerEkran('men')",'k5Gr']]});}}catch(e){}
  const H=s.haber||[];for(let i=H.length-1;i>=0&&M.length<160;i--){const g=k5Kim(H[i],s);if(!g)continue;const t=String(H[i]).replace(/<[^>]+>/g,'');const kz=t.replace(/^[^\wÇĞİÖŞÜçğıöşü"]+/,'');
-  M.push({id:'h'+i,i,g,konu:kz.length>70?kz.slice(0,68)+'…':kz,tr:hbTarih(s,i),gv:H[i]});}
+  const rp=/^📊 (.+) mali raporu yayınlandı/.exec(t),R=rp&&(s.ayRaporlar||[]).slice().reverse().find(x=>x.ay===rp[1]);
+  M.push({id:'h'+i,i,g,konu:kz.length>70?kz.slice(0,68)+'…':kz,tr:hbTarih(s,i),gv:R?ayRaporSatir(R):H[i],rap:R?R.ay:null});}
  const ok=new Set(s.msgOk||[]);M.forEach(m=>{if(m.i!=null)m.yeni=!(m.i<(s.msgOkMin||0)||ok.has(m.id));else m.yeni=!ok.has(m.id);});return M;}
 function k5Okunmamis(s){try{return k5Mesajlar(s).filter(m=>m.yeni).length;}catch(e){return 0;}}
 function k5Teklif(id,ti,ne){window._k5Don='mesaj';try{gelenTeklifCevap(id,ti,ne);}catch(e){console.warn(e);}}
