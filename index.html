@@ -1757,7 +1757,7 @@ function macOnuEkran(s,ev,dep,sonra){const E=ALL[ev],D=ALL[dep],L=LEAGUES.find(l
  const kd=(K,T)=>`<div style="min-width:150px;text-align:left;font-size:8px;line-height:1.7"><div class="ligad" style="font-size:9px">${chip(T)} ${T.kod}</div>${K.map((p,i)=>`<span style="opacity:.6">${i+1}</span> ${p.mv} ${p.ad}`).join('<br>')}</div>`;
  const yer=sir.map((r,i)=>[r,i]).filter(([r,i])=>i<4||r.i===ev||r.i===dep);
  const tb=`<table style="font-size:8px;margin:0 auto">${'<tr><th>#</th><th style="text-align:left">Takım</th><th>O</th><th>AV</th><th>P</th></tr>'+yer.map(([r,i])=>`<tr class="${r.i===ev||r.i===dep?'ben':''}"><td>${i+1}</td><td style="text-align:left">${ALL[r.i].ad}</td><td>${r.o}</td><td>${r.av}</td><td><b>${r.p}</b></td></tr>`).join('')}</table>`;
- const d=document.createElement('div');d.className='secModal macOnu';d.style.cssText='position:fixed;inset:0;z-index:9998;background:rgba(5,7,15,.95);display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:8px;padding:14px;overflow:auto;text-align:center';
+ const d=document.createElement('div');d.className='secModal macOnu k5M';d.style.cssText='position:fixed;inset:0;z-index:9998;background:rgba(5,7,15,.95);display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:8px;padding:14px;overflow:auto;text-align:center';
  d.innerHTML=`<div class="ligad" style="font-size:12px">#${E.kod}vs${D.kod}</div><div class="sonra" style="font-size:9px">${chip(E)} ${E.ad} - ${D.ad} ${chip(D)} · ${s.hafta+1}. hafta · ${tarihYaz(haftaTarih(s,s.hafta))}</div>
  <div class="sonra" style="font-size:8px">SON 5 MAÇ<br>${E.kod} ${formRozet((s.form||{})[ev])} &nbsp; · &nbsp; ${D.kod} ${formRozet((s.form||{})[dep])}</div>
  <div style="display:flex;gap:18px;flex-wrap:wrap;justify-content:center">${kd(k1,E)}${kd(k2,D)}</div><div class="ligad" style="font-size:9px">PUAN DURUMU</div>${tb}`;
@@ -2096,7 +2096,7 @@ function xVideo(i){const s=KRY(),x=(s.xPost||[])[i];if(!x)return;const W=ALL[x.w
   requestAnimationFrame(kare);};kare();}
 function secimModal(baslik,aciklama,secenekler){const d=document.createElement('div');d.className='secModal';d.style.cssText='position:fixed;inset:0;z-index:9998;background:rgba(5,7,15,.88);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:16px;text-align:center';
  d.innerHTML=`<div class="ligad" style="font-size:12px">${baslik}</div><div class="sonra" style="font-size:9px;max-width:420px;line-height:1.7">${aciklama}</div>`;
- secenekler.forEach(o=>{const b=document.createElement('button');b.className='btn';b.innerHTML=o.t;if(o.renk)b.style.background=o.renk;b.onclick=()=>{d.remove();o.f&&o.f();};d.appendChild(b);});if(document.getElementById('pkoEkr'))d.style.zIndex='2147482500';/* Piksel Kulübüm açıkken pencere onun altında kalıp sonradan çıkmasın */document.body.appendChild(d);return d;}
+ secenekler.forEach(o=>{const b=document.createElement('button');b.className='btn';b.innerHTML=o.t;if(o.renk)b.style.background=o.renk;b.onclick=()=>{d.remove();o.f&&o.f();};d.appendChild(b);});if(document.getElementById('pkoEkr'))d.style.zIndex='2147482500';else if(window._krAktif)d.classList.add('k5M');/* Piksel Kulübüm açıkken pencere onun altında kalıp sonradan çıkmasın */document.body.appendChild(d);return d;}
 // ---- maç önü / maç sonu toplantısı (kariyer)
 function toplantiOnce(s,sonra){const R=Math.random(),m=s._moral||0;
  const uyg=(b,msg)=>{window._toplanti={b:b+m,msg};sonra();};
@@ -3228,7 +3228,7 @@ function macTerk(){sesTribun(false);G.durdu=false;document.getElementById('durMe
 
 // ===== menüler =====
 const $=id=>document.getElementById(id);
-function ekran(id){if(id==='ana'){window._s2728=false;window._k5C=null;}if(id)window._krAktif=(id==='kar');if(id)setTimeout(()=>muzik(true),0);document.querySelectorAll('.ekr').forEach(e=>e.style.display='none');if(id)$(id).style.display='flex';$('oyun').style.display='none';window.scrollTo(0,0);}
+function ekran(id){if(id!=='kar')try{document.body.classList.remove('k5Acik');}catch(e){}if(id==='ana'){window._s2728=false;window._k5C=null;}if(id)window._krAktif=(id==='kar');if(id)setTimeout(()=>muzik(true),0);document.querySelectorAll('.ekr').forEach(e=>e.style.display='none');if(id)$(id).style.display='flex';$('oyun').style.display='none';window.scrollTo(0,0);}
 function kayit(k,v){if(window._krSlot==='draft'&&/^kariyer/.test(k))k='draft_'+k;try{if(v===undefined){let _r=localStorage.getItem('pl2627v2_'+k);if(_r&&_r.indexOf('Dünya Kupası')>=0)_r=_r.replace(/Doğu Dünya Kupası/g,'Doğu Küre Kupası').replace(/DOĞU DÜNYA KUPASI/g,'DOĞU KÜRE KUPASI');return JSON.parse(_r);}localStorage.setItem('pl2627v2_'+k,JSON.stringify(v));}catch(e){return null;}}
 // 🛡️ ÖZGÜN ARMALAR: her takıma kulüp renkleri + kısaltmasıyla kodla üretilen arma (gerçek armaların kopyası değil)
 const ARMA_C={};
@@ -4915,6 +4915,7 @@ function kariyerEkran(sekme){try{document.body.classList.remove('k5Acik');$('kar
  if(sekme==='lig'){const kf=(window._kpAy&&window._kpAy!=='avr')?window._kpAy:(['RUS','KKTC'].includes(ULK(s.lig))?'dogu':'yi');const kt=kupalarHtml(s,2)+(kf==='bt'?btHtml(s):kf==='nl'?nlHtml(s):kf==='avr'?avrSimHtml(s,1):kf==='dogu'?doguSimHtml(s):'');const bt=(k,a)=>`<button class="tab${kf===k?' akt':''}" style="${kf===k?'background:#ff4fa3;color:#fff':''}" onclick="window._kpAy='${k}';kariyerEkran('lig')">${a}</button>`;h+=`<div class="fmOut"><div class="fmWrap fmKupalar"><div class="fmBas">🏆 Kupa Puan Durumları</div><div class="row" style="justify-content:center;margin:6px 0">${bt('yi','🏠 YURT İÇİ')}${bt('dogu','❄️ DOĞU')}${bt('nl',MT_LOGO[1].replace('width="60" height="70"','width="14" height="16" style="vertical-align:middle"')+' MİLLİ TURNUVALAR')}</div>${kt||'<div class="sonra" style="font-size:9px">Bu bölümde şu an gösterilecek kupa yok.</div>'}</div></div>`;}
  h+=`<button class="btn gri" onclick="ekran('ana')">ANA MENÜ</button>`;
  window._k5Ok=false;if(sekme==='ana'||sekme==='mesaj'||sekme==='haber'){try{const _h5=k5Sayfa(s,sekme,h,_nt||(s.sezon+'/'+((s.sezon+1)%100)));if(_h5){h=_h5;window._k5Ok=true;}}catch(e){console.warn('k5Sayfa',e);if(sekme!=='ana'){sekme='ana';}}}
+ else try{const _i=h.indexOf(tab);if(_i>=0){h=k5Eski(s,sekme,h.slice(_i+tab.length),_nt||(s.sezon+'/'+((s.sezon+1)%100)),_KRGRUP,_KRAG);window._k5Ok=true;}}catch(e){console.warn('k5Eski',e);}
  if(h.includes('<!--K4-->')){const P=h.split(/<!--K[1-4]-->/);const bos=x=>x&&x.replace(/<[^>]*>/g,'').trim()?x:'<div class="fmAlt" style="padding:8px">Henüz yok</div>';const _hb=P[4].indexOf('<button')<0?P[4]:P[4].slice(0,P[4].indexOf('<button'));h=P[0]+`<div class="fmIzgara krAlt"><div class="fmSut fmAks"><div class="fmKb2">${(()=>{try{const u=topOnizleme(macGunuTema(s),28);return u?`<img src="${u}" width="14" height="14" style="vertical-align:-2px">`:'⚽';}catch(e){return '⚽';}})()} MAÇ GÜNÜ</div>${bos(P[3])}<details class="fmHaber" open><summary>📰 HABERLER & KULÜP</summary>${_hb}</details></div><div class="fmSut fmSon"><div class="fmKb2">📊 SON MAÇ</div>${bos(P[1])}${P[1]&&P[1].replace(/<[^>]*>/g,'').trim()?'':(window._hftH||'')}</div><div class="fmSut fmTak"><div class="fmKb2">🗓️ TAKVİM & OLAYLAR</div>${bos(P[2])}${P[1]&&P[1].replace(/<[^>]*>/g,'').trim()?(window._hftH||''):''}</div></div><div class="row fmAlt2">${P[4].indexOf('<button')<0?'':P[4].slice(P[4].indexOf('<button'))}</div>`;}
  $('karIc').innerHTML=h;try{$('karIc').classList.toggle('k5Zemin',!!window._k5Ok);document.body.classList.toggle('k5Acik',!!window._k5Ok);if(window._k5Ok)$('karIc').querySelectorAll('details.fmHaber').forEach(x=>x.open=true);}catch(e){}
  // V10.1: PES tarzı kariyer düzeni — geniş ekranda solda dikey menü, sağda içerik
@@ -7315,6 +7316,7 @@ function macOnuAnim(sonra){if(!G||!G.T){sonra&&sonra();return;}G.durdu=true;cons
  const c=document.createElement('canvas');const sc=Math.max(1,Math.min(innerWidth/384,(innerHeight-90)/216)),HK=HDK(sc);c.width=384*HK;c.height=216*HK;c.style.width=384*sc+'px';c.style.height=216*sc+'px';c.style.imageRendering='pixelated';d.appendChild(c);
  const tx=document.createElement('div');tx.className='ligad';tx.style.cssText='font-size:10px;min-height:30px;text-align:center;max-width:90vw';d.appendChild(tx);
  const b=document.createElement('button');b.className='btn gri';b.textContent='⏩ ATLA';d.appendChild(b);document.body.appendChild(d);
+ try{/* yazı ve ATLA tuşu büyük ekranda büyütülüyor; sahne ikisine yer bırakacak kadar küçülür (sayfa kaymasın) */const yer=innerHeight-Math.max(44,tx.getBoundingClientRect().height)-b.getBoundingClientRect().height-44,k=Math.min(innerWidth/384,yer/216);if(k>0.5&&k<sc){c.style.width=384*k+'px';c.style.height=216*k+'px';}}catch(e){}
  const x=c.getContext('2d');x.setTransform(HK,0,0,HK,0,0);x.imageSmoothingEnabled=false;let fr=0,bit=false;const ev=T0.t,dp=T1.t,st=(G.stad&&G.stad.ad)||(ev.ad+' Stadı');
  const Y1=['Hoş geldiniz! Bugün dev bir maç var.','İki takım da 3 puan için sahada olacak.','Taraftarlar saatler öncesinden stadı doldurdu.','Ev sahibi baskılı başlamak isteyecektir.'],Y2=['Deplasman ekibi kontrataklarla tehlikeli.','Orta saha mücadelesi maçın kaderini belirler.','Hakem kadrosu da hazır, VAR odası çalışıyor.','Benim tahminim: gollü bir maç izleyeceğiz!'];
  const y1=Y1[(Math.random()*Y1.length)|0],y2=Y2[(Math.random()*Y2.length)|0];
@@ -7360,7 +7362,7 @@ function macOnuAnim(sonra){if(!G||!G.T){sonra&&sonra();return;}G.durdu=true;cons
    const p0=Math.min(70,-60+fr*1.6),p1=Math.max(250,440-fr*1.6);otob(p0,152,T0,1);otob(p1,170,T1,-1);{x.fillStyle='#1a1d28';x.fillRect(170,96,44,24);x.fillStyle='#ffe9a8';x.fillRect(172,98,40,20);x.fillStyle='#c9a64a';x.fillRect(170,94,44,2);x.fillStyle='#fff';x.font='4px monospace';x.fillText('GİRİŞ',184,93);
    if(G&&G.hava==='kar'){x.fillStyle='#fff';const nn=G.tipi?140:70;for(let i=0;i<nn;i++){const sx=G.tipi?((i*97-fr*(3+(i%3)))%384+384)%384:((i*97+Math.sin(fr*.03+i)*6)%384+384)%384,sy=((i*61+fr*(G.tipi?1.6:0.8)*(1+(i%3)*.3))%216);x.fillRect(Math.round(sx),Math.round(sy),i%4?1:2,i%4?1:2);}if(G.tipi){x.fillStyle='rgba(235,240,250,.22)';x.fillRect(0,0,384,216);}}
     [[T0,113,146,81],[T1,264,164,119]].forEach(([T,bx,by,t0],ti)=>{const e=fr-t0-8;if(e<0)return;for(let j=0;j<9;j++){const u=e-j*9;if(u<0)continue;const dx=192+(j%3-1)*5-bx,dy=116-by,L=Math.hypot(dx,dy),t=Math.min(1,u*1.1/L);if(t>=1)continue;const px=Math.round(bx+dx*t),py=Math.round(by+dy*t),ad=(u>>2)%2;
-     x.fillStyle='#111';x.fillRect(px,py+4,1,2-ad);x.fillStyle='#111';x.fillRect(px+2,py+4,1,1+ad);x.fillStyle=j===8?'#1d2330':(T.c1);x.fillRect(px-1,py,5,4);if(j<8){x.fillStyle=T.c2;x.fillRect(px+1,py,1,4);}x.fillStyle='#e0b48a';x.fillRect(px,py-3,3,3);x.fillStyle='#2a1a0e';x.fillRect(px,py-4,3,1);x.fillStyle='#333';x.fillRect(px+3,py+1,2,3);}});}
+     x.fillStyle='#111';x.fillRect(px,py+4,1,2-ad);x.fillStyle='#111';x.fillRect(px+2,py+4,1,1+ad);x.fillStyle=j===8?'#1d2330':(T.c1);x.fillRect(px-1,py,5,4);if(j<8){x.fillStyle=T.c2;x.fillRect(px+1,py,1,4);}{/* otobüsten inenlerin yüzü: ten/saç çeşidi, göz, ağız */const TN=['#f1c27d','#e0b48a','#c68642','#8d5524'],SC=['#2a1a0e','#111','#7a4a1e','#d8b25a','#5a3a1e'],yn=dx<0?-1:1;x.fillStyle=TN[(j*7+ti*3)%4];x.fillRect(px,py-3,3,3);x.fillStyle=SC[(j*5+ti*2)%5];x.fillRect(px,py-4,3,1);x.fillRect(yn>0?px:px+2,py-3,1,1);x.fillStyle='#111';x.fillRect(px+(yn>0?.9:0),py-2,.8,.8);x.fillRect(px+2.2-(yn>0?0:.9),py-2,.8,.8);x.fillStyle='#8a3b2a';x.fillRect(px+(yn>0?1.4:.6),py-.8,1,.5);}x.fillStyle='#333';x.fillRect(px+3,py+1,2,3);}});}
    tx.textContent=fr<110?`🚌 ${T0.t.ad} otobüsü stada ulaştı · taraftarlar meşalelerle karşılıyor`:`🚌 ${T1.t.ad} kafilesi de geldi · ${st} hazır!`;}
   else{// sahne 2: stüdyo yorumcuları
    x.fillStyle='#10162e';x.fillRect(0,0,384,216);x.fillStyle=SK[0];x.fillRect(0,0,384,26);x.fillStyle=SK[1];x.fillRect(0,26,384,2);x.fillStyle='#fff';x.font='8px monospace';x.fillText('MAÇ ÖNÜ · STÜDYO',10,17);x.fillStyle='#e30613';x.fillRect(330,8,44,11);x.fillStyle='#fff';x.font='6px monospace';x.fillText('● CANLI',334,16);
@@ -7858,13 +7860,15 @@ addEventListener('resize',boyut);if(window.visualViewport)visualViewport.addEven
 /* 🐞 Catanadev mini hata bildirme sistemi: hataları kendiliğinden toplar, oyuncu tek tuşla rapor gönderir (e-posta / kopyala / indir) */
 (function(){var OYUN=document.title||'Catanadev',MAIL='furkan8101@outlook.com',L=[];
 try{L=JSON.parse(localStorage.getItem('cd_bug_L')||'[]')||[];}catch(e){L=[];}
-function ekle(t){try{L.push(new Date().toISOString().slice(11,19)+' '+String(t).slice(0,300));if(L.length>40)L.shift();localStorage.setItem('cd_bug_L',JSON.stringify(L));rozet();}catch(e){}}
+L=L.filter(function(x){return !/reading 'M_ID'/.test(x);}); /* oyunda olmayan, tarayıcı eklentisinden gelen eski kayıtlar */
+function yabanci(st){st=String(st||'');return /(chrome|moz|safari-web|ms-browser|edge)-extension:/.test(st)||/reading 'M_ID'/.test(st);}
+function ekle(t){try{t=String(t).slice(0,300);if(yabanci(t))return;for(var i=0;i<L.length;i++){var g=L[i].replace(/^\S+ /,''),m=/^([\s\S]*) ×(\d+)$/.exec(g),k=m?m[1]:g;if(k===t){L.splice(i,1);L.push(new Date().toISOString().slice(11,19)+' '+t+' ×'+((m?+m[2]:1)+1));localStorage.setItem('cd_bug_L',JSON.stringify(L));rozet();return;}}L.push(new Date().toISOString().slice(11,19)+' '+t);if(L.length>40)L.shift();localStorage.setItem('cd_bug_L',JSON.stringify(L));rozet();}catch(e){}}
 var SEEN={};function rozet(){try{var b=document.getElementById('cdBugBtn');if(b)b.textContent=L.length?'🐞'+(L.length>9?'9+':L.length):'🐞';}catch(e){}}
 /* 🔎 Oto denetçi: oyun içi tutarsızlıkları ve eksikleri kendisi not alır (aynı not bir kez) */
 window.cdNot=function(t){t=String(t);if(SEEN[t])return;SEEN[t]=1;ekle('🔎 '+t);};
 window.cdTemizle=function(){L.length=0;SEEN={};try{localStorage.removeItem('cd_bug_L');}catch(e){}rozet();};
-window.addEventListener('error',function(e){ekle((e.message||'hata')+' @'+(e.filename||'').split('/').pop()+':'+(e.lineno||0));});
-window.addEventListener('unhandledrejection',function(e){ekle('Promise: '+((e.reason&&e.reason.message)||e.reason));});
+window.addEventListener('error',function(e){if(yabanci(e.filename)||yabanci(e.error&&e.error.stack))return;ekle((e.message||'hata')+' @'+(e.filename||'').split('/').pop()+':'+(e.lineno||0));});
+window.addEventListener('unhandledrejection',function(e){if(yabanci(e.reason&&e.reason.stack))return;ekle('Promise: '+((e.reason&&e.reason.message)||e.reason));});
 function rapor(not){return '🐞 '+OYUN+' HATA RAPORU\nTarih: '+new Date().toLocaleString('tr-TR')+'\nSayfa: '+location.href.split('?')[0]+'\nCihaz: '+navigator.userAgent+'\nEkran: '+innerWidth+'x'+innerHeight+(matchMedia('(pointer:coarse)').matches?' (dokunmatik)':'')+'\n\nOyuncunun notu:\n'+(not||'-')+'\n\nOtomatik yakalanan hatalar ('+L.length+'):\n'+(L.join('\n')||'yok');}
 function ac(){var o=document.getElementById('cdBug');if(o){o.remove();return;}o=document.createElement('div');o.id='cdBug';
  o.style.cssText='position:fixed;inset:0;z-index:2147483646;background:rgba(0,0,0,.72);display:flex;align-items:center;justify-content:center;font-family:sans-serif';
@@ -8293,6 +8297,45 @@ body.k5Acik #cdBugBtn{bottom:74px!important}body.k5Acik #kisBtn{bottom:112px!imp
 .k5Pu b{width:32px;text-align:center;color:#06110a;font-size:11px;padding:2px 0}
 @media (max-width:899px){.k5Iz{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.k5Mac{grid-column:1/-1}}
 @media (max-width:640px){.k5Ust{background:var(--c1);border-bottom:6px solid var(--c2)}.k5Ust .k5Arma{width:44px;height:44px}.k5Ust .k5Arma svg{width:36px!important;height:36px!important}.k5Ust>div:nth-child(2){flex:1 1 0}.k5Sek button{flex:1 1 0!important;min-width:0!important;font-size:6px!important;padding:6px 1px!important}.k5Sek .uz{display:none}.k5Sek .ks{display:inline}.k5{font-size:12px;padding-bottom:84px}.k5Iz{grid-template-columns:minmax(0,1fr)}.k5Mac{grid-column:auto}.k5Ust .k5Ad{font-size:12px}.k5Ust .k5Ciper{margin-left:0;justify-content:flex-start;width:100%}.k5Cip{min-width:0;flex:1 1 30%}.k5Tk .k5Ar svg,.k5Tk .k5Ar img{width:48px!important;height:48px!important}.k5Tk b{font-size:12px}.k5VsY{font-size:14px}.k5Tus{font-size:12px;padding:14px 8px}.k5Ms{grid-template-columns:minmax(0,1fr)}.k5Ms.detay .k5Ml{display:none}.k5Ms:not(.detay) .k5Md{display:none}.k5Sek button{min-width:52px;font-size:7px;padding:7px 3px}.k5SoB .sk{font-size:20px}.k5Pu{grid-template-columns:minmax(0,1fr)}.k5Man h2{font-size:16px}}
+/* Kalan kariyer sayfaları (Kadro, Taktik, Transfer, Akademi, Yarışmalar, Yönetim) */
+.k5Nav{display:flex;flex-direction:column;gap:8px}.k5Nav .k5Fl button{flex:1 1 auto;font-size:9px;padding:11px 12px;color:var(--yz)}.k5Nav .k5Gr1 button{background:#0E1F14;color:var(--sn)}
+.k5Nav .k5Fl button.akt{color:#1a1300;background:var(--sa)}.k5Nav .k5Gr1 button.akt{background:#23452E;color:var(--sa);border-color:var(--sa);box-shadow:none}.k5Nav .k5Kay{background:#1e7a3a!important;color:#fff!important;border-color:#2ea152!important}
+.k5Ic{display:flex;flex-direction:column;align-items:center;gap:12px;width:100%;min-width:0}
+#karIc .k5Ic .trD,#karIc .k5Ic .pnlK,#karIc .k5Ic .fmWrap,#karIc .k5Ic .fmP,#karIc .k5Ic .fmK{background:linear-gradient(180deg,var(--k1),var(--k2))!important;border:3px solid var(--kk)!important;border-radius:0!important;box-shadow:6px 6px 0 var(--gl)!important;color:var(--yz)}
+#karIc .k5Ic .trD,#karIc .k5Ic .pnlK{width:100%;max-width:none!important;margin-left:0!important;margin-right:0!important}
+#karIc .k5Ic .trD .trD,#karIc .k5Ic .trD .pnlK,#karIc .k5Ic .pnlK .pnlK,#karIc .k5Ic .fmWrap .fmP,#karIc .k5Ic .fmWrap .fmK{box-shadow:none!important}
+#karIc .k5Ic .sonra{background:rgba(0,0,0,.22)!important;border:2px solid var(--kk)!important;border-radius:0!important;box-shadow:none!important;color:var(--yz)!important;font-family:system-ui,sans-serif!important;font-size:12px!important;line-height:1.6!important}
+#karIc .k5Ic .ligad{background:none!important;color:var(--sa)!important;font-family:'Press Start 2P',monospace!important;text-shadow:2px 2px 0 var(--gl)!important}
+#karIc .k5Ic .tabs{background:none!important;border:0!important;box-shadow:none!important;padding:0!important;gap:6px!important;width:100%;max-width:none!important}
+#karIc .k5Ic .tab{background:#13281A!important;border:2px solid var(--kk)!important;border-radius:0!important;color:var(--yz)!important;box-shadow:none!important;text-shadow:none!important}
+#karIc .k5Ic .tab:hover{border-color:var(--sa)!important}
+#karIc .k5Ic .tab.akt,#karIc .k5Ic .tab[style*="#ff4fa3"]{background:var(--sa)!important;border-color:var(--sa)!important;color:#1a1300!important;box-shadow:0 3px 0 var(--sa2)!important}
+#karIc .k5Ic .btn{background:var(--sa)!important;color:#1a1300!important;border:0!important;border-radius:0!important;box-shadow:0 4px 0 var(--sa2)!important;text-shadow:none!important}
+#karIc .k5Ic .btn.gri{background:#2a4434!important;color:var(--yz)!important;box-shadow:0 4px 0 #0f2016!important}
+#karIc .k5Ic table{background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important}
+#karIc .k5Ic th{background:#0a160e!important;color:var(--sa)!important;border-color:var(--kk)!important}
+#karIc .k5Ic tr{background:transparent!important}#karIc .k5Ic tr:nth-child(even){background:rgba(255,255,255,.035)!important}#karIc .k5Ic tr:hover{background:rgba(242,194,48,.10)!important}
+#karIc .k5Ic td{border-color:rgba(255,255,255,.06)!important}
+#karIc .k5Ic input,#karIc .k5Ic select{background:#0a160e!important;border:2px solid var(--kk)!important;border-radius:0!important;color:var(--yz)!important}
+#karIc .k5Ic .fmH,#karIc .k5Ic .fmH span:first-child,#karIc .k5Ic .fmBas{color:var(--sa)!important;border-color:var(--kk)!important}#karIc .k5Ic .fmH span:not(:first-child){color:var(--sn)!important}
+#karIc .k5Ic .trK{background:rgba(0,0,0,.22)!important;border-color:var(--kk)!important}#karIc .k5Ic .fmBar{background:#0a160e!important}#karIc .k5Ic .fmBar i{background:var(--sa)!important}#karIc .k5Ic .fmGs{border-color:var(--kk)!important}
+#karIc .k5Ic button:not(.btn):not(.tab):not(.fmLink):not([style*="background"]){background:#13281A!important;border:2px solid var(--kk)!important;border-radius:0!important;color:var(--yz)!important}
+#karIc .k5Ic button.akt:not(.btn){background:var(--sa)!important;color:#1a1300!important;border-color:var(--sa)!important}
+#karIc .k5Ic tr.ben,#karIc .k5Ic tr.ben td{background:rgba(242,194,48,.16)!important;color:#fff!important}#karIc .k5Ic tr.ben td *{color:inherit}
+#karIc .k5Ic *{scrollbar-color:#2f5c3d #0a160e;scrollbar-width:thin}
+/* Kariyerdeyken açılan pencereler (maç önü, teklif, kura, oyuncu işlemleri...) */
+body .secModal.k5M{--k1:#13281A;--k2:#0E1F14;--kk:#23452E;--gl:#04100A;--sa:#F2C230;--sa2:#9A7410;--yz:#E8F2EA;background:rgba(5,14,8,.96)!important;color:var(--yz)}
+body .secModal.k5M .ligad{background:none!important;color:var(--sa)!important;text-shadow:2px 2px 0 var(--gl)!important}
+body .secModal.k5M .sonra{background:linear-gradient(180deg,var(--k1),var(--k2))!important;border:3px solid var(--kk)!important;border-radius:0!important;box-shadow:4px 4px 0 var(--gl)!important;color:var(--yz)!important}
+body .secModal.k5M .btn:not([style*="background"]){background:var(--sa)!important}
+body .secModal.k5M .btn{color:#1a1300!important;border:0!important;border-radius:0!important;box-shadow:0 4px 0 rgba(0,0,0,.45)!important;text-shadow:none!important}
+body .secModal.k5M .btn[style*="background"]{color:#fff!important}
+body .basinOda .ligad{color:#F2C230!important}
+body .secModal.k5M .tab{background:#13281A;border:2px solid var(--kk)!important;border-radius:0!important;color:var(--yz);box-shadow:none!important}
+body .secModal.k5M .tab.akt{background:var(--sa)!important;color:#1a1300!important}
+body .secModal.k5M table{background:linear-gradient(180deg,var(--k1),var(--k2))!important;border:3px solid var(--kk)!important;border-radius:0!important;box-shadow:none!important}
+body .secModal.k5M th{background:#0a160e!important;color:var(--sa)!important}body .secModal.k5M tr,body .secModal.k5M td{background:transparent!important;border-color:rgba(255,255,255,.07)!important}
+body .secModal.k5M tr.ben td{background:rgba(242,194,48,.16)!important}
 /* Legacy / düşük grafik: ağır gölge ve gradyanlar azaltılır */
 .k5.k5Lite .k5K,.k5.k5Lite .k5Gk{box-shadow:none;background:#11241A}.k5.k5Lite .k5Ust{box-shadow:none}
 .k5.k5Lite .k5Tus{box-shadow:none}
@@ -8438,6 +8481,14 @@ function k5AnaSayfa(s,P,_nt){/* P: eski ana ekranın parçaları [0:üst+sekmele
 function k5Sayfa(s,sekme,h,_nt){if(sekme==='ana'&&h.includes('<!--K4-->')){const P=h.split(/<!--K[1-4]-->/);return k5AnaSayfa(s,P,_nt);}
  const ic=sekme==='mesaj'?k5MesajSayfa(s):k5HaberSayfa(s);
  return `<div class="k5${k5Lite()}">${k5Ust(s,_nt)}${ic}<div class="k5Alt k5Ek"><button class="btn gri" onclick="kariyerEkran('ana')">🏠 ANA EKRAN</button><button class="btn gri" onclick="ekran('ana')">ANA MENÜ</button></div>${k5Sekme(s,sekme)}</div>`;}
+/* 24 Ara 2026: Kadro, Taktik, Transfer ve kalan bütün kariyer sayfaları da yeni arayüz kabuğunda; içerik ve işlevler aynı */
+function k5Eski(s,sekme,ic,_nt,GR,AG){const son=ic.lastIndexOf('<button class="btn gri" onclick="ekran(\'ana\')">ANA MENÜ</button>');if(son>=0)ic=ic.slice(0,son)+ic.slice(son).replace(/^<button[^>]*>ANA MENÜ<\/button>/,'');
+ /* satır içi eski mor/lacivert/pembe renkler → yeni palet (sadece style="" içinde; arma ve forma çizimlerine dokunmaz) */
+ const RK={'#ff4fa3':'#F2C230','#141c38':'#0F2316','#2c3a6a':'#23452E','#18214a':'#13281A','#0f1530':'#0E1F14','#2a3350':'#23452E','#0f1733':'#0E1F14','#22143f':'#13281A','#3b2a6b':'#23452E','#1a0f33':'#0E1F14'};
+ ic=ic.replace(/ style="([^"]*)"/g,(m,c)=>' style="'+c.replace(/background:#ff4fa3(!important)?;color:#fff(fff)?(!important)?/gi,'background:#F2C230!important;color:#1a1300!important').replace(/#[0-9a-f]{6}/gi,q=>RK[q.toLowerCase()]||q)+'"');
+ const tk=x=>String(x).replace(/^[^\wÇĞİÖŞÜçğıöşü]+/,'');
+ const alt={taktik:'kadro',akademi:'kadro',lig:'kupa',agac:'kupa',eleme:'kupa',maclar:'kupa',ulke:'kupa',milli:'kupa',ist:'mali',men:'mali',forma:'mali',tarih:'mali',gundem:'mali'}[sekme]||sekme;
+ return `<div class="k5 k5Es${k5Lite()}">${k5Ust(s,_nt)}<div class="k5Nav"><div class="k5Fl k5Gr1">${GR.map(g=>`<button class="${g===AG?'akt':''}" onclick="kariyerEkran('${g===GR[0]?'kadro':g[1][0][0]}')">${g[0]}</button>`).join('')}<button class="k5Kay" onclick="kayitIndir()">💾 KAYDET</button></div><div class="k5Fl">${AG[1].filter(t=>t[0]!=='ana').map(([k,a])=>`<button class="${k===sekme?'akt':''}" onclick="kariyerEkran('${k}')">${tk(a)}</button>`).join('')}</div></div><div class="k5Ic">${ic}</div><div class="k5Alt k5Ek"><button class="btn gri" onclick="kariyerEkran('ana')">🏠 ANA EKRAN</button><button class="btn gri" onclick="ekran('ana')">ANA MENÜ</button></div>${k5Sekme(s,alt)}</div>`;}
 /* --- MAÇA ÇIK → MAÇ ÖNCESİ GELİŞMELER --- */
 function k5Yuz(p,renk){try{const t=pTen(p)||'#e0ac69',sc=pSac(p)||'#222',r=renk||'#2a6';return `<svg class="yz" viewBox="0 0 12 12" shape-rendering="crispEdges"><rect width="12" height="12" fill="#0a160e"/><rect x="1" y="9" width="10" height="3" fill="${r}"/><rect x="5" y="8" width="2" height="2" fill="${t}"/><rect x="3" y="2" width="6" height="7" fill="${t}"/><rect x="3" y="1" width="6" height="2" fill="${sc}"/><rect x="2" y="2" width="1" height="3" fill="${sc}"/><rect x="9" y="2" width="1" height="3" fill="${sc}"/><rect x="4" y="4" width="1" height="1" fill="#111"/><rect x="7" y="4" width="1" height="1" fill="#111"/><rect x="5" y="7" width="2" height="1" fill="#8a4a3a"/></svg>`;}catch(e){return '';}}
 function k5GelismeHazirla(s){const K=[],kd=k5Kadro(s),T=ALL[s.ti];
