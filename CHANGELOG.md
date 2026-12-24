@@ -16,6 +16,8 @@
 - 🚑 Sakatlanan ya da yerde yatan oyuncu arbede kartı görmüyor; sakatlık varsa ya da faulü kaleci yaptıysa penaltı "temas yok" diye iptal edilmiyor
 - 🧤 Kaleci gövdesi ceza sahası dışındayken elini kullanamıyor
 - 🟨 Hakem hocaya kartı kulübeye varınca gösteriyor, kamera da hakemi izliyor
+- 🗓️ Maçlarım: kayıt sınırı 300'den 1500 maça çıktı, eski kulüpler sezon sırası ve kupalarıyla listede
+- 🏆 Kıtalar Süper Kupası oynandığı sezona yazılıyor (Manchester Kırmızı: 2027/28)
 - 🐞 Hata Bildir: yeni sürümde eski notlar silinir, saat yerel, VAR'daki gol artık hata diye yazılmıyor
 - 🛡️ Milli formalarda düz bayrak yerine kalkan arma, sponsor yazısı yok; milli takımın başındayken saha kenarında kendi karakterin
 - 🐛 Uzatma dakikalarında kupa/milli skorbordu eski tasarıma dönmüyor; golden sonra kaleci ağdan geçip panoya çıkmıyor
