@@ -7,6 +7,7 @@
 - 📥 Mesajlar (sekme 'mesaj'): haber akışından gönderen sınıflandırma (k5Kim), gelen transfer teklifleri (KABUL/PAZARLIK/REDDET → gelenTeklifCevap, sonra Mesajlar'a dönüş), ara dönem iş teklifi, sözleşme yenileme; okunmamış takibi (s.msgOk, s.msgOkMin), haber tarih damgası (s.hbD, krKaydet içinde)
 - 📰 Haberler (sekme 'haber'): manşet + kartlar, maç sonuçları s.macGec'ten, filtre Tümü/Takımım/Lig/Transfer/Avrupa/Sosyal (Sosyal = eski Gündem)
 - 🏁 Maç sonu ekranı (sonucGoster → k5SonucHtml): Özet zaman çizelgesi, İstatistik çift renkli çubuklar, Oyuncu Puanları + maçın adamı, kariyer lig maçında Diğer Sonuçlar (s._canli) + bu hafta dahil puan durumu; hata olursa eski düzen
+- 🏝️ KKTC (Akdeniz) logoları: LIG_LOGO(+_OZ).KKTC / KKTC2, TURNUVA_LOGO.KKTC, SUPER_LOGO.KKTC — kullanıcının 2026/27 kimlik görselinden renk paleti + şekil ilhamı, gerçek sponsor/federasyon adı yok (sw pikselig-v1022a)
 - 🧪 Test: 360/1280 px taşma yok, transfer sonrası gelişmeler, bütçe aşımında denetim (€144.0M / €122.6M → −€10.7M), 2+ sezon kariyer sim (sezon geçişi, veda maçı, görevden alma), eski sürüm kaydı yeni sürümde açıldı, Hızlı Maç/Turnuvalar/Database/Draft açılışları sayfa hatası 0, Legacy yönlendirme çalışıyor
 - ⏭️ Veri Paketi 3.3 · sonraki bakım 31 Aralık 2026 (V10.1.6) · sw pikselig-v1022
 
