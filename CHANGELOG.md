@@ -5,7 +5,9 @@
 - ❄️ Doğu liglerinde 16 takımlık Doğu Kulüpler Küre Kupası
 - 👕 27/28 sızıntı formaları 25 kulüpten 31 kulübe çıktı, eskiler düzeltildi; ince çizgi, farklı kol rengi, orta şerit gibi yeni desenler
 - ⭐ Anma formaları: İst. Kanaryalar ve Roma Kurt'ta maçta da giyilir (Roma kalecisi siyah), Meksika'nın üçlüsü veritabanında
-- 🐛 Avrupa ön elemelerinde Avrupa dışından rakip çıkmaz (sw pikselig-v1022r)
+- 👕 Moskova Kırmızı-Beyaz'ın yeni 3. forması ve Torino Boğa'nın anma forması maçlarda
+- 🌐 Milli formalarda arma, kıta yaması ve Türk Devletleri yaması; maçta da her ülke kendi kıtasının yamasını takar
+- 🐛 Avrupa ön elemelerinde Avrupa dışından rakip çıkmaz (sw pikselig-v1022s)
 
 ## Futbol Dünyası yeni arayüzde — 24 Aralık 2026
 - 🌍 Veritabanının tüm sayfaları (ligler, kulüpler, oyuncular, turnuvalar, armalar, toplar, yayıncılar, formalar, spiker, online) yeni arayüze geçti; yazılar büyüdü, geniş ekran kullanılıyor
