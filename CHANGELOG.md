@@ -4,7 +4,7 @@
 - 🟩 Kadro, Taktik, Transfer, Akademi, Yarışmalar ve Yönetim sayfaları ile kariyer pencereleri (maç önü, teklif vb.) koyu yeşil yeni arayüze geçti
 - 🐛 Piksel Kulübüm: ödül pencereleri kulüp ekranının altında kalıp çıkınca görünüyordu; artık hemen ve sırayla çıkar. Etkinlik ödülü/maçı sonrası ana sayfaya atmaz, bulunduğun yere döner. Lig 5. Etap süresi "undefined" değil
 - 🙂 Stada gelen kafilenin yüzleri çizildi; ATLA tuşu ekrana sığıyor
-- 🐞 Hata kutusu tarayıcı eklentisi hatalarını almaz, aynı hatayı tek satırda sayar (sw pikselig-v1022f)
+- 🐞 Hata kutusu tarayıcı eklentisi hatalarını almaz, aynı hatayı tek satırda sayar (sw pikselig-v1022g)
 
 ## Piksel Kulübüm · Holografik kartlar — 24 Aralık 2026
 - ✦ Paketten çıkan her kart %8 ihtimalle holografik: güç 88+ PARLAK, 87 ve altı HOLO; sadece görünüm, satış değeri ×1,5, maç gücüne etkisi yok

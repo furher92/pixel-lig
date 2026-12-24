@@ -2096,7 +2096,7 @@ function xVideo(i){const s=KRY(),x=(s.xPost||[])[i];if(!x)return;const W=ALL[x.w
   requestAnimationFrame(kare);};kare();}
 function secimModal(baslik,aciklama,secenekler){const d=document.createElement('div');d.className='secModal';d.style.cssText='position:fixed;inset:0;z-index:9998;background:rgba(5,7,15,.88);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:16px;text-align:center';
  d.innerHTML=`<div class="ligad" style="font-size:12px">${baslik}</div><div class="sonra" style="font-size:9px;max-width:420px;line-height:1.7">${aciklama}</div>`;
- secenekler.forEach(o=>{const b=document.createElement('button');b.className='btn';b.innerHTML=o.t;if(o.renk)b.style.background=o.renk;b.onclick=()=>{d.remove();o.f&&o.f();};d.appendChild(b);});if(document.getElementById('pkoEkr'))d.style.zIndex='2147482500';else if(window._krAktif)d.classList.add('k5M');/* Piksel Kulübüm açıkken pencere onun altında kalıp sonradan çıkmasın */document.body.appendChild(d);return d;}
+ secenekler.forEach(o=>{const b=document.createElement('button');b.className='btn';b.innerHTML=o.t;if(o.renk)b.style.background=o.renk;b.onclick=()=>{d.remove();o.f&&o.f();};d.appendChild(b);});if(document.getElementById('pkoEkr'))d.style.zIndex='2147482500';else if(window._krMod)d.classList.add('k5M');/* Piksel Kulübüm açıkken pencere onun altında kalıp sonradan çıkmasın */document.body.appendChild(d);return d;}
 // ---- maç önü / maç sonu toplantısı (kariyer)
 function toplantiOnce(s,sonra){const R=Math.random(),m=s._moral||0;
  const uyg=(b,msg)=>{window._toplanti={b:b+m,msg};sonra();};
@@ -3228,7 +3228,7 @@ function macTerk(){sesTribun(false);G.durdu=false;document.getElementById('durMe
 
 // ===== menüler =====
 const $=id=>document.getElementById(id);
-function ekran(id){if(id!=='kar')try{document.body.classList.remove('k5Acik');}catch(e){}if(id==='ana'){window._s2728=false;window._k5C=null;}if(id)window._krAktif=(id==='kar');if(id)setTimeout(()=>muzik(true),0);document.querySelectorAll('.ekr').forEach(e=>e.style.display='none');if(id)$(id).style.display='flex';$('oyun').style.display='none';window.scrollTo(0,0);}
+function ekran(id){if(id!=='kar')try{document.body.classList.remove('k5Acik');}catch(e){}if(id==='ana'){window._s2728=false;window._k5C=null;}if(id)window._krAktif=(id==='kar');if(id&&id!=='sonuc')window._krMod=(id==='kar');/* maç ve maç sonu boyunca kariyerde sayılır */if(id)setTimeout(()=>muzik(true),0);document.querySelectorAll('.ekr').forEach(e=>e.style.display='none');if(id)$(id).style.display='flex';$('oyun').style.display='none';window.scrollTo(0,0);}
 function kayit(k,v){if(window._krSlot==='draft'&&/^kariyer/.test(k))k='draft_'+k;try{if(v===undefined){let _r=localStorage.getItem('pl2627v2_'+k);if(_r&&_r.indexOf('Dünya Kupası')>=0)_r=_r.replace(/Doğu Dünya Kupası/g,'Doğu Küre Kupası').replace(/DOĞU DÜNYA KUPASI/g,'DOĞU KÜRE KUPASI');return JSON.parse(_r);}localStorage.setItem('pl2627v2_'+k,JSON.stringify(v));}catch(e){return null;}}
 // 🛡️ ÖZGÜN ARMALAR: her takıma kulüp renkleri + kısaltmasıyla kodla üretilen arma (gerçek armaların kopyası değil)
 const ARMA_C={};
