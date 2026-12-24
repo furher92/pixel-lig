@@ -19,6 +19,8 @@
 - 🗓️ Maçlarım: kayıt sınırı 300'den 1500 maça çıktı, eski kulüpler sezon sırası ve kupalarıyla listede; milli takım maçlarının da kendi düğmesi var
 - 📥 Oyuncuların izin talebi ekrana fırlamıyor, Mesajlar'a düşüyor
 - 🌳 Yıldızlar, Kıta ve Umut Ligi'nde çeyrek finalden sonra eşleşmeler karıştırılmıyor, rakip ağaçta kimse o
+- 🌍 Bir kulüp aynı sezon iki Avrupa kupasında birden görünmüyor
+- 🎟️ Avrupa'ya gitme düzeltildi: boş yerleri artık İngiliz orta sıra kulüpleri doldurmuyor, ülke puanında ilk 2 ülkenin 5.si Yıldızlar'a direkt giriyor, Arjantin kulüpleri Avrupa elemesine giremiyor
 - 👋 Veda maçı bitince araya basın toplantısı girmeden veda töreni geliyor
 - 🏆 Kıtalar Süper Kupası oynandığı sezona yazılıyor (Manchester Kırmızı: 2027/28)
 - 🐞 Hata Bildir: yeni sürümde eski notlar silinir, saat yerel, VAR'daki gol artık hata diye yazılmıyor
