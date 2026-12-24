@@ -10,6 +10,7 @@
 - 🌐 Milli formalarda arma, kıta yaması ve Türk Devletleri yaması; maçta da her ülke kendi kıtasının yamasını takar
 - 🎤 Basın toplantısı, imza töreni ve kadro anonsu yeni yeşil arayüzde; milli toplantıda milli takımın rengi ve kodu
 - 🫡 Marş ve selam duruşu artık takımlar dizilince; kimse kıpırdamıyor. Türkiye liglerinde maçtan önce İstiklal Marşı
+- 📅 Milli aradaki iki maç artık aynı güne yazılmıyor, 3 gün arayla
 - 🛡️ Milli formalarda düz bayrak yerine kalkan arma, sponsor yazısı yok; milli takımın başındayken saha kenarında kendi karakterin
 - 🐛 Uzatma dakikalarında kupa/milli skorbordu eski tasarıma dönmüyor; golden sonra kaleci ağdan geçip panoya çıkmıyor
 - 🐛 Milli takımla aranın maçlarını oynayınca ikinci kez "milli arayı geç" sorulmuyor; milli maç listesinde kulüp arması çıkmıyor
