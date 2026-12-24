@@ -18,6 +18,8 @@
 - 🟨 Hakem hocaya kartı kulübeye varınca gösteriyor, kamera da hakemi izliyor
 - 🗓️ Maçlarım: kayıt sınırı 300'den 1500 maça çıktı, eski kulüpler sezon sırası ve kupalarıyla listede; milli takım maçlarının da kendi düğmesi var
 - 📥 Oyuncuların izin talebi ekrana fırlamıyor, Mesajlar'a düşüyor
+- 🌳 Yıldızlar, Kıta ve Umut Ligi'nde çeyrek finalden sonra eşleşmeler karıştırılmıyor, rakip ağaçta kimse o
+- 👋 Veda maçı bitince araya basın toplantısı girmeden veda töreni geliyor
 - 🏆 Kıtalar Süper Kupası oynandığı sezona yazılıyor (Manchester Kırmızı: 2027/28)
 - 🐞 Hata Bildir: yeni sürümde eski notlar silinir, saat yerel, VAR'daki gol artık hata diye yazılmıyor
 - 🛡️ Milli formalarda düz bayrak yerine kalkan arma, sponsor yazısı yok; milli takımın başındayken saha kenarında kendi karakterin
