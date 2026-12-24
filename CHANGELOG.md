@@ -1,5 +1,9 @@
 # Sürüm notları
 
+## Takım penceresi: transfer, forma, hoca — 24 Aralık 2026
+- 🛒 Takım penceresinden oyuncu satın alma ve kiralama; kulübün formaları ve bütçen aynı pencerede
+- 🧑‍💼 Ukrayna, Hong Kong ve Amerika liglerinin 56 kulübüne güncel hocalar; diğer kulüplerde de hoca artık boş görünmez (sw pikselig-v1022l)
+
 ## Ana menü yenilendi + Doğu kupaları — 24 Aralık 2026
 - 🏟️ Ana menü: gece stadyumu, her modun kendi rengi, canlı kariyer afişi (arma, sıra, form, sıradaki maç), oyuncu künyesi, haber şeridi
 - ❄️ Doğu kupaları her zaman 2 grup × 4 takım: Kutup Yıldızı elemesinin en iyi 2 kaybedeni de gruplara kalır; Kuzey Rüzgârı ve Ayaz 8'er takım
