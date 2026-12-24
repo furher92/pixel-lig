@@ -1,5 +1,15 @@
 # Sürüm notları
 
+## V10.1.5 — 24 Aralık 2026 (Kariyer yeni arayüz)
+- 🟩 Kariyer ana ekranı yeni tasarım (k5): koyu yeşil zemin #0B1A10, #13281A→#0E1F14 kartlar, 3px #23452E kenarlık, 6px sert gölge, sarı kare başlıklar, büyük sarı tuşlar; üstte takım renklerinde şerit + bütçe/güven/tarih çipleri, altta 7'li sekme çubuğu. Eski ana ekranın tüm işlevleri (takvim, teklifler, tatil/devre arası, hazırlık turnuvası, son maç, haftanın diğer sonuçları, önceki maça dön, sıfırla) yeni kartlarda
+- ⚽ SIRADAKİ MAÇ kartı: lig / kupa / Avrupa / milli maçlar, iki takımın gerçek son 5 formu (s.form), stad, saat, mevsime göre beklenen hava, ▶ MAÇA ÇIK + ⏩ SİMÜLE ET, rakibi izle
+- 📋 Maç öncesi gelişmeler (k5Cik, sadece kariyer): TRANSFER TAMAM (s.trl alınan transferler, gösterilince x.gs), MALİ DENETİM (Maaş Bütçesi Kuralı: s.maasB = sezon başı maaş yükü ×1.25; aşılırsa aşımın yarısı ceza, s.maasDen ile sezonda bir kez, bütçe + FFP harcamasına işlenir), KADRO DURUMU (s.gsSak ile dönen/yeni sakatlar, cezalılar, ceza sınırı); olay yoksa atlanır
+- 📥 Mesajlar (sekme 'mesaj'): haber akışından gönderen sınıflandırma (k5Kim), gelen transfer teklifleri (KABUL/PAZARLIK/REDDET → gelenTeklifCevap, sonra Mesajlar'a dönüş), ara dönem iş teklifi, sözleşme yenileme; okunmamış takibi (s.msgOk, s.msgOkMin), haber tarih damgası (s.hbD, krKaydet içinde)
+- 📰 Haberler (sekme 'haber'): manşet + kartlar, maç sonuçları s.macGec'ten, filtre Tümü/Takımım/Lig/Transfer/Avrupa/Sosyal (Sosyal = eski Gündem)
+- 🏁 Maç sonu ekranı (sonucGoster → k5SonucHtml): Özet zaman çizelgesi, İstatistik çift renkli çubuklar, Oyuncu Puanları + maçın adamı, kariyer lig maçında Diğer Sonuçlar (s._canli) + bu hafta dahil puan durumu; hata olursa eski düzen
+- 🧪 Test: 360/1280 px taşma yok, transfer sonrası gelişmeler, bütçe aşımında denetim (€144.0M / €122.6M → −€10.7M), 2+ sezon kariyer sim (sezon geçişi, veda maçı, görevden alma), eski sürüm kaydı yeni sürümde açıldı, Hızlı Maç/Turnuvalar/Database/Draft açılışları sayfa hatası 0, Legacy yönlendirme çalışıyor
+- ⏭️ Veri Paketi 3.3 · sonraki bakım 31 Aralık 2026 (V10.1.6) · sw pikselig-v1022
+
 ## V10.1.4 — 17 Aralık 2026 (Kaleci & Hakem & AI)
 - 🧤 IFAB 12: kaleci topu eliyle sadece kendi ceza sahasında alır (t.el); dışarıda / takım arkadaşının ayak pasında ayakla kontrol, rakip kapabilir. Elindeki topla ceza sahası dışına çıkan kaleci → ELLE OYNAMA (gkElleOynama): direkt serbest vuruş + sarı kart (gerçek olay, Math.random yok). AI kaleci elindeki topla ceza sahasından çıkmaz
 - 🥅 AI kaleci: çıkış/serbest top kovalaması ceza sahasıyla sınırlı; dışarı taşarsa ya da top uzaktayken (>170 px) kale ağzından açılmışsa tam hızla kale ağzına döner
