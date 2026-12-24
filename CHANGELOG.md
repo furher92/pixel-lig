@@ -10,6 +10,9 @@
 - 🌐 Milli formalarda arma, kıta yaması ve Türk Devletleri yaması; maçta da her ülke kendi kıtasının yamasını takar
 - 🎤 Basın toplantısı, imza töreni ve kadro anonsu yeni yeşil arayüzde; milli toplantıda milli takımın rengi ve kodu
 - 🫡 Marş ve selam duruşu artık takımlar dizilince; kimse kıpırdamıyor. Türkiye liglerinde maçtan önce İstiklal Marşı
+- ⚽ Topu rakipten kapıp sürerek attığın gol artık (k.k.) değil, senin oyuncuna yazılıyor
+- 🧤 Kaleci kendi kale önünde itilemiyor; gelen oyuncu geri çekiliyor
+- 🕺 Oyuncular bir yöne bakıp ters yöne kaymıyor (moonwalk bitti)
 - 📅 Milli aradaki iki maç artık aynı güne yazılmıyor, 3 gün arayla
 - 🔇 Maç duraklatılınca tribün sesi, gol müziği ve spiker de duruyor, devam edince kaldığı yerden sürüyor
 - ⚖️ Hakem ayaktaki faulleri artık görüyor (eskiden gereken mesafe hiç oluşmuyordu) ve faul oranı iki takıma eşit
