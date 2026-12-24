@@ -1,5 +1,10 @@
 # Sürüm notları
 
+## Piksel Kulübüm · Perşembe paketleri — 24 Aralık 2026
+- 🃏 8 yeni paket: Avrupa Kulüpleri Seçkisi (golcüler), Efsane Manchester Kırmızı, Şenlik Sezonu Yılbaşı Efsaneleri, Akademi Yıldızları, Haftanın Oyuncuları (24 Aralık), İkon 27 Sınıfı, Kahramanlar Kış Jokeri; Gizemli Efsane "M" 31 Aralık'ta açılır
+- 🏅 Etkinlik: Lig 5. Etap Ödülü — haftada 3 galibiyetle ücretsiz Hakan Çalanoğlu kartı (7 Ocak'a kadar)
+- 🧪 Test: bütün öne çıkan kartlar çekilebiliyor, aynı anahtar yok, sayfa hatası 0 (sw pikselig-v1022b)
+
 ## V10.1.5 — 24 Aralık 2026 (Kariyer yeni arayüz)
 - 🟩 Kariyer ana ekranı yeni tasarım (k5): koyu yeşil zemin #0B1A10, #13281A→#0E1F14 kartlar, 3px #23452E kenarlık, 6px sert gölge, sarı kare başlıklar, büyük sarı tuşlar; üstte takım renklerinde şerit + bütçe/güven/tarih çipleri, altta 7'li sekme çubuğu. Eski ana ekranın tüm işlevleri (takvim, teklifler, tatil/devre arası, hazırlık turnuvası, son maç, haftanın diğer sonuçları, önceki maça dön, sıfırla) yeni kartlarda
 - ⚽ SIRADAKİ MAÇ kartı: lig / kupa / Avrupa / milli maçlar, iki takımın gerçek son 5 formu (s.form), stad, saat, mevsime göre beklenen hava, ▶ MAÇA ÇIK + ⏩ SİMÜLE ET, rakibi izle
