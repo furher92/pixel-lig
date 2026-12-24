@@ -1,5 +1,9 @@
 # Sürüm notları
 
+## Futbol Dünyası yeni arayüzde — 24 Aralık 2026
+- 🌍 Veritabanının tüm sayfaları (ligler, kulüpler, oyuncular, turnuvalar, armalar, toplar, yayıncılar, formalar, spiker, online) yeni arayüze geçti; yazılar büyüdü, geniş ekran kullanılıyor
+- 🏳️ Yayıncılarda ve sekmelerde Windows'ta görünmeyen bayraklar artık oyunun kendi çizimi; bölge kodlu oyuncular gerçek ülke bayrağı taşıyor (sw pikselig-v1022m)
+
 ## Takım penceresi: transfer, forma, hoca — 24 Aralık 2026
 - 🛒 Takım penceresinden oyuncu satın alma ve kiralama; kulübün formaları ve bütçen aynı pencerede
 - 🧑‍💼 Ukrayna, Hong Kong ve Amerika liglerinin 56 kulübüne güncel hocalar; diğer kulüplerde de hoca artık boş görünmez (sw pikselig-v1022l)
