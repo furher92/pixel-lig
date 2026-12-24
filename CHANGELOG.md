@@ -2,7 +2,9 @@
 
 ## Ana menü yenilendi + Doğu kupaları — 24 Aralık 2026
 - 🏟️ Ana menü: gece stadyumu, her modun kendi rengi, canlı kariyer afişi (arma, sıra, form, sıradaki maç), oyuncu künyesi, haber şeridi
-- ❄️ Doğu kupaları her zaman 2 grup × 4 takım: Kutup Yıldızı elemesinin en iyi 2 kaybedeni de gruplara kalır; Kuzey Rüzgârı ve Ayaz 8'er takım (sw pikselig-v1022i)
+- ❄️ Doğu kupaları her zaman 2 grup × 4 takım: Kutup Yıldızı elemesinin en iyi 2 kaybedeni de gruplara kalır; Kuzey Rüzgârı ve Ayaz 8'er takım
+- 👆 Kariyerde takım adına tıklayınca kadro ve durum penceresi: sıra, form, hoca, güç, kadro, muhtemel ilk 11, şampiyonluk sayısı
+- ⭐ Türkiye ve KKTC armalarındaki yıldızlar kariyerdeki şampiyonluklarla artar (her 5 şampiyonluk 1 yıldız) (sw pikselig-v1022j)
 
 ## Kariyer sayfaları yeni arayüzde + düzeltmeler — 24 Aralık 2026
 - 🟩 Kadro, Taktik, Transfer, Akademi, Yarışmalar ve Yönetim sayfaları ile kariyer pencereleri (maç önü, teklif vb.) koyu yeşil yeni arayüze geçti
