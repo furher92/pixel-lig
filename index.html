@@ -929,7 +929,7 @@ function yonDuzelt(){G.P.forEach(p=>{const a=p._ox,b=p._oy;p._ox=p.x;p._oy=p.y;i
  if(v>.3&&d<v*.35)p.an-=.2;else if(v<.15&&d>.2)p.an+=.15;
  if(d>.18&&(x*(p.dx||0)+y*(p.dy||0))/d<-.35){p._ters=(p._ters||0)+1;if(p._ters>3&&G.top.sahip!==p&&p!==G._kp&&p!==G._kp2){p.dx=x/d;p.dy=y/d;}}else if(p._ters>0)p._ters--;});}
 function dokun(p,v){const t=G.top,D=t.dokL=t.dokL||[];const i=D.findIndex(x=>x.p.k===p.k);if(i>=0)D.splice(i,1);D.push({p,kare:G.kayN2=(G.kayN2||0)+1,z:G.kare,v:v||0});}
-function golcuBul(k){const t=G.top,D=t.dokL||[],A=D.find(x=>x.p.k===k),O=D.find(x=>x.p.k!==k);let at=null;if(A&&!A.p.atildi&&(!O||A.kare>O.kare||(A.v&&(O.v?O.p.rol!=='GK'&&O.z-A.z<12:G.kare-A.z<150))))at=A.p;
+function golcuBul(k){const t=G.top,D=t.dokL||[],A=D.find(x=>x.p.k===k),O=D.find(x=>x.p.k!==k);let at=null;if(A&&!A.p.atildi&&(!O||A.kare>O.kare||(A.v&&(O.v&&O.p.rol!=='GK'?O.z-A.z<12:G.kare-A.z<150))))at=A.p;
  if(at){if(!(t.sonVur&&t.sonVur.p===at))t.onceki=t.sonV&&t.sonV.k===k&&t.sonV!==at?t.sonV:null;}else if(O)t.sonV=O.p;return at;}
 function vurus(p,tx,ty,guc,yuksek){if(G&&G.top)G.top.isaK=null;
  if(p.rol==='GK'){const kale=p.k?MR:ML;if(Math.sign(tx-p.x)===Math.sign(kale-p.x)&&Math.abs(p.x-kale)<90){tx=p.x-(tx-p.x);}}
