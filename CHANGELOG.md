@@ -1,5 +1,9 @@
 # Sürüm notları
 
+## Piksel Kulübüm · Holografik kartlar — 24 Aralık 2026
+- ✦ Paketten çıkan her kart %8 ihtimalle holografik: güç 88+ PARLAK, 87 ve altı HOLO; sadece görünüm, satış değeri ×1,5, maç gücüne etkisi yok
+- 📚 Koleksiyonda holografik sayacı (sw pikselig-v1022c)
+
 ## Piksel Kulübüm · Perşembe paketleri — 24 Aralık 2026
 - 🃏 8 yeni paket: Avrupa Kulüpleri Seçkisi (golcüler), Efsane Manchester Kırmızı, Şenlik Sezonu Yılbaşı Efsaneleri, Akademi Yıldızları, Haftanın Oyuncuları (24 Aralık), İkon 27 Sınıfı, Kahramanlar Kış Jokeri; Gizemli Efsane "M" 31 Aralık'ta açılır
 - 🏅 Etkinlik: Lig 5. Etap Ödülü — haftada 3 galibiyetle ücretsiz Hakan Çalanoğlu kartı (7 Ocak'a kadar)
