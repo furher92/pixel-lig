@@ -1369,7 +1369,7 @@ function spkTTS(k,sonra){try{const d=spkDil(),T=d==='en'?SPK_EN:SPK_HK,t=T[k];co
  try{S.cancel();}catch(e){}if(!(S.getVoices()||[]).length){let ok=false;const f=()=>{if(ok)return;ok=true;konus();};try{S.addEventListener('voiceschanged',f,{once:true});}catch(e){}setTimeout(f,400);}else setTimeout(konus,80);}catch(e){sonra&&sonra();}}
 try{if(window.speechSynthesis)speechSynthesis.getVoices();}catch(e){}
 function spkCal(k){if(spkDil()!=='tr'){spkDur();spkTTS(k);return;}spkDur();const c=SES.ctx;const yedek=()=>{const a=new Audio(spkYol(k));a.volume=.95;window._spkA=a;a.play().catch(()=>{});};
- if(!c){yedek();return;}try{if(c.state!=='running')c.resume();}catch(e){}
+ if(!c){yedek();return;}sesUyandir();
  const oyna=b=>{if(!b){yedek();return;}const s=c.createBufferSource(),g=c.createGain();g.gain.value=.95;s.buffer=b;s.connect(g);g.connect(c.destination);
   const d={ended:false,paused:false,stop(){try{s.stop();}catch(e){}this.ended=true;}};s.onended=()=>{d.ended=true;};window._spkA=d;s.start();};
  if(SPK_BUF[k])oyna(SPK_BUF[k]);else{spkOnYukle(k);spkCoz(k).then(oyna);}}
@@ -2753,7 +2753,7 @@ function guncelle(){if(G.faz==='ozet'){ozetAdim();return;}
   G.fazT--;if(G.faz==='dur'||G.faz==='devre')degKuyUygula();if(G.faz==='devre'&&G.devre===2)yhSoyunma();if(G.saglik&&G.faz==='dur')G.saglik.t++;if(G.faz==='gol'){fizik();golSevinc();if((IN.pasE||IN.sutE)&&G.tekrarUz&&G.fazT<=G.tekrarUz)G.fazT=1;}yerHepsi();if(G.faz==='dur'&&degBekle())G.fazT=Math.max(G.fazT,2);
  if(G.faz==='dur'&&G.restart&&G.restart.tip==='HAKEM TOPU'&&!(G.kuy&&G.kuy.length)&&!G.kavga)hakemTopuSahne();if(G.faz==='basla'&&G.P.some(p=>p.gX!=null&&!p.atildi)){degBekle();G.fazT=Math.max(G.fazT,2);G.banner='OYUNCU DEĞİŞİKLİĞİ';}if(G.itiraz)itirazGuncelle();if(G.hocaItz&&G.faz!=='oyun'&&G.faz!=='dur')G.hocaItz=null;if(G.hakemIs&&--G.hakemIs.t<=0)G.hakemIs=null;if(G.faz==='dur'&&G.kavga)kavgaGuncelle();if(G.faz==='dur'&&G.kesinti)kesintiGuncelle();if(G.faz==='devre'&&G.devreYuru)devreYuruGuncelle();if(G.faz==='basla'&&G.ikinciCikis)ikinciCikisGuncelle();if(G.hakem)hakemGuncelle();
   if(G.faz!=='oyun'&&G.faz!=='dur'&&G.faz!=='gol')G.P.forEach(p=>{if(p.kay>0){p.kay=0;p.vx*=.2;p.vy*=.2;}});
-  try{const _t=G.top;const _ag=(_t.x<ML-2||_t.x>MR+2)&&_t.y>GY1&&_t.y<GY2&&_t.z<12;if(_ag&&G.faz!=='gol'&&!/GOL/.test(G.banner||'')&&!G.seri&&!G._agNot){G._agNot=1;cdNot('Top ağlarda ama gol sayılmadı · faz='+G.faz+' restart='+(G.restart?G.restart.tip:'-')+' banner='+(G.banner||'-')+' alt='+(G.alt||'-')+' dk='+Math.floor(G.kare/G.top_kare*90)+' uz='+(G.uzT!=null?G.uzS+'/'+G.uzT:'-')+' skor='+G.skor.join('-'));}if(!_ag)G._agNot=0;}catch(e){}
+  try{const _t=G.top;const _ag=(_t.x<ML-2||_t.x>MR+2)&&_t.y>GY1&&_t.y<GY2&&_t.z<12;/* sayılmış ya da VAR'da incelenen gol hata değildir */if(_ag&&(G.faz==='gol'||/GOL|VAR|OFSAYT/.test(G.banner||'')||/VAR|ofsayt kontrol/i.test(G.alt||'')))G._agNot=1;if(_ag&&G.faz!=='gol'&&!/GOL/.test(G.banner||'')&&!G.seri&&!G._agNot){G._agNot=1;cdNot('Top ağlarda ama gol sayılmadı · faz='+G.faz+' restart='+(G.restart?G.restart.tip:'-')+' banner='+(G.banner||'-')+' alt='+(G.alt||'-')+' dk='+Math.floor(G.kare/G.top_kare*90)+' uz='+(G.uzT!=null?G.uzS+'/'+G.uzT:'-')+' skor='+G.skor.join('-'));}if(!_ag)G._agNot=0;}catch(e){}
   if(G.fazT<=0){
    if(G.faz==='gol'){const gk=G.golK,d=1-gk;G.faz='dur';G.fazT=1;G.alt='';G.kuy=[];G._golDur=1;
     golVar(gk,d);golSonuYerde();}
@@ -2944,13 +2944,15 @@ function ctrlKontrol(){return G.kont;}
 
 // ===== ses (WebAudio, dosya gerekmez) =====
 // Tarayıcı, kullanıcı dokunmadan sesi 'askıya' alabiliyor → her dokunuş/tuşta uyandır (ses bazen gelmiyordu)
-function sesUyandir(){try{if(SES.ctx&&SES.ctx.state!=='running')SES.ctx.resume();}catch(e){}}
+// duraklatınca bütün ses donar (tribün, gol müziği, spiker), devam edince kaldığı yerden sürer
+function durakAcik(){const d=document.getElementById('durMenu');return !!(d&&d.style.display==='flex');}
+function sesUyandir(){try{if(durakAcik())return;if(SES.ctx&&SES.ctx.state!=='running')SES.ctx.resume();}catch(e){}}
 ['pointerdown','touchstart','keydown','mousedown'].forEach(ev=>{try{document.addEventListener(ev,sesUyandir,{passive:true});}catch(e){document.addEventListener(ev,sesUyandir);}});
 const SES_SON={};function sesSik(ad,ms){const n=Date.now();if(SES_SON[ad]&&n-SES_SON[ad]<ms)return true;SES_SON[ad]=n;return false;}
 const SES={ctx:null,acik:true,kal:null,kalG:null,nb:null};
 try{SES.acik=localStorage.getItem('pl_ses')!=='0';}catch(e){}
 function sesHazir(){if(SES.ctx)return true;try{const AC=window.AudioContext||window.webkitAudioContext;try{SES.ctx=new AC({latencyHint:'playback'});}catch(e){SES.ctx=new AC();}const c=SES.ctx,n=c.sampleRate*6,b=c.createBuffer(1,n,c.sampleRate),d=b.getChannelData(0);let l=0;for(let i=0;i<n;i++){l=l*.97+(Math.random()*2-1)*.03;d[i]=l*6+(Math.random()*2-1)*.15;}SES.nb=b;return true;}catch(e){return false;}}
-function sesTribun(ac){if(!sesHazir())return;const DERBI=G&&G.derbi;const c=SES.ctx;if(c.state==='suspended')c.resume();
+function sesTribun(ac){if(!sesHazir())return;const DERBI=G&&G.derbi;const c=SES.ctx;if(c.state==='suspended')sesUyandir();
  if(SES.kal){try{SES.kal.stop();}catch(e){}SES.kal=null;}
  if(!ac||!SES.acik)return;
  /* "helikopter" sesi düzeltmesi: tek 2 sn'lik gürültü döngüsü ritmik vuruyordu → 2 ayrı hızda kayan döngü + yavaş değişen filtre, tekrar duyulmaz */
@@ -3264,8 +3266,8 @@ function tamEkranYatay(){try{const d=document.documentElement,f=d.requestFullscr
  btn('bPas','pas','pasE');btn('bSut','sut','sutE');btn('bAra','_a','araE');btn('bOrta','_o','ortaE');btn('bKos','kos','_k');btn('bDeg','_d','degE');
  document.getElementById('bDur').addEventListener('click',duraklat);
 })();
-function duraklat(){if(!G||G.faz==='bitti'||G.faz==='ozet')return;G.durdu=!G.durdu;{const bt=document.getElementById('bTak');if(bt)bt.style.display=G.tek||G.human<0?'none':'';}document.querySelectorAll('.taktikM').forEach(x=>x.remove());{const d=document.getElementById('degIc'),b=document.getElementById('bSub');if(d)d.style.display='none';if(b){b.style.display=G.tek||G.human<0?'none':'';b.textContent='🔁 OYUNCU DEĞİŞİKLİĞİ ('+(DMAX()-(G.degS?G.degS[G.human]:0))+'/'+DMAX()+')';}G.degSecili=null;}sesTribun(!G.durdu);document.getElementById('durMenu').style.display=G.durdu?'flex':'none';son=0;}
-function macTerk(){sesTribun(false);G.durdu=false;document.getElementById('durMenu').style.display='none';const s=sonSkor();G.faz='bitti';if(onMacBitti)onMacBitti(s,true);}
+function duraklat(){if(!G||G.faz==='bitti'||G.faz==='ozet')return;G.durdu=!G.durdu;{const bt=document.getElementById('bTak');if(bt)bt.style.display=G.tek||G.human<0?'none':'';}document.querySelectorAll('.taktikM').forEach(x=>x.remove());{const d=document.getElementById('degIc'),b=document.getElementById('bSub');if(d)d.style.display='none';if(b){b.style.display=G.tek||G.human<0?'none':'';b.textContent='🔁 OYUNCU DEĞİŞİKLİĞİ ('+(DMAX()-(G.degS?G.degS[G.human]:0))+'/'+DMAX()+')';}G.degSecili=null;}document.getElementById('durMenu').style.display=G.durdu?'flex':'none';if(G.durdu){try{SES.ctx&&SES.ctx.suspend();}catch(e){}}else if(SES.kal)sesUyandir();else sesTribun(true);son=0;}
+function macTerk(){document.getElementById('durMenu').style.display='none';sesTribun(false);G.durdu=false;const s=sonSkor();G.faz='bitti';if(onMacBitti)onMacBitti(s,true);}
 
 // ===== menüler =====
 const $=id=>document.getElementById(id);
@@ -8047,9 +8049,11 @@ addEventListener('resize',boyut);if(window.visualViewport)visualViewport.addEven
 /* 🐞 Catanadev mini hata bildirme sistemi: hataları kendiliğinden toplar, oyuncu tek tuşla rapor gönderir (e-posta / kopyala / indir) */
 (function(){var OYUN=document.title||'Catanadev',MAIL='furkan8101@outlook.com',L=[];
 try{L=JSON.parse(localStorage.getItem('cd_bug_L')||'[]')||[];}catch(e){L=[];}
+/* yeni sürüm gelince eski sürümün notları silinir */
+try{var DM=document.lastModified;if(Math.abs(Date.now()-new Date(DM))>15000&&localStorage.getItem('cd_bug_V')!==DM){localStorage.setItem('cd_bug_V',DM);L=[];localStorage.removeItem('cd_bug_L');}}catch(e){}
 L=L.filter(function(x){return !/reading 'M_ID'/.test(x);}); /* oyunda olmayan, tarayıcı eklentisinden gelen eski kayıtlar */
 function yabanci(st){st=String(st||'');return /(chrome|moz|safari-web|ms-browser|edge)-extension:/.test(st)||/reading 'M_ID'/.test(st);}
-function ekle(t){try{t=String(t).slice(0,300);if(yabanci(t))return;for(var i=0;i<L.length;i++){var g=L[i].replace(/^\S+ /,''),m=/^([\s\S]*) ×(\d+)$/.exec(g),k=m?m[1]:g;if(k===t){L.splice(i,1);L.push(new Date().toISOString().slice(11,19)+' '+t+' ×'+((m?+m[2]:1)+1));localStorage.setItem('cd_bug_L',JSON.stringify(L));rozet();return;}}L.push(new Date().toISOString().slice(11,19)+' '+t);if(L.length>40)L.shift();localStorage.setItem('cd_bug_L',JSON.stringify(L));rozet();}catch(e){}}
+function ekle(t){try{t=String(t).slice(0,300);if(yabanci(t))return;for(var i=0;i<L.length;i++){var g=L[i].replace(/^\S+ /,''),m=/^([\s\S]*) ×(\d+)$/.exec(g),k=m?m[1]:g;if(k===t){L.splice(i,1);L.push(new Date().toTimeString().slice(0,8)+' '+t+' ×'+((m?+m[2]:1)+1));localStorage.setItem('cd_bug_L',JSON.stringify(L));rozet();return;}}L.push(new Date().toTimeString().slice(0,8)+' '+t);if(L.length>40)L.shift();localStorage.setItem('cd_bug_L',JSON.stringify(L));rozet();}catch(e){}}
 var SEEN={};function rozet(){try{var b=document.getElementById('cdBugBtn');if(b)b.textContent=L.length?'🐞'+(L.length>9?'9+':L.length):'🐞';}catch(e){}}
 /* 🔎 Oto denetçi: oyun içi tutarsızlıkları ve eksikleri kendisi not alır (aynı not bir kez) */
 window.cdNot=function(t){t=String(t);if(SEEN[t])return;SEEN[t]=1;ekle('🔎 '+t);};
