@@ -1,11 +1,15 @@
 # Sürüm notları
 
+## Ana menü yenilendi + Doğu kupaları — 24 Aralık 2026
+- 🏟️ Ana menü: gece stadyumu, her modun kendi rengi, canlı kariyer afişi (arma, sıra, form, sıradaki maç), oyuncu künyesi, haber şeridi
+- ❄️ Doğu kupaları her zaman 2 grup × 4 takım: Kutup Yıldızı elemesinin en iyi 2 kaybedeni de gruplara kalır; Kuzey Rüzgârı ve Ayaz 8'er takım (sw pikselig-v1022i)
+
 ## Kariyer sayfaları yeni arayüzde + düzeltmeler — 24 Aralık 2026
 - 🟩 Kadro, Taktik, Transfer, Akademi, Yarışmalar ve Yönetim sayfaları ile kariyer pencereleri (maç önü, teklif vb.) koyu yeşil yeni arayüze geçti
 - 🐛 Piksel Kulübüm: ödül pencereleri kulüp ekranının altında kalıp çıkınca görünüyordu; artık hemen ve sırayla çıkar. Etkinlik ödülü/maçı sonrası ana sayfaya atmaz, bulunduğun yere döner. Lig 5. Etap süresi "undefined" değil
 - 📊 Ay sonu mali raporu ekranı kapatmıyor: köşeden küçük bildirim gelir, rapor Mesajlar'da durur
 - 🙂 Stada gelen kafilenin yüzleri çizildi; ATLA tuşu ekrana sığıyor
-- 🐞 Hata kutusu tarayıcı eklentisi hatalarını almaz, aynı hatayı tek satırda sayar (sw pikselig-v1022h)
+- 🐞 Hata kutusu tarayıcı eklentisi hatalarını almaz, aynı hatayı tek satırda sayar (sw pikselig-v1022i)
 
 ## Piksel Kulübüm · Holografik kartlar — 24 Aralık 2026
 - ✦ Paketten çıkan her kart %8 ihtimalle holografik: güç 88+ PARLAK, 87 ve altı HOLO; sadece görünüm, satış değeri ×1,5, maç gücüne etkisi yok
