@@ -4,7 +4,7 @@
 - 🌐 Kulüpler Küre Kupası (Kulüpler Dünya Kupası karşılığı) kariyerde: 4 yılda bir, ilki 2029 yazında, 32 takım, 8 grup, son 16'dan finale. Yarışmalar › KULÜPLER KÜRE sayfasında biletler, gruplar, eleme turları ve 2000–2025 şampiyonları
 - ❄️ Doğu liglerinde 16 takımlık Doğu Kulüpler Küre Kupası
 - 👕 27/28 sızıntı formaları 25 kulüpten 31 kulübe çıktı, eskiler düzeltildi; ince çizgi, farklı kol rengi, orta şerit gibi yeni desenler
-- 🐛 Avrupa ön elemelerinde Avrupa dışından rakip çıkmaz (sw pikselig-v1022o)
+- 🐛 Avrupa ön elemelerinde Avrupa dışından rakip çıkmaz (sw pikselig-v1022p)
 
 ## Futbol Dünyası yeni arayüzde — 24 Aralık 2026
 - 🌍 Veritabanının tüm sayfaları (ligler, kulüpler, oyuncular, turnuvalar, armalar, toplar, yayıncılar, formalar, spiker, online) yeni arayüze geçti; yazılar büyüdü, geniş ekran kullanılıyor
