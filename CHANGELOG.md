@@ -9,7 +9,12 @@
 - 👕 Barselona Bordo'nun 27/28 iç saha forması şimdiden 2. iç saha olarak ev maçlarında
 - 🌐 Milli formalarda arma, kıta yaması ve Türk Devletleri yaması; maçta da her ülke kendi kıtasının yamasını takar
 - 🎤 Basın toplantısı, imza töreni ve kadro anonsu yeni yeşil arayüzde; milli toplantıda milli takımın rengi ve kodu
-- 🐛 Avrupa ön elemelerinde Avrupa dışından rakip çıkmaz (sw pikselig-v1022u)
+- 🫡 Marş ve selam duruşu artık takımlar dizilince; kimse kıpırdamıyor. Türkiye liglerinde maçtan önce İstiklal Marşı
+- 🛡️ Milli formalarda düz bayrak yerine kalkan arma, sponsor yazısı yok; milli takımın başındayken saha kenarında kendi karakterin
+- 🐛 Uzatma dakikalarında kupa/milli skorbordu eski tasarıma dönmüyor; golden sonra kaleci ağdan geçip panoya çıkmıyor
+- 🐛 Milli takımla aranın maçlarını oynayınca ikinci kez "milli arayı geç" sorulmuyor; milli maç listesinde kulüp arması çıkmıyor
+- 🐛 Orta yuvarlaktaki bez, oyuncular üstünden geçmeden toplanıyor
+- 🐛 Avrupa ön elemelerinde Avrupa dışından rakip çıkmaz (sw pikselig-v1022v)
 
 ## Futbol Dünyası yeni arayüzde — 24 Aralık 2026
 - 🌍 Veritabanının tüm sayfaları (ligler, kulüpler, oyuncular, turnuvalar, armalar, toplar, yayıncılar, formalar, spiker, online) yeni arayüze geçti; yazılar büyüdü, geniş ekran kullanılıyor
