@@ -1,5 +1,11 @@
 # Sürüm notları
 
+## Yeşil arayüz, yeni arma, yeni online — 25 Aralık 2026
+- 💚 Mor-pembe tema gitti: ana menü, kariyer, tablolar, düğmeler ve pencereler yeşil
+- 🛡️ Yeni Piksel Lig arması: altın çerçeveli, çim şeritli, toplu piksel kalkan (açılış, ana menü, online, uygulama simgesi)
+- 🌐 Piksel Kulübüm Online ana menünün yeni görünümünde: gece stadı arka planı, kare karolar, altı çizgili sekmeler
+- 🐞 Online tanıtımında İkon kartları sahnesinde takılma düzeltildi
+
 ## Kulüpler Küre Kupası kariyerde + 27/28 formaları — 24 Aralık 2026
 - 🌐 Kulüpler Küre Kupası (Kulüpler Dünya Kupası karşılığı) kariyerde: 4 yılda bir, ilki 2029 yazında, 32 takım, 8 grup, son 16'dan finale. Yarışmalar › KULÜPLER KÜRE sayfasında biletler, gruplar, eleme turları ve 2000–2025 şampiyonları
 - ❄️ Doğu liglerinde 16 takımlık Doğu Kulüpler Küre Kupası
