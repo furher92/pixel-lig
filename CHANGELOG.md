@@ -2,6 +2,9 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- 🇳🇱 Hollanda ve 🇵🇹 Portekiz üst ligleri gerçek 26/27 kadrolarıyla: 36 kulüp, 800+ oyuncu (lisanssız adlar)
+- 🎨 İngiltere 2. Ligi ile TFF 1. Lig karşılığı kulüplerin renkleri ve formaları gerçekteki renklerine döndü
+
 - 👕 Formalar elden geçti: çizgili, parçalı, kuşaklı ve enine çizgili iç sahalar, desenli dış saha ve 3. formalar, yeni yaka ve kumaş çizimi
 - 🏟️ Futbol Dünyası > Kulüpler yenilendi: kulüp renginde başlık, büyük formalar, kupa dolabı, mevki mevki yüzlü kadro
 
