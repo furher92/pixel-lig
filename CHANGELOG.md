@@ -2,6 +2,10 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- 👥 26/27 kadroları güncellendi: gerçek kadrolu 38 kulüpte ayrılanlar çıktı, eksik oyuncular eklendi, numara, yaş, mevki ve uyruklar düzeltildi
+- 🦁 İst. Aslanlar: Zahan ve Frankowsky ayrıldı; Bitshiabo, Günerli, Yüzgeçli, Luşlu ve Büyüker eklendi
+- 🔎 Futbol Dünyası > Oyuncular baştan tasarlandı: yüzlü kartlar, en iyiler, genç yetenekler, en değerliler, kış transferleri, lig ve uyruk seçimi
+
 - ⭐ Favori oyuncu ve takım seçme ekranı yenilendi: bölge sekmeleri, ülke adları, kademeler, arama; oyuncular yüzleriyle kart kart (hızlı maç, 2 oyuncu, kariyer ve turnuvalarda da)
 - ❄️ 21 kış transferi süren bütün kariyerlerde: 2026/27'yi geçmiş kariyerlerde de Richarlison Andradi Trabzon Fırtına'da; Haberler'de liste, kulüp penceresinde YENİ etiketi
 
