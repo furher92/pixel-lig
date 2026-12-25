@@ -2,6 +2,9 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- ⭐ Favori oyuncu ve takım seçme ekranı yenilendi: bölge sekmeleri, ülke adları, kademeler, arama; oyuncular yüzleriyle kart kart (hızlı maç, 2 oyuncu, kariyer ve turnuvalarda da)
+- ❄️ 21 kış transferi süren bütün kariyerlerde: 2026/27'yi geçmiş kariyerlerde de Richarlison Andradi Trabzon Fırtına'da; Haberler'de liste, kulüp penceresinde YENİ etiketi
+
 - ❄️ Kış transferleri veritabanındaki kulüp sayfalarında, oyuncu aramada, favori seçiminde ve draftta da görünüyor; yeni gelenlerde YENİ etiketi var (Richarlison Andradi artık Trabzon Fırtına sayfasında)
 
 - 👕 Maç hazırlığında her takım için ayrı ayrı 26/27, 27/28 ve ⭐ Özel forma sekmeleri (hızlı maç ve kariyer); iki takım farklı sezonun formasını giyebilir
