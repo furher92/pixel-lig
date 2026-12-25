@@ -1,5 +1,9 @@
 # Sürüm notları
 
+## Yeni spiker ve kulüp seçimi — 25 Aralık 2026
+- 🎙️ Türkçe spikerin 65 cümlesi AXIOX sesiyle yeniden seslendirildi (Piper fettah, CC0)
+- 🛡️ Online'da kulüp kurma yerine oyundaki takımlardan seçim: arama, ülke filtresi, gerçek arma ve forma; Ekstra'dan değiştirilebilir
+
 ## Kulüp formaları ve yeni penaltı — 25 Aralık 2026
 - 👕 Online kartlarında milli forma yerine kulüp forması ve kulüp arması (milli anı kartları hariç)
 - 🥅 Günlük penaltı pürüzsüz çizimle yenilendi: gece stadı, seyirci, uçan kaleci, koşup vuran oyuncu, ağ dalgalanması, konfeti
