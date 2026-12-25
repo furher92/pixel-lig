@@ -2,6 +2,8 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- ❄️ Kış transferleri veritabanındaki kulüp sayfalarında, oyuncu aramada, favori seçiminde ve draftta da görünüyor; yeni gelenlerde YENİ etiketi var (Richarlison Andradi artık Trabzon Fırtına sayfasında)
+
 - 👕 Maç hazırlığında her takım için ayrı ayrı 26/27, 27/28 ve ⭐ Özel forma sekmeleri (hızlı maç ve kariyer); iki takım farklı sezonun formasını giyebilir
 - 💛💙 İst. Kanaryalar 120. yıl anma forması eklendi (çubuklar kollara uzanır, lacivert yaka, sponsorsuz)
 
