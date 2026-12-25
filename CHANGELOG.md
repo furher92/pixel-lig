@@ -1,5 +1,10 @@
 # Sürüm notları
 
+## Menü düzeltmeleri — 25 Aralık 2026
+- 📱 Telefonda kariyer yazıları, sekmeler ve alt çubuk büyüdü; kadro tablosunda değer sütunu kesilmiyor
+- 🎨 Takım seçimi yeşil temada, oyuncu oluşturma formu yeni görünümde, Turnuvalar kutuları normal boyda
+- ❄️ Bayrak rozetleri ve kar topu düğmesi yazıları örtmüyor; kariyerde kar birikintisi alt çubuğu kapatmıyor
+
 ## Açılış stadı — 25 Aralık 2026
 - 🏟️ Açılış ekranındaki stad baştan çizildi: yere oturuyor, yeşil-beyaz cephe, ana kapı, projektörler, meydanda taraftarlar; telefonda dik ekranda tamamı görünüyor
 
