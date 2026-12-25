@@ -1,5 +1,9 @@
 # Sürüm notları
 
+## Kulüp formaları ve yeni penaltı — 25 Aralık 2026
+- 👕 Online kartlarında milli forma yerine kulüp forması ve kulüp arması (milli anı kartları hariç)
+- 🥅 Günlük penaltı pürüzsüz çizimle yenilendi: gece stadı, seyirci, uçan kaleci, koşup vuran oyuncu, ağ dalgalanması, konfeti
+
 ## Online yenilendi — 25 Aralık 2026
 - 🌐 Kartlarda ve hocalarda pürüzsüz çizim yüzler, piksel yazı yerine okunaklı yazı
 - 📱 Telefonda ekran artık küçültülmüyor, alt menü eklendi
