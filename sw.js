@@ -1,8 +1,8 @@
 // Piksel Lig service worker — ÇEVRİMDIŞI MOD: ilk açılışta oyun dosyaları önbelleğe alınır; internet yoksa önbellekten açılır.
 // Sayfa: önce ağ (3 sn zaman aşımı) → yoksa önbellek. Diğer dosyalar ve yazı tipleri: önce önbellek → yoksa ağ (ve kaydet).
-const C='pikselig-v1022zg';
-const D=["./", "./index.html", "./PikselLig_Legacy.html", "./manifest.json", "./icon-192.png", "./icon-512.png", "./icon-192_kis.png", "./icon-512_kis.png", "./logo.svg"];
-self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>Promise.all(D.map(u=>c.add(u).catch(()=>{})))).then(()=>self.skipWaiting()));});
+const C='pikselig-v1022zh';
+const D=["./", "./index.html", "./PikselLig_Legacy.html", "./manifest.json", "./arma-192.png", "./arma-512.png", "./arma-192_kis.png", "./arma-512_kis.png", "./logo.svg"];
+self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>Promise.all(D.map(u=>c.add(new Request(u,{cache:'reload'})).catch(()=>{})))).then(()=>self.skipWaiting()));});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==C).map(x=>caches.delete(x)))).then(()=>self.clients.claim()));});
 function kaydet(req,res){if(res&&res.ok&&!res.redirected){const k=res.clone();caches.open(C).then(c=>c.put(req,k)).catch(()=>{});}return res;}
 // Yönlendirilmiş yanıt (depo adı değişince GitHub yönlendirir) sayfaya doğrudan verilemez → temiz kopya
