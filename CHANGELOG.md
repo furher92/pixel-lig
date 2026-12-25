@@ -1,5 +1,9 @@
 # Sürüm notları
 
+## Tıkla-seç kariyer oluşturma — 25 Aralık 2026
+- 🧑‍💼 Menajer ve oyuncu kariyerinde ortak yeni ekran: Kimlik, Kariyer/Futbol, Görünüm adımları ve canlı figür
+- 🏳️ Uyruk bayraklardan, mevki sahadan, görünüm resimli kutulardan seçiliyor; 🎲 rastgele görünüm
+
 ## Menü düzeltmeleri — 25 Aralık 2026
 - 📱 Telefonda kariyer yazıları, sekmeler ve alt çubuk büyüdü; kadro tablosunda değer sütunu kesilmiyor
 - 🎨 Takım seçimi yeşil temada, oyuncu oluşturma formu yeni görünümde, Turnuvalar kutuları normal boyda
