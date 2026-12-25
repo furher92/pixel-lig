@@ -1,5 +1,10 @@
 # Sürüm notları
 
+## Kış transferleri — 25 Aralık 2026
+- ❄️ Richarlison Andradi London Horozlar'dan Trabzon Fırtına'ya geçti (süren kariyerlerde de; kadrondaysa yerinde kalır)
+- ❄️ 20 oyuncu daha yeni kulübünde (Anvers Büyük, Málaga Gökmavi, Kore, Amerika, Avustralya, Çin, İsrail, Peru, İsveç ve diğerleri)
+- 🧑‍💼 Eduardo Koudet Elche Palmiye'nin başında
+
 ## Yeşil arayüz, yeni arma, yeni online — 25 Aralık 2026
 - 💚 Mor-pembe tema gitti: ana menü, kariyer, tablolar, düğmeler ve pencereler yeşil
 - 🛡️ Yeni Piksel Lig arması: altın çerçeveli, çim şeritli, toplu piksel kalkan (açılış, ana menü, online, uygulama simgesi)
