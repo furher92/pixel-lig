@@ -2,6 +2,11 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- ✈️ Transfer videosu baştan çizildi: Cıvka haberi, havalimanında karşılama, sağlık kontrolü, imza ve resmi duyuru; yıldız transferlerde dolu stadyumda imza töreni
+- 🤝 Gelen teklifi kabul edince oyuncu hemen gitmiyor: önce kulüple masada görüşme, sonra oyuncuyla konuşma; fikrini değiştirip takımda tutabilirsin
+- 💰 MALİ DURUM sayfası yenilendi: kasa grafiği, sponsorlu forma, fair play çubuğu, denetim, aylık rapor tablosu ve taksitler; eski kulübünün raporları ayrı
+- 👕 Formalarda sol kolda lig logosu · Milano Mavi-Siyah turuncu forması yılan desenli, Milano Şeytan 27/28 iç sahası çizgili
+
 - ⚡ DONMA düzeltildi: ilerlemiş kariyerlerde maç sırasında kayıt karede 16 kez okunuyordu; büyük kayıtta kare süresi 69 ms'den 2 ms'ye indi
 
 - 🎬 Basın salonu, soyunma odası, stüdyo, takım otobüsleri ve stat açılışı baştan çizildi: pikselli sahneler gitti, tam çözünürlük geldi (telefonda ve bilgisayarda)
