@@ -2,6 +2,9 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- 👕 Formalar elden geçti: çizgili, parçalı, kuşaklı ve enine çizgili iç sahalar, desenli dış saha ve 3. formalar, yeni yaka ve kumaş çizimi
+- 🏟️ Futbol Dünyası > Kulüpler yenilendi: kulüp renginde başlık, büyük formalar, kupa dolabı, mevki mevki yüzlü kadro
+
 - 🌍 İngiltere, İspanya, İtalya, Almanya ve Fransa üst liglerinin tamamı gerçek 26/27 kadrolarıyla: 76 kulüp daha, 1900+ oyuncu (lisanssız adlar)
 - 💾 Süren kariyerde bu kulüplerden aldığın eski oyuncular kadronda kalır
 
