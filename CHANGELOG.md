@@ -2,6 +2,7 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- 🩺 Sağlık kontrolü ve görüşme masası rötuşu: doktor tam boy, kablolar göğüste, masa boydan boya
 - 🎙️ Spikere RUSÇA ve UKRAYNACA geldi (AXIOX'taki sesler, 65'er hazır kayıt); İngilizce ve Kantonca kaldırıldı · Dil: Veritabanı > Spiker
 - 🌍 29 oyuncunun uyruğu düzeltildi (Bradly Kuzey İrlanda, Tello Nijerya, Koumás Galler, Wissah DR Kongo, Tapsobi Burkina Faso, Guirassi Gine...), 13 yeni bayrak
 - 👥 İki kulüpte birden görünen Marmoushi ve Ramós tek kulüpte kaldı · milli takım listesinde oyuncunun güncel kulübü yazıyor
