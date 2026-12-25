@@ -2,6 +2,10 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- 🎙️ Spikere RUSÇA ve UKRAYNACA geldi (AXIOX'taki sesler, 65'er hazır kayıt); İngilizce ve Kantonca kaldırıldı · Dil: Veritabanı > Spiker
+- 🌍 29 oyuncunun uyruğu düzeltildi (Bradly Kuzey İrlanda, Tello Nijerya, Koumás Galler, Wissah DR Kongo, Tapsobi Burkina Faso, Guirassi Gine...), 13 yeni bayrak
+- 👥 İki kulüpte birden görünen Marmoushi ve Ramós tek kulüpte kaldı · milli takım listesinde oyuncunun güncel kulübü yazıyor
+
 - ✈️ Transfer videosu baştan çizildi: Cıvka haberi, havalimanında karşılama, sağlık kontrolü, imza ve resmi duyuru; yıldız transferlerde dolu stadyumda imza töreni
 - 🤝 Gelen teklifi kabul edince oyuncu hemen gitmiyor: önce kulüple masada görüşme, sonra oyuncuyla konuşma; fikrini değiştirip takımda tutabilirsin
 - 💰 MALİ DURUM sayfası yenilendi: kasa grafiği, sponsorlu forma, fair play çubuğu, denetim, aylık rapor tablosu ve taksitler; eski kulübünün raporları ayrı
