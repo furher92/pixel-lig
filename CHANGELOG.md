@@ -1,5 +1,10 @@
 # Sürüm notları
 
+## Kupalar, yayıncılar, skorboardlar — 25 Aralık 2026
+- 🏆 Aynı kalıptan çıkan kupalar tek tek farklı gövde, kulp, kaide ve tepeyle yeniden çizildi (renkler ülke bayrağından)
+- 📺 Yayıncısı olmayan bütün ülkelere ve Güney/Kuzey-Orta Amerika kupalarına kurgusal kanallar
+- 📊 Şişkin eski kupa ve milli maç skorboardları kaldırıldı; hepsi kendi renginde aynı düzgün düzen
+
 ## Tıkla-seç kariyer oluşturma — 25 Aralık 2026
 - 🧑‍💼 Menajer ve oyuncu kariyerinde ortak yeni ekran: Kimlik, Kariyer/Futbol, Görünüm adımları ve canlı figür
 - 🏳️ Uyruk bayraklardan, mevki sahadan, görünüm resimli kutulardan seçiliyor; 🎲 rastgele görünüm
