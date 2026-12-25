@@ -2,6 +2,9 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- 🌍 İngiltere, İspanya, İtalya, Almanya ve Fransa üst liglerinin tamamı gerçek 26/27 kadrolarıyla: 76 kulüp daha, 1900+ oyuncu (lisanssız adlar)
+- 💾 Süren kariyerde bu kulüplerden aldığın eski oyuncular kadronda kalır
+
 - 👥 26/27 kadroları güncellendi: gerçek kadrolu 38 kulüpte ayrılanlar çıktı, eksik oyuncular eklendi, numara, yaş, mevki ve uyruklar düzeltildi
 - 🦁 İst. Aslanlar: Zahan ve Frankowsky ayrıldı; Bitshiabo, Günerli, Yüzgeçli, Luşlu ve Büyüker eklendi
 - 🔎 Futbol Dünyası > Oyuncular baştan tasarlandı: yüzlü kartlar, en iyiler, genç yetenekler, en değerliler, kış transferleri, lig ve uyruk seçimi
