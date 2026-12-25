@@ -1,5 +1,10 @@
 # Sürüm notları
 
+## Online yenilendi — 25 Aralık 2026
+- 🌐 Kartlarda ve hocalarda pürüzsüz çizim yüzler, piksel yazı yerine okunaklı yazı
+- 📱 Telefonda ekran artık küçültülmüyor, alt menü eklendi
+- 📊 Kulüp karnesi, sıradaki görev, takım yıldızları, kart filtreleri, dolu Ekstra sayfası; biten etkinlikler altta toplanıyor
+
 ## Kupalar, yayıncılar, skorboardlar — 25 Aralık 2026
 - 🏆 Aynı kalıptan çıkan kupalar tek tek farklı gövde, kulp, kaide ve tepeyle yeniden çizildi (renkler ülke bayrağından)
 - 📺 Yayıncısı olmayan bütün ülkelere ve Güney/Kuzey-Orta Amerika kupalarına kurgusal kanallar
