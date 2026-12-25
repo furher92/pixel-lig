@@ -1,5 +1,14 @@
 # Sürüm notları
 
+## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
+- 🧤 Oyuncu kariyerinde KALECİ mevkisi: ağır çekim + düşme noktası, yön + ŞUT ile plonjon, top uzaktayken 2x hız, kurtarış / gol yemediği maç / Altın Eldiven
+- 🛠️ Oyuncu kariyerinde "ilk 11'desin" yazıp maçta yedek kalma ve takım kalecisinin topu elinde tutup kalması düzeltildi
+- 🃏 Draft ekranları kartlı ve sahalı yeni tasarım
+- 🏳️ Bayrak ligleri amblemleri yeniden çizildi
+- 🏷️ Ana menü turnuva logoları kariyerdekilerle ortak
+- ❄️ Küre Kupası sayfasında Dünya / Doğu sekmesi
+- 👕 Göğüs sponsoru yukarı alındı, kol sponsoru rozeti eklendi
+
 ## Kar Topu Atmaca yenilendi — 25 Aralık 2026
 - ☃️ Karakterler havada uçmuyor; üç sıra karlı tepede yürüyorlar, hediye kızakla geçiyor, isabette kar dağılıyor
 
