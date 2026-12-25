@@ -5,6 +5,9 @@
 - 🛠️ Oyuncu kariyerinde "ilk 11'desin" yazıp maçta yedek kalma ve takım kalecisinin topu elinde tutup kalması düzeltildi
 - 🃏 Draft ekranları kartlı ve sahalı yeni tasarım
 - 🏳️ Bayrak ligleri amblemleri yeniden çizildi
+- 🌍 Milli kadro ekranı kulüp kadrosu düzeninde (ilk 11 seçimi, yedek, çağır / gönder, istatistik)
+- 🎲 Milli Elemeler: bu sezonki turnuva önde, çekilmemiş kura gösterilmez, "CONIFA" yazısı kalktı
+- 🏳️ Uluslar Ligi milli görev grubu gerçek grupla eşitlendi
 - 🏷️ Ana menü turnuva logoları kariyerdekilerle ortak
 - ❄️ Küre Kupası sayfasında Dünya / Doğu sekmesi
 - 👕 Göğüs sponsoru yukarı alındı, kol sponsoru rozeti eklendi
