@@ -1,5 +1,8 @@
 # Sürüm notları
 
+## Kar Topu Atmaca yenilendi — 25 Aralık 2026
+- ☃️ Karakterler havada uçmuyor; üç sıra karlı tepede yürüyorlar, hediye kızakla geçiyor, isabette kar dağılıyor
+
 ## Yeni spiker ve kulüp seçimi — 25 Aralık 2026
 - 🎙️ Türkçe spikerin 65 cümlesi AXIOX sesiyle yeniden seslendirildi (Piper fettah, CC0)
 - 🛡️ Online'da kulüp kurma yerine oyundaki takımlardan seçim: arama, ülke filtresi, gerçek arma ve forma; Ekstra'dan değiştirilebilir
