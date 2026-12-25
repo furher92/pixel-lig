@@ -1,6 +1,19 @@
 # Sürüm notları
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
+
+- 🎬 Basın salonu, soyunma odası, stüdyo, takım otobüsleri ve stat açılışı baştan çizildi: pikselli sahneler gitti, tam çözünürlük geldi (telefonda ve bilgisayarda)
+- 🤝 Pazarlık, sözleşme ve başkan görüşmeleri artık karşılıklı masada
+- ⚡ KASMA düzeltildi: formalardaki logolar her karede yeniden çiziliyordu, artık hazır kopya kullanılıyor
+- 📨 İŞ BAŞVURUSU: hocasını gönderen kulüplere başvurabilirsin; ana ekranda Boş Koltuklar listesi, kulüp sayfasında BAŞVUR düğmesi, cevap itibarına göre
+- 📅 Ana ekranda gün gün TAKVİM (14 gün): maç, kupa, basın toplantısı, antrenman, milli ara, transfer son günü, sakattan dönenler
+- 🏁 Maç sonu ekranı: puan durumu özetin yanında, maç gündemi (Cıvka) maç içinden kalkıp buraya taşındı
+- ⏸️ Duraklatma ekranı: skor, dakika, goller ve istatistikler
+- 📝 Oyuncuların sözleşme bitiş yılı kulüp sayfasında ve transfer aramasında; transfer listesinde oyuncu yüzleri
+- 🔎 Kariyer ekranları genişledi, minik yazılar büyütüldü
+- 🪙 Yazı tura parası büyüdü: hakemin elinden dönerek yükselip iniyor
+- 📢 Alt saha kenarına ve yan tribün katlarına reklam panosu · dört tribünde hareketli taraftar
+- 🛠️ Yeni kariyerde eski kulübün sakat haberleri ve maç oynamadan "geçen maçtan moral" yazısı düzeltildi
 - 🧤 Oyuncu kariyerinde KALECİ mevkisi: ağır çekim + düşme noktası, yön + ŞUT ile plonjon, top uzaktayken 2x hız, kurtarış / gol yemediği maç / Altın Eldiven
 - 🛠️ Oyuncu kariyerinde "ilk 11'desin" yazıp maçta yedek kalma ve takım kalecisinin topu elinde tutup kalması düzeltildi
 - 🃏 Draft ekranları kartlı ve sahalı yeni tasarım
