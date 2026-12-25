@@ -2,6 +2,12 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- 👥 412 kulübün bilgisayar üretimi kadrosu gerçek oyunculara döndü (yaklaşık 7.500 oyuncu): TFF 1. Lig, İngiltere 2., İspanya, İtalya, Almanya ve Fransa 2. ligleri, Belçika, İskoçya, Suudi Arabistan ve 15'ten fazla ülkenin üst ligleri
+- 🇸🇦 Suudi ligi Aralık 2026 kadrolarıyla güncellendi
+- 🧩 Bilgisi eksik kalan kulüplerde boş mevkiler yedek oyuncularla tamamlandı
+- 💾 Eski kariyerlerde bu kulüplerden aldığın oyuncular kadronda kalır
+- 🏳️ Eksik ülke bayrakları eklendi
+
 - 🇳🇱 Hollanda ve 🇵🇹 Portekiz üst ligleri gerçek 26/27 kadrolarıyla: 36 kulüp, 800+ oyuncu (lisanssız adlar)
 - 🎨 İngiltere 2. Ligi ile TFF 1. Lig karşılığı kulüplerin renkleri ve formaları gerçekteki renklerine döndü
 
