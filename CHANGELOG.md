@@ -1,5 +1,8 @@
 # Sürüm notları
 
+## Açılış stadı — 25 Aralık 2026
+- 🏟️ Açılış ekranındaki stad baştan çizildi: yere oturuyor, yeşil-beyaz cephe, ana kapı, projektörler, meydanda taraftarlar; telefonda dik ekranda tamamı görünüyor
+
 ## Kış transferleri — 25 Aralık 2026
 - ❄️ Richarlison Andradi London Horozlar'dan Trabzon Fırtına'ya geçti (süren kariyerlerde de; kadrondaysa yerinde kalır)
 - ❄️ 20 oyuncu daha yeni kulübünde (Anvers Büyük, Málaga Gökmavi, Kore, Amerika, Avustralya, Çin, İsrail, Peru, İsveç ve diğerleri)
