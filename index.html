@@ -8887,4 +8887,16 @@ try{(function(){
  try{window._lmu={};window._llImg={};}catch(e){}
 })();}catch(e){console.warn('KKTC logo',e);}
 </script>
+<script>
+/* 🆕 25 Ara 2026: telefonda eski kopya takılı kalmasın — açılışta ve oyuna dönünce sunucudaki tarih sorulur; menüdeyken kendisi yeniler, oyun ortasındaysa sadece haber verir */
+(function(){if(!/^https?:/.test(location.protocol)||!window.fetch)return;var son=0,ac=Date.now(),benim=Date.parse(document.lastModified);
+function mesgul(){try{if(typeof G!=='undefined'&&G)return true;var a=document.getElementById('ana');return !a||getComputedStyle(a).display==='none';}catch(e){return false;}}
+function yenile(){try{location.reload();}catch(e){}}
+function bant(){if(document.getElementById('yeniSur'))return;var b=document.createElement('button');b.id='yeniSur';b.textContent='🆕 Yeni sürüm hazır · YENİLE';b.style.cssText='position:fixed;left:50%;top:10px;transform:translateX(-50%);z-index:2147483640;background:#15803d;color:#fff;border:2px solid rgba(255,255,255,.5);border-radius:99px;padding:10px 18px;font:bold 14px system-ui,sans-serif;box-shadow:0 6px 18px rgba(0,0,0,.5);cursor:pointer';b.onclick=yenile;document.body.appendChild(b);setInterval(function(){b.style.display=mesgul()?'none':'';},1000);}
+function bak(){if(Date.now()-son<60000||document.hidden)return;son=Date.now();
+fetch('./',{method:'HEAD',cache:'no-store'}).then(function(r){var s=r.ok&&Date.parse(r.headers.get('last-modified')||'');if(!s||!benim||s-benim<90000)return;
+var k='surum_'+s,once=1;try{once=sessionStorage.getItem(k);sessionStorage.setItem(k,'1');}catch(e){}
+if(!once&&!mesgul()&&Date.now()-ac<25000)yenile();else bant();}).catch(function(){});}
+setTimeout(bak,1500);document.addEventListener('visibilitychange',bak);})();
+</script>
 </body></html>
