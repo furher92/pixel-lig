@@ -2,6 +2,8 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- ⚡ DONMA düzeltildi: ilerlemiş kariyerlerde maç sırasında kayıt karede 16 kez okunuyordu; büyük kayıtta kare süresi 69 ms'den 2 ms'ye indi
+
 - 🎬 Basın salonu, soyunma odası, stüdyo, takım otobüsleri ve stat açılışı baştan çizildi: pikselli sahneler gitti, tam çözünürlük geldi (telefonda ve bilgisayarda)
 - 🤝 Pazarlık, sözleşme ve başkan görüşmeleri artık karşılıklı masada
 - ⚡ KASMA düzeltildi: formalardaki logolar her karede yeniden çiziliyordu, artık hazır kopya kullanılıyor
