@@ -2,6 +2,10 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- 📥 TRANSFER TEKLİFLERİ artık Mesajlar kutusuna ve Transfer sayfasına düşer; "Takvim & olaylar"dan kalktı. İş teklifleri de Mesajlar'da
+- 🤝 Teklifler gerçekçi: bu sezon gelen oyuncuya (listeye koymadıysan) teklif gelmez; kulüp kasasının yetmediği parayı veremez; oyuncu alıcının ilk 11'ine girebilecek seviyede olmalı
+- ⏰ SON GÜN: teklifler çoğunlukla yedeklere gelir, yıldızı isteyen piyasanın üstünde öder; ilk 11 şansı bulamayan bir oyuncu sana önerilebilir. Maça çıkınca düşer
+
 - 🌍 TAKVİM: milli arada lig ve kulüp kupası maçı yok; aradaki haftalar dönüşe kaydı. Milli maçlar artık milli aranın içinde
 - 🏆 Takvimde turnuvanın kendi logosu ve rakip yazıyor (Doğu Uluslar Ligi logosu yazıya dönüşüyordu)
 
