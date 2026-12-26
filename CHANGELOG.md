@@ -2,6 +2,10 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- 👕 FORMA + KUPALAR ekranı baştan: formalar artık gerçekten 3D (hacimli kumaş, kırışık, ışık, içi boş yaka ve kollar). Sürükle döndür, iki parmakla yaklaştır, Ön/Arka düğmesi
+- 🎨 Formada gerçek desen, kulüp arması, sponsor, isim ve numara; 4. formanın çubukları ve uzun kolu da var. Takımın bütün formaları altta resimli seçiliyor
+- 🏆 Kupalar 3D ve metal: her turnuvanın kendi kupası, kaidede plaket, kulüp renginde kurdele; ahşap vitrinde duruyor, dokununca büyüyüp dönüyor. Kazanılmayanlar karanlıkta kilitli
+
 - 🥂 Localar gerçek statlardaki gibi: büyük statlarda iki kat arasında boydan boya ince cam şerit, içeride ışık ve davetliler, önünde balkon koltukları; LED yazı üst kat korkuluğunda
 - 🎙️ Spiker ve basın artık kapalı kutuda değil: ana tribünün ortasında, açık havada masalı ve ekranlı sıralarda; spikerler önde kulaklıklı, scoutlar uçlarda not defteriyle
 - 📹 Orta çizgi hizasında ana kamera platformu
