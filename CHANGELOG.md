@@ -2,6 +2,8 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- 👕 Paris Lacivert 26/27 formaları: yeni iç saha ve deplasman deseni, neon çizgili siyah 3. forma, gri desenli 4. forma ve altın detaylı Süper Kupa özel forması
+
 - 📅 Kariyer artık GÜN GÜN ilerler: SONRAKİ GÜN ya da sıradaki güne geç; doğrudan maça atlamaz
 - 🌍 Milli aralar gerçek FIFA takviminde: Eylül–Ekim 16 gün ve 4 maç, Kasım ve Mart 9 gün ve 2 maç; takvimde kaçıncı gün olduğu yazar
 - 🏆 Uluslar Ligi maçları milli aranın içinde (Per–Paz–Per–Paz); Yıldızlar Ligi maç günleri gerçek tarihlerde
