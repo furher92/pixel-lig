@@ -2,6 +2,8 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- 👕 Kariyerde şampiyonluk yaması sadece o kulüple bir önceki sezon kazandıysan çıkar (eski kulübün kupası yeni formaya yazılmaz); 26/27 ve 27/28 formalarının hepsinde görünür
+
 - 🇹🇷 Ana menüdeki oyuncunun ay-yıldız yaması geri geldi: menü, Database ve Hızlı Maç gerçek 25/26 şampiyonlarını gösterir, kariyerde bir önceki sezonun şampiyonu takar
 - 🏅 Maç hazırlığındaki küçük formalarda da şampiyonluk yaması: Çizme kalkan ve kokart, Luso kalkan, diğer liglerde kolda altın yama
 
