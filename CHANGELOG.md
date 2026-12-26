@@ -2,6 +2,14 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- 🌍 ÜLKE PUANI baştan: artık oynanan her Avrupa ve Doğu maçından hesaplanır (ön eleme galibiyeti 1, sonrası 2; lig sırası ve tur bonusu; ülkenin kulüp sayısına bölünür). Rastgele toplu ekleme kalktı; tablo her hafta değişir, ▲▼ ve "bu sezon kim kazandırdı?" listesi eklendi
+- 🎤 BASIN TOPLANTISI takvimdeki gününde: maçtan bir gün önce yapılır, takvimde ✅ olur, maç günü tekrar sorulmaz
+- 🏅 ŞAMPİYONLUK YAMASI: göğüs ortasındaki altın daire kalktı. Çizme üç renkli kalkan (kupa sahibi kokart), Luso yeşil-kırmızı kalkan, Anadolu ay-yıldız; diğer liglerde kolda altın yama. Başka kulüpte alınan şampiyonluk yeni kulübün formasına yazılmıyor
+- ⭐ Milano Mavi-Siyah armasına 10. kupa için gümüş yıldız
+- ⚽ Maç topu küçüldü (kafa kadar duruyordu)
+- 📱 Cıvka: maç sonunda her gol paylaşılır (yakın dakikalardaki goller atlanıyordu)
+- 🎗️ Maç sonu ekranında bayraklar skoru kapatmıyor
+
 - 🧑 OYUNCU YÜZLERİ baştan: ışık ve gölge, göz, burun, dudak ve kulak detayı; 13 saç tipi (sıfır, kıvırcık, afro, örgü, rasta, topuz, geriye taralı...) ve 5 sakal tipi
 - ⭐ 115 yıldız oyuncunun ten rengi, saçı ve sakalı gerçeğine göre ayarlandı (kadro, veritabanı, menü ve maç içi)
 - 🎭 Okonmeh'in maskesi yüz çiziminde de var
