@@ -2,6 +2,14 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- 🏆 KUPA TÖRENİ baştan: hakemler, ikinciler (alkış koridorundan geçerek), sonra şampiyonlar madalya alıyor; kaptan en son çıkıp kupayı kaldırıyor. Ardından konfeti, takım fotoğrafı ve şeref turu
+- ⏱️ Uzatmasız kupalar: Kıtalar Süper Kupası ile Ada, İber ve Çizme süper kupaları beraberlikte doğrudan penaltıya gidiyor. Ada Lig Kupası ve Çizme Kupası'nın erken turları da öyle
+- 🥇 Veritabanındaki kupaların hepsi artık 3D
+- 🇹🇷 Şampiyonun ay yıldızlı amblemi göğsün tam ortasında (3D forma, 2D forma ve maç içi)
+- 🧵 Kol yamaları yenilendi: dikişli kenar, içinde turnuvanın kendi logosu; diğer kolda kol sponsoru
+- 👕 Maç içi formalarda arma, sponsor yazısı ve kol yamaları daha belirgin
+- 💛 İst. Kanaryalar 120. yıl logosunun üstündeki yıldızlar kaldırıldı
+
 - 👕 FORMA + KUPALAR ekranı baştan: formalar artık gerçekten 3D (hacimli kumaş, kırışık, ışık, içi boş yaka ve kollar). Sürükle döndür, iki parmakla yaklaştır, Ön/Arka düğmesi
 - 🎨 Formada gerçek desen, kulüp arması, sponsor, isim ve numara; 4. formanın çubukları ve uzun kolu da var. Takımın bütün formaları altta resimli seçiliyor
 - 🏆 Kupalar 3D ve metal: her turnuvanın kendi kupası, kaidede plaket, kulüp renginde kurdele; ahşap vitrinde duruyor, dokununca büyüyüp dönüyor. Kazanılmayanlar karanlıkta kilitli
