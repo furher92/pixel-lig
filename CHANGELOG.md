@@ -2,6 +2,8 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- Türkiye'nin maçı ve Haftanın Maçı: "90 DAKİKA İZLE" artık sarı ana düğme; yanlışlıkla sonucu gördüysen "YİNE DE İZLE" ile maçı baştan izleyebilirsin, skor izlediğin gibi değişir
+
 - Kariyerde Türkiye'nin Uluslar Ligi maçlarını milli arada izleyebilirsin: kendi milli maçından 1 gün önce, 90 dakika ya da hızlı sonuç; skor puan durumuna aynen işlenir, takvimde de görünür
 - Haftanın Maçı kutusu yenilendi: büyük armalar, tarih ve skor tek kartta
 - Uluslar Ligi puan durumu ekran her açıldığında değişmiyor, oynanan maçların skoru sabit
