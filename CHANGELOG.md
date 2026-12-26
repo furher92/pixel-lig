@@ -2,6 +2,8 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- 👕 Kulüp sayfasındaki formalarda kulübün kendi arması ve deseni: arma yüklenmeden çizilen geçici kalkan kalktı
+
 - 📅 Takvim milli ara uzunsa 21 güne çıkar, sıradaki lig maçı ve basın toplantısı hep görünür
 
 - 📥 TRANSFER TEKLİFLERİ artık Mesajlar kutusuna ve Transfer sayfasına düşer; "Takvim & olaylar"dan kalktı. İş teklifleri de Mesajlar'da
