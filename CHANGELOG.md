@@ -2,6 +2,10 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- İst. Kanaryalar 27/28 sızıntıları: beyaz deplasman (lacivert-sarı omuz şeritli) ve lacivert-neon 3. forma, ikisinde de tek renk arma
+- Milano Mavi-Siyah 27/28 deplasman yenilendi: beyaz zemin, göğüste siyah-mavi bant
+- Yıldızlar Ligi finaline özel altın yıldızlı final topu geldi; maç hazırlığında ve Database'de de var
+
 - Formalardaki takım logoları her yerde küçültüldü (3D, 2D, menüdeki oyuncu); kol yamaları da biraz küçüldü
 - 26/27 ve 27/28 formaları ayrıldı: özel ve anma formaları Database'de kendi sekmesine geçti, 26/27 3. formaları 26/27 listesine girdi
 - Paris Lacivert 27/28 iç saha forması yeniden çizildi: maviden laciverte koyulaşan zemin, ortada bulanık kırmızı şerit
