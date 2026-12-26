@@ -2,8 +2,11 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- Sponsorlar her sezon değişiyor: bütün kulüplerin göğüs ve kol sponsoru yenilenir, formada da görünür. Kendi kulübünün göğüs sponsorunu 3 tekliften seçersin (düzenli aylık ya da peşin para)
+- Ön anlaşmalı, henüz gelmemiş oyuncunun kalan taksiti mali denetimde borç sayılmıyor; listede "dönem açılınca gelecek" yazıyor
+
 - Yönetim › SPONSOR sayfası: forma ve kol sponsorları, aylık ve yıllık gelir, son ödemeler
-- Milano kulüplerinde 2030/31'den itibaren stat isim hakkı anlaşması (Sforza Sigorta, toplam €650M, iki kulübe eşit): payını kariyerde bir kez kasana eklersin, fair play'de gelir sayılır
+- Stat isim hakkı: her kulüp 5, 10 ya da 20 yıllık anlaşma yapar, para her sezon başında gelir; ortak statlı kulüpler (Milano, Roma, Cenova, Brugge, Graz, Lefkosia) eşit böler. Milano: Sforza Sigorta, 25 yıl, yılda €26M
 
 - Transfer: ön anlaşmalar artık parasıyla. Geleceklerin bonservisi, ödenen peşinat ve kalan taksit; gideceklerden gelecek para ve dönem açılınca kasanın kaç olacağı görünüyor
 
