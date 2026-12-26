@@ -2,6 +2,10 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- 🧍 Ana menüdeki favori oyuncu artık piksel değil: gerçek vücut ve yüz, üstünde 3D forması, ayağında liginin topu. Kaleciler eldivenli
+- 🎵 Yeni menü müziği: "Işıklar Altında". Eski 8-bit döngü kaldırıldı
+- 🤫 Maç içi yazılar sakinleşti: rastgele doldurma cümleleri kalktı, reklam bandı devre arasına alındı, istatistik ve teknik direktör bandı sadece top oyunda değilken çıkıyor. Yazılar yumuşak girip çıkıyor, üst üste binmiyor
+
 - 📺 SKORBORDLAR baştan yapıldı: takım arması/bayrağı, turnuva logosu, net yazılar. Ligler düz, kupalar eğik, milli maçlar yuvarlak hatlı; Rusya, İspanya ve Fransa iki satırlı düzende
 - ⏱️ Uzatma dakikası ve "diğer maçta gol" yazısı artık üstteki rozetlerin arkasına kaçmıyor
 - 🟥 Kırmızı kart skorbordda takımın yanında, golde skor yanıp sönüyor
