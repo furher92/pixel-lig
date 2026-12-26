@@ -2,6 +2,11 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- 🥂 VIP localar: büyük statlarda iki kat arasında camlı, ışıklı odalar; takım elbiseli davetliler golde kollarını kaldırıyor. Önünde deri koltuklu PROTOKOL tribünü. Orta boy statlarda daha az, küçük statlarda yok
+- 🎙️ Basın, spiker ve scout locası artık tribünü ezmiyor: çatının altına taşındı, altında koltuk yok
+- 🎥 TV kameramanları geldi: tripodlu kameralar topu izliyor, omuzda kameralı biri topun peşinden koşuyor
+- 📸 Kale arkası fotoğrafçıları yüzü sahaya dönük, beyaz uzun lensli, flaş patlatıyor
+
 - 🧒 Top toplayıcılar artık sahanın içinde değil: gerçekteki gibi reklam panosunun arkasında oturuyor, topu panonun üstünden atıyor; saha kenarında yalnız dubadaki yedek toplar var
 - 🙂 Güvenlik, top toplayıcı, fotoğrafçı, spiker ve scout yüzleri çizildi (göz, kaş, ağız); güvenlik arada sahaya da göz atıyor
 - 🎙️ Basın locası büyüdü: kulaklıklı spiker ve yorumcu, bilgisayarlı gazeteciler, not alan ve dürbünle bakan scoutlar
