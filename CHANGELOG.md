@@ -2,6 +2,11 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- Formalardaki takım logoları her yerde küçültüldü (3D, 2D, menüdeki oyuncu); kol yamaları da biraz küçüldü
+- 26/27 ve 27/28 formaları ayrıldı: özel ve anma formaları Database'de kendi sekmesine geçti, 26/27 3. formaları 26/27 listesine girdi
+- Paris Lacivert 27/28 iç saha forması yeniden çizildi: maviden laciverte koyulaşan zemin, ortada bulanık kırmızı şerit
+- Kulüp sayfasına Özel formalar bölümü eklendi
+
 - 👕 Paris Lacivert 26/27 formaları: yeni iç saha ve deplasman deseni, neon çizgili siyah 3. forma, gri desenli 4. forma ve altın detaylı Süper Kupa özel forması
 
 - 📅 Kariyer artık GÜN GÜN ilerler: SONRAKİ GÜN ya da sıradaki güne geç; doğrudan maça atlamaz
