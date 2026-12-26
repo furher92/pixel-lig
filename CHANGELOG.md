@@ -2,6 +2,8 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- Seremoni pankartları artık her ülkenin kendi dilinde: solda ev sahibinin, sağda deplasmanın dili (Hong Kong'da Çince, Japonya'da Japonca)
+
 - Seremonide dalgalanan logolu bez ve bezi sallayan çocuklar artık bütün lig ve kupalarda (Yıldızlar Ligi'ndeki gibi)
 
 - Asya'daki 33 ligin skorbordu kendi renginde, lig logosu daha büyük ve net (Hong Kong dahil)
