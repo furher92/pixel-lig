@@ -2,6 +2,9 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- Yönetim › SPONSOR sayfası: forma ve kol sponsorları, aylık ve yıllık gelir, son ödemeler
+- Milano kulüplerinde 2030/31'den itibaren stat isim hakkı anlaşması (Sforza Sigorta, toplam €650M, iki kulübe eşit): payını kariyerde bir kez kasana eklersin, fair play'de gelir sayılır
+
 - Transfer: ön anlaşmalar artık parasıyla. Geleceklerin bonservisi, ödenen peşinat ve kalan taksit; gideceklerden gelecek para ve dönem açılınca kasanın kaç olacağı görünüyor
 
 - Türkiye'nin maçı ve Haftanın Maçı: "90 DAKİKA İZLE" artık sarı ana düğme; yanlışlıkla sonucu gördüysen "YİNE DE İZLE" ile maçı baştan izleyebilirsin, skor izlediğin gibi değişir
