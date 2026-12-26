@@ -2,6 +2,10 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- 🧒 Top toplayıcılar artık sahanın içinde değil: gerçekteki gibi reklam panosunun arkasında oturuyor, topu panonun üstünden atıyor; saha kenarında yalnız dubadaki yedek toplar var
+- 🙂 Güvenlik, top toplayıcı, fotoğrafçı, spiker ve scout yüzleri çizildi (göz, kaş, ağız); güvenlik arada sahaya da göz atıyor
+- 🎙️ Basın locası büyüdü: kulaklıklı spiker ve yorumcu, bilgisayarlı gazeteciler, not alan ve dürbünle bakan scoutlar
+
 - 🏟️ Stadyum gerçek stat düzenine göre baştan çizildi: pano ile tribün arasında güvenlik koridoru, tribün ön duvarı, giriş kapıları ve çatı
 - 🦺 Güvenlik artık sıkışmıyor: koridorda duruyor, turuncu yelekli ve yüzü tribüne dönük; kale arkasında fotoğrafçılar oturuyor
 - 📺 Skorbord koltukların önünden kalktı, tribünün üstünde çatıya asılı; okunmayan koyu pano yazıları açıldı
