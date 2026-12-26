@@ -2,6 +2,11 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- Asya'daki 33 ligin skorbordu kendi renginde, lig logosu daha büyük ve net (Hong Kong dahil)
+- Seremonide orta sahadaki bezde lig ve kupa logosu
+- Seremonide takın üstünde "PİKSEL LİGİ" yerine ligin kendi adı yazıyor
+- Asya lig toplarında ligin kendi logosu var; Hong Kong ve İrlanda'ya yeni top
+
 - Ortak sponsorlukta Körfez kulüpleri (Suudi, Katar, BAE) ayrı kutuda ve çok daha yüksek ödüyor: güçlü kulüplere 5 yılda toplam €1 milyara kadar. Bir Körfez ortağın ve bir kulüp ortağın aynı anda olabilir
 
 - Ortak sponsorluk: Yönetim › Sponsor'da Türkiye, Asya, Avrupa, Doğu ya da Amerika'dan bir kulüp seçip 5 yıllık ortak anlaşma yaparsın; gelir eşit bölünür, her sezon başında gelir
