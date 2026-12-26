@@ -2,6 +2,9 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- Milli takım maçında TEKNİK DİREKTÖR tabelasında artık çalıştırdığın milli takımın hocası olarak senin adın yazıyor
+- Kariyerde milli turnuva logolarındaki sezon ve yıl yazısı bulunduğun sezona göre değişiyor (Doğu Uluslar 30/31 gibi)
+
 - Uluslar Ligi: milli takımla maç oynadıkça diğer bütün gruplar da (Avrupa ve Doğu) aynı maç gününü oynar; artık milli aranın tamamen bitmesini beklemez
 
 - Koşan kameraman kamerayı artık kafasında değil omzunda taşıyor
