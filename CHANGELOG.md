@@ -2,6 +2,8 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- Ortak sponsorlukta Körfez kulüpleri (Suudi, Katar, BAE) ayrı kutuda ve çok daha yüksek ödüyor: güçlü kulüplere 5 yılda toplam €1 milyara kadar. Bir Körfez ortağın ve bir kulüp ortağın aynı anda olabilir
+
 - Ortak sponsorluk: Yönetim › Sponsor'da Türkiye, Asya, Avrupa, Doğu ya da Amerika'dan bir kulüp seçip 5 yıllık ortak anlaşma yaparsın; gelir eşit bölünür, her sezon başında gelir
 - Ortak stat isim hakkına Tahran, Kalküta, Cidde, Hayfa, Rio, Medellín, Bogotá ve La Paz kulüpleri de eklendi
 
