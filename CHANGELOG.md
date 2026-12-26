@@ -2,6 +2,10 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- 🛡️ Milli takımlara gerçek arma: bayrak yerine her ülkeye özgün federasyon arması (bayrak renkleri + ülkenin simgesi, altın kabartma). Formada ve maç içinde
+- 🎽 Milli forma kol yamaları canlandı: Dünya, Avrupa, Milletler Ligi, Doğu Küre, Doğu Avrupa, Doğu Uluslar, Asya, Arap, Afrika, Amerika, Altın Kıta. 3D formada turnuvayı seç, yama değişsin
+- 🌏 TDT gibi ikinci göğüs yaması Asya ve Okyanusya'ya da geldi: Arap Kardeşlik, Güneydoğu Asya, Güney Asya, Uzak Doğu, İpek Yolu ve Pasifik birlikleri
+
 - 🏆 Her turnuvaya kendi kupası: Dünya, Avrupa, Milletler Ligi, Kulüpler Küre, Kıtalar Süper, Asya ve Doğu kupaları artık birbirinden farklı özgün 3D tasarım
 - 🥈 Süper kupalar düzeltildi: tabak/kalkan sadece Ada, Gal, Lale ve Ren'de; diğerleri kadeh. Ren ve Lale liglerinde şampiyonluk tabağı
 - ⚽ Veritabanındaki toplar 3D: dokun, döndür
