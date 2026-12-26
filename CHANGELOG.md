@@ -2,6 +2,10 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- 🧑 OYUNCU YÜZLERİ baştan: ışık ve gölge, göz, burun, dudak ve kulak detayı; 13 saç tipi (sıfır, kıvırcık, afro, örgü, rasta, topuz, geriye taralı...) ve 5 sakal tipi
+- ⭐ 115 yıldız oyuncunun ten rengi, saçı ve sakalı gerçeğine göre ayarlandı (kadro, veritabanı, menü ve maç içi)
+- 🎭 Okonmeh'in maskesi yüz çiziminde de var
+
 - 🧍 Menüdeki oyuncunun boynu, omuzları, kolları ve bacakları formasına oturtuldu
 
 - 🧣 Oyunculara boyun geldi: ana menü, portreler ve maç içi
