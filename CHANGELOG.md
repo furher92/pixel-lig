@@ -2,6 +2,10 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- 📺 SKORBORDLAR baştan yapıldı: takım arması/bayrağı, turnuva logosu, net yazılar. Ligler düz, kupalar eğik, milli maçlar yuvarlak hatlı; Rusya, İspanya ve Fransa iki satırlı düzende
+- ⏱️ Uzatma dakikası ve "diğer maçta gol" yazısı artık üstteki rozetlerin arkasına kaçmıyor
+- 🟥 Kırmızı kart skorbordda takımın yanında, golde skor yanıp sönüyor
+
 - 🛡️ Milli takımlara gerçek arma: bayrak yerine her ülkeye özgün federasyon arması (bayrak renkleri + ülkenin simgesi, altın kabartma). Formada ve maç içinde
 - 🎽 Milli forma kol yamaları canlandı: Dünya, Avrupa, Milletler Ligi, Doğu Küre, Doğu Avrupa, Doğu Uluslar, Asya, Arap, Afrika, Amerika, Altın Kıta. 3D formada turnuvayı seç, yama değişsin
 - 🌏 TDT gibi ikinci göğüs yaması Asya ve Okyanusya'ya da geldi: Arap Kardeşlik, Güneydoğu Asya, Güney Asya, Uzak Doğu, İpek Yolu ve Pasifik birlikleri
