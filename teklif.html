@@ -1,0 +1,16 @@
+<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Özel teklif</title>
+<style>*{box-sizing:border-box}body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#0b1a12;color:#eef5ef;font:17px/1.5 system-ui,sans-serif;padding:20px}main{width:min(460px,100%)}h1{font-size:24px;margin:0 0 8px}p{margin:0 0 16px}button,a.b{display:block;width:100%;padding:14px;border:0;border-radius:10px;background:#f4c430;color:#14210f;font:700 17px system-ui;text-align:center;text-decoration:none;cursor:pointer;margin-top:10px}button:disabled{opacity:.5}#d{white-space:pre-line;min-height:3em}iframe{position:fixed;left:-3000px;top:0;width:900px;height:600px;border:0}</style></head><body><main>
+<h1>Lukaka ve Okonmeh'e teklif</h1><p>Oyun başka sekmede açıksa önce onu kapat. Sadece bu cihazdaki kariyere iki teklif ekler, başka hiçbir şeye dokunmaz.</p><button id="g">Teklifleri getir</button><p id="d" role="status" style="margin-top:16px"></p></main>
+<script>
+const $=i=>document.getElementById(i),yaz=t=>$('d').textContent=t;
+$('g').onclick=()=>{$('g').disabled=true;yaz('Kariyer okunuyor…');const f=document.createElement('iframe');f.src='./index.html';let n=0;document.body.append(f);
+ const son=t=>{clearInterval(z);f.remove();$('g').disabled=false;yaz(t);};
+ const z=setInterval(()=>{let W=f.contentWindow,hazir=false;try{hazir=W.document.readyState==='complete'&&W.eval("typeof KRY==='function'&&typeof ALL!=='undefined'&&ALL.length>100&&typeof krKaydet==='function'");}catch(e){}
+  if(!hazir){if(++n>120)son('Oyun açılamadı. İnterneti kontrol edip tekrar dene.');return;}
+  clearInterval(z);try{const r=W.eval(`(()=>{const s=KRY();if(!s||s.ti==null)return 'Bu cihazda kariyer kaydı yok. Kariyerini oynadığın tarayıcıda aç.';
+   const kad=takimKadro(s.ti,s),R=[];[[/^Romelu Luka/,'KAN'],[/Okonmeh$/,'ASL']].forEach(([ad,kod])=>{const p=kad.find(q=>ad.test(q.ad)),t=ALL.find(x=>x&&x.lig==='TR'&&x.kod===kod);if(!p||!t){R.push('• Oyuncu bu kadroda yok, atlandı.');return;}
+    if((s.bekSat||[]).some(b=>b.id===p.id)){R.push('• '+p.ad+' için zaten satış anlaşması var, dokunulmadı.');return;}
+    const f=pzYuv(Math.max((s.trListe||{})[p.id]||0,p.deger*1.1)),acik=pencere(s).acik;s.gelenTeklif=(s.gelenTeklif||[]).filter(o=>o.id!==p.id);if(s.gtRed)delete s.gtRed[p.id];
+    s.gelenTeklif.unshift({id:p.id,ad:p.ad,ti:t.i,f,kira:false,h:(s.hafta||0)+20,on:!acik});s.haber=s.haber||[];s.haber.push('📨 '+t.ad+', listedeki '+p.ad+' için '+(acik?'':'(dönem açılmadan) ')+'teklif yaptı: '+para(f));R.push('• '+t.ad+' → '+p.ad+': '+para(f));});
+   krKaydet(s);return R.join('\\n');})()`);son(r+(/→/.test(r)?'\n\nHazır. Oyunda Kariyer › Transfer › Gelen Teklifler bölümüne bak.':''));if(/→/.test(r)&&!$('o')){const a=document.createElement('a');a.id='o';a.className='b';a.href='./index.html';a.textContent='Oyunu aç';$('d').after(a);}}catch(e){son('Olmadı, kariyere bir şey yazılmadı: '+e.message);}},500);};
+</script></body></html>
