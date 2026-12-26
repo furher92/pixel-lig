@@ -2,6 +2,8 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- 📏 İst. Kanaryalar 120. yıl logosu formada normal boya çekildi
+
 - 🏆 KUPA TÖRENİ baştan: hakemler, ikinciler (alkış koridorundan geçerek), sonra şampiyonlar madalya alıyor; kaptan en son çıkıp kupayı kaldırıyor. Ardından konfeti, takım fotoğrafı ve şeref turu
 - ⏱️ Uzatmasız kupalar: Kıtalar Süper Kupası ile Ada, İber ve Çizme süper kupaları beraberlikte doğrudan penaltıya gidiyor. Ada Lig Kupası ve Çizme Kupası'nın erken turları da öyle
 - 🥇 Veritabanındaki kupaların hepsi artık 3D
