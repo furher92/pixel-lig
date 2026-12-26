@@ -1,0 +1,17 @@
+<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Stat sponsoru</title>
+<style>*{box-sizing:border-box}body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#0b1a12;color:#eef5ef;font:17px/1.5 system-ui,sans-serif;padding:20px}main{width:min(460px,100%)}h1{font-size:24px;margin:0 0 8px}p{margin:0 0 16px}button,a.b{display:block;width:100%;padding:14px;border:0;border-radius:10px;background:#f4c430;color:#14210f;font:700 17px system-ui;text-align:center;text-decoration:none;cursor:pointer;margin-top:10px}button:disabled{opacity:.5}[hidden]{display:none!important}#d{white-space:pre-line;min-height:3em}iframe{position:fixed;left:-3000px;top:0;width:900px;height:600px;border:0}</style></head><body><main>
+<h1>Sforza Sigorta stat anlaşması</h1><p>Oyun başka sekmede açıksa önce onu kapat. Parayı burada görür, burada kasana eklersin. Yalnız bu cihazdaki kariyer değişir.</p><button id="g">Payımı göster</button><p id="d" role="status" style="margin-top:16px"></p><button id="k" hidden>Bütçeye ekle</button></main>
+<script>
+const $=i=>document.getElementById(i),yaz=t=>$('d').textContent=t;
+const ORTAK=`const s=KRY();if(!s||s.ti==null)return {m:'Bu cihazda kariyer kaydı yok. Kariyerini oynadığın tarayıcıda aç.'};
+ const T=ALL[s.ti],R=ALL.find(x=>x&&x.lig0==='ITA'&&x.kod===(T.kod==='MMS'?'MŞY':'MMS'));if(!T||T.lig0!=='ITA'||!['MMS','MŞY'].includes(T.kod)||!R)return {m:'Bu para yalnız iki Milano kulübüne. Şu an başka takımdasın.'};
+ if(s.sfSpon)return {m:'Payını zaten aldın: '+para(s.sfSpon)+'. Kasan şu an '+para(s.butce)+'.'};
+ const f=325;`;
+function oyunda(kod,bitti){const f=document.createElement('iframe');f.src='./index.html';let n=0;document.body.append(f);$('g').disabled=$('k').disabled=true;
+ const son=r=>{clearInterval(z);f.remove();$('g').disabled=$('k').disabled=false;bitti(r);};
+ const z=setInterval(()=>{let W=f.contentWindow,h=false;try{h=W.document.readyState==='complete'&&W.eval("typeof KRY==='function'&&typeof ALL!=='undefined'&&ALL.length>100&&typeof krKaydet==='function'");}catch(e){}
+  if(!h){if(++n>120)son({m:'Oyun açılamadı. İnterneti kontrol edip tekrar dene.'});return;}
+  try{son(W.eval('(()=>{'+ORTAK+kod+'})()'));}catch(e){son({m:'Olmadı, kariyere bir şey yazılmadı: '+e.message});}},500);}
+$('g').onclick=()=>{$('k').hidden=true;yaz('Kariyer okunuyor…');oyunda("return {ok:1,m:'Anlaşma €650.0M: '+T.ad+' '+para(f)+', '+R.ad+' '+para(f)+'.\\nKasan '+para(s.butce)+' → '+para(pzYuv(s.butce+f))+' olacak.'};",r=>{yaz(r.m);$('k').hidden=!r.ok;});};
+$('k').onclick=()=>{yaz('Para ekleniyor…');oyunda("s.butce=pzYuv(s.butce+f);s.sfSpon=f;s.haber=s.haber||[];s.haber.push('🏟️ STAT ANLAŞMASI: Sforza Sigorta yeni Milano stadının isim hakkı için €650.0M ödedi. '+T.ad+' '+para(f)+', '+R.ad+' '+para(f)+' aldı.');krKaydet(s);return {ok:1,m:'Tamam, '+para(f)+' eklendi. Kasan şimdi '+para(s.butce)+'.'};",r=>{yaz(r.m);$('k').hidden=true;if(r.ok&&!$('o')){const a=document.createElement('a');a.id='o';a.className='b';a.href='./index.html';a.textContent='Oyunu aç';$('d').after(a);}});};
+</script></body></html>
