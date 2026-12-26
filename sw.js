@@ -1,6 +1,6 @@
 // Piksel Lig service worker — ÇEVRİMDIŞI MOD: ilk açılışta oyun dosyaları önbelleğe alınır; internet yoksa önbellekten açılır.
 // Sayfa: önce ağ (3 sn zaman aşımı) → yoksa önbellek. Diğer dosyalar ve yazı tipleri: önce önbellek → yoksa ağ (ve kaydet).
-const C='pikselig-v1024d';
+const C='pikselig-v1024e';
 const D=["./", "./index.html", "./PikselLig_Legacy.html", "./manifest.json", "./arma-192.png", "./arma-512.png", "./arma-192_kis.png", "./arma-512_kis.png", "./logo.svg", "./muzik.m4a"];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(C).then(c=>Promise.all(D.map(u=>c.add(new Request(u,{cache:'reload'})).catch(()=>{})))).then(()=>self.skipWaiting()));});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==C).map(x=>caches.delete(x)))).then(()=>self.clients.claim()));});

@@ -2,6 +2,8 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- 🧍 Menüdeki oyuncunun boynu, omuzları, kolları ve bacakları formasına oturtuldu
+
 - 🧣 Oyunculara boyun geldi: ana menü, portreler ve maç içi
 
 - 🧍 Ana menüdeki favori oyuncu artık piksel değil: gerçek vücut ve yüz, üstünde 3D forması, ayağında liginin topu. Kaleciler eldivenli
