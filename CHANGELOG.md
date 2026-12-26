@@ -2,6 +2,8 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- 👕 İst. Aslanlar'a 26/27 4. forma eklendi: kalın turuncu-bordo çubuklu, bordo yakalı, uzun kollu. Maç hazırlığından seçilir
+
 - 👥 412 kulübün bilgisayar üretimi kadrosu gerçek oyunculara döndü (yaklaşık 7.500 oyuncu): TFF 1. Lig, İngiltere 2., İspanya, İtalya, Almanya ve Fransa 2. ligleri, Belçika, İskoçya, Suudi Arabistan ve 15'ten fazla ülkenin üst ligleri
 - 🇸🇦 Suudi ligi Aralık 2026 kadrolarıyla güncellendi
 - 🧩 Bilgisi eksik kalan kulüplerde boş mevkiler yedek oyuncularla tamamlandı
