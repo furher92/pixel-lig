@@ -2,6 +2,8 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- 📺 Stadyum skorbordu taraftar ve bayrakların arkasında kalmıyor; büyüdü, takım renkleri eklendi, hafif modda da görünüyor
+
 - 🪑 Yedek kulübesi baştan çizildi: kavisli çatı, cam arka, takım renginde koltuklar; gerçek yedekler, sağlık ekibi ve takım elbiseli hoca oturuyor
 - 📣 Taraftarlar yenilendi: yüzü, saçı, atkısı ve beresi olan seyirciler; koltuklar ve basamaklar görünüyor, golde ayağa fırlıyorlar (hafif modda da tribün var)
 - ⚽ Top büyütüldü, oyuncular biraz küçültüldü
