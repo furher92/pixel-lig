@@ -2,6 +2,9 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- 🌍 TAKVİM: milli arada lig ve kulüp kupası maçı yok; aradaki haftalar dönüşe kaydı. Milli maçlar artık milli aranın içinde
+- 🏆 Takvimde turnuvanın kendi logosu ve rakip yazıyor (Doğu Uluslar Ligi logosu yazıya dönüşüyordu)
+
 - 🌍 ÜLKE PUANI baştan: artık oynanan her Avrupa ve Doğu maçından hesaplanır (ön eleme galibiyeti 1, sonrası 2; lig sırası ve tur bonusu; ülkenin kulüp sayısına bölünür). Rastgele toplu ekleme kalktı; tablo her hafta değişir, ▲▼ ve "bu sezon kim kazandırdı?" listesi eklendi
 - 🎤 BASIN TOPLANTISI takvimdeki gününde: maçtan bir gün önce yapılır, takvimde ✅ olur, maç günü tekrar sorulmaz
 - 🏅 ŞAMPİYONLUK YAMASI: göğüs ortasındaki altın daire kalktı. Çizme üç renkli kalkan (kupa sahibi kokart), Luso yeşil-kırmızı kalkan, Anadolu ay-yıldız; diğer liglerde kolda altın yama. Başka kulüpte alınan şampiyonluk yeni kulübün formasına yazılmıyor
