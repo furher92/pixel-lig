@@ -2,6 +2,10 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- 🥂 Localar gerçek statlardaki gibi: büyük statlarda iki kat arasında boydan boya ince cam şerit, içeride ışık ve davetliler, önünde balkon koltukları; LED yazı üst kat korkuluğunda
+- 🎙️ Spiker ve basın artık kapalı kutuda değil: ana tribünün ortasında, açık havada masalı ve ekranlı sıralarda; spikerler önde kulaklıklı, scoutlar uçlarda not defteriyle
+- 📹 Orta çizgi hizasında ana kamera platformu
+
 - 🥂 VIP localar: büyük statlarda iki kat arasında camlı, ışıklı odalar; takım elbiseli davetliler golde kollarını kaldırıyor. Önünde deri koltuklu PROTOKOL tribünü. Orta boy statlarda daha az, küçük statlarda yok
 - 🎙️ Basın, spiker ve scout locası artık tribünü ezmiyor: çatının altına taşındı, altında koltuk yok
 - 🎥 TV kameramanları geldi: tripodlu kameralar topu izliyor, omuzda kameralı biri topun peşinden koşuyor
