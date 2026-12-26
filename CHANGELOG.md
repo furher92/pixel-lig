@@ -2,6 +2,9 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- 27/28 formalarında şampiyonluk yamaları kaldırıldı: 26/27 sezonu bitmeden şampiyon belli değil; kariyerde 27/28'e gelince gerçek şampiyon taşır
+- Çizme formalarında üç renkli kalkan ile kupa kokartı artık dip dibe değil
+
 - İst. Kanaryalar 27/28 sızıntıları: beyaz deplasman (lacivert-sarı omuz şeritli) ve lacivert-neon 3. forma, ikisinde de tek renk arma
 - Milano Mavi-Siyah 27/28 deplasman yenilendi: beyaz zemin, göğüste siyah-mavi bant
 - Yıldızlar Ligi finaline özel altın yıldızlı final topu geldi; maç hazırlığında ve Database'de de var
