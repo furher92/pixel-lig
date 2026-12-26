@@ -2,6 +2,16 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- 🏆 Tarihçe sayfasındaki kupalar artık 3D; son şampiyonluk yılları okunur boyda, koyu armalar görünür
+- 📨 Reddettiğin teklif gerçekten gider: yerine o an yenisi gelmez, mesaj kutusunda kalıntısı kalmaz
+- 🚌 Stada geliş: futbolcular eşofman, çanta ve kulaklıkla iner; taraftar bariyerin arkasında, kapıda güvenlik
+- 🪑 Yedek kulübeleri çizgiden geri çekildi: yedekler, hoca ve yan hakem çatının arkasında kalmaz, hoca VAR ekranına girmez
+- 🤝 Seremonide hocalar kaymadan, yana dönüp yürüyerek tokalaşır; duran oyuncu yürüyor gibi durmaz
+- 🚪 Tribün çıkış kapıları: önü açık sahanlık, merdivenle hizalı, üstünde seyirci yok
+- 📊 Devre arası ve maç sonu istatistikleri baştan: armalar, skor, takım renginde hareketli çubuklar
+- ⚽ Penaltıda iki takım ceza yayının dışına tek tek dizilir ve kaleye bakar; kornerci bayrağın içinde durmaz
+- 🎙️ Spiker maç bittikten sonra "birazdan başlıyoruz" demez
+
 - 👕 Kariyerde şampiyonluk yaması sadece o kulüple bir önceki sezon kazandıysan çıkar (eski kulübün kupası yeni formaya yazılmaz); 26/27 ve 27/28 formalarının hepsinde görünür
 
 - 🇹🇷 Ana menüdeki oyuncunun ay-yıldız yaması geri geldi: menü, Database ve Hızlı Maç gerçek 25/26 şampiyonlarını gösterir, kariyerde bir önceki sezonun şampiyonu takar
