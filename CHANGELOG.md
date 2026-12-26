@@ -2,6 +2,9 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- 🛡️ Anadolu Piksel Ligi armaları yenilendi: 16 kulübe şehrine ve lakabına göre özgün, detaylı yeni arma
+- ✨ Takım seçmede ve büyük görünen her yerde armalar artık kabartmalı
+
 - 📏 İst. Kanaryalar 120. yıl logosu formada normal boya çekildi
 
 - 🏆 KUPA TÖRENİ baştan: hakemler, ikinciler (alkış koridorundan geçerek), sonra şampiyonlar madalya alıyor; kaptan en son çıkıp kupayı kaldırıyor. Ardından konfeti, takım fotoğrafı ve şeref turu
