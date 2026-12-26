@@ -2,6 +2,11 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- Kariyerde Türkiye'nin Uluslar Ligi maçlarını milli arada izleyebilirsin: kendi milli maçından 1 gün önce, 90 dakika ya da hızlı sonuç; skor puan durumuna aynen işlenir, takvimde de görünür
+- Haftanın Maçı kutusu yenilendi: büyük armalar, tarih ve skor tek kartta
+- Uluslar Ligi puan durumu ekran her açıldığında değişmiyor, oynanan maçların skoru sabit
+- Milli takımların hocaları (Türkiye, Rusya, KKTC ve diğer büyük ülkeler) kendi ülkesinden; Türkiye'nin başında Sergen Yalçıner var
+
 - Milli takım maçında TEKNİK DİREKTÖR tabelasında artık çalıştırdığın milli takımın hocası olarak senin adın yazıyor
 - Kariyerde milli turnuva logolarındaki sezon ve yıl yazısı bulunduğun sezona göre değişiyor (Doğu Uluslar 30/31 gibi)
 
