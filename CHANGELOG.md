@@ -2,6 +2,9 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- Ortak sponsorluk: Yönetim › Sponsor'da Türkiye, Asya, Avrupa, Doğu ya da Amerika'dan bir kulüp seçip 5 yıllık ortak anlaşma yaparsın; gelir eşit bölünür, her sezon başında gelir
+- Ortak stat isim hakkına Tahran, Kalküta, Cidde, Hayfa, Rio, Medellín, Bogotá ve La Paz kulüpleri de eklendi
+
 - Sponsorlar her sezon değişiyor: bütün kulüplerin göğüs ve kol sponsoru yenilenir, formada da görünür. Kendi kulübünün göğüs sponsorunu 3 tekliften seçersin (düzenli aylık ya da peşin para)
 - Ön anlaşmalı, henüz gelmemiş oyuncunun kalan taksiti mali denetimde borç sayılmıyor; listede "dönem açılınca gelecek" yazıyor
 
