@@ -2,6 +2,13 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- 📅 Kariyer artık GÜN GÜN ilerler: SONRAKİ GÜN ya da sıradaki güne geç; doğrudan maça atlamaz
+- 🌍 Milli aralar gerçek FIFA takviminde: Eylül–Ekim 16 gün ve 4 maç, Kasım ve Mart 9 gün ve 2 maç; takvimde kaçıncı gün olduğu yazar
+- 🏆 Uluslar Ligi maçları milli aranın içinde (Per–Paz–Per–Paz); Yıldızlar Ligi maç günleri gerçek tarihlerde
+- 🎱 Kura çekimi maçtan önce: lig aşaması 27 Ağustos haftası, eleme turları maçtan yaklaşık 10 gün önce, takvimde görünür
+- 📋 Milli takım hocasıysan aday kadroyu ilk maçtan yaklaşık iki hafta önce açıklarsın, turnuvalarda da
+- ⚽ Lig maçları hafta sonunda, aynı güne iki maç ya da iki basın toplantısı düşmez
+
 - 🏆 Tarihçe sayfasındaki kupalar artık 3D; son şampiyonluk yılları okunur boyda, koyu armalar görünür
 - 📨 Reddettiğin teklif gerçekten gider: yerine o an yenisi gelmez, mesaj kutusunda kalıntısı kalmaz
 - 🚌 Stada geliş: futbolcular eşofman, çanta ve kulaklıkla iner; taraftar bariyerin arkasında, kapıda güvenlik
