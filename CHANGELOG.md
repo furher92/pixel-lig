@@ -2,6 +2,9 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- 🇹🇷 Ana menüdeki oyuncunun ay-yıldız yaması geri geldi: menü, Database ve Hızlı Maç gerçek 25/26 şampiyonlarını gösterir, kariyerde bir önceki sezonun şampiyonu takar
+- 🏅 Maç hazırlığındaki küçük formalarda da şampiyonluk yaması: Çizme kalkan ve kokart, Luso kalkan, diğer liglerde kolda altın yama
+
 - 🎙️ SPİKER artık kaybolmuyor: olmayan bir kaydı çalmaya çalışınca takılıp gole kadar susuyordu. Uzun sessizlikte maçın durumuna uyan 17 yeni cümle (son dakikalar, uzatma, baskı, köşe vuruşu, fark, hat-trick...) Türkçe, Rusça ve Ukraynaca
 - 👕 Ana menüdeki oyuncunun forması: 3D açılmazsa vücuda oturan yedek gelir, son 3D görüntü saklanır, 3D tekrar denenir
 - 🏟️ Database Turnuvalar sekmesinde yine turnuva logoları; kupalar Kupalar sekmesinde
