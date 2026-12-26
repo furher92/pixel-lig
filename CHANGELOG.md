@@ -2,6 +2,10 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- Koşan kameraman kamerayı artık kafasında değil omzunda taşıyor
+- Yan hakem hocanın üstüne basmıyor: çizgiye yakın koşar, hoca o geçerken bir adım geri çekilir
+- Top toplayıcılar ayakta, top kollarının altında bekliyor
+
 - 27/28 formalarında şampiyonluk yamaları kaldırıldı: 26/27 sezonu bitmeden şampiyon belli değil; kariyerde 27/28'e gelince gerçek şampiyon taşır
 - Çizme formalarında üç renkli kalkan ile kupa kokartı artık dip dibe değil
 
