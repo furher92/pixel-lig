@@ -2,6 +2,12 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- 🏆 Her turnuvaya kendi kupası: Dünya, Avrupa, Milletler Ligi, Kulüpler Küre, Kıtalar Süper, Asya ve Doğu kupaları artık birbirinden farklı özgün 3D tasarım
+- 🥈 Süper kupalar düzeltildi: tabak/kalkan sadece Ada, Gal, Lale ve Ren'de; diğerleri kadeh. Ren ve Lale liglerinde şampiyonluk tabağı
+- ⚽ Veritabanındaki toplar 3D: dokun, döndür
+- 👕 27/28 formaları 3D: kulüp armalı, dokun, döndür
+- 🐛 Yeni kariyerlerde çıkan alakasız "Moskova Mavi-Beyaz ifade" haberleri düzeltildi, bulaşan kariyerlerden silindi
+
 - 🛡️ Anadolu Piksel Ligi armaları yenilendi: 16 kulübe şehrine ve lakabına göre özgün, detaylı yeni arma
 - ✨ Takım seçmede ve büyük görünen her yerde armalar artık kabartmalı
 
