@@ -2,6 +2,11 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- 🪑 Yedek kulübesi baştan çizildi: kavisli çatı, cam arka, takım renginde koltuklar; gerçek yedekler, sağlık ekibi ve takım elbiseli hoca oturuyor
+- 📣 Taraftarlar yenilendi: yüzü, saçı, atkısı ve beresi olan seyirciler; koltuklar ve basamaklar görünüyor, golde ayağa fırlıyorlar (hafif modda da tribün var)
+- ⚽ Top büyütüldü, oyuncular biraz küçültüldü
+- 🧤 Top toplayıcılar, güvenlik ve teknik ekip de yeni çizime geçti
+
 - 🏃 Maç içi oyuncular baştan çizildi: önden, arkadan ve yandan görünüm, koşma adımları, kol ve bacak hareketi, saç modelleri, koyu dış çizgi
 - 👕 Formalar maçta gerçek desenleriyle: çubuklu, parçalı, bantlı, uzun kollu; arma, sponsor yazısı ve sırt numarası da var (hafif modda da)
 - 🌱 Saha yenilendi: pürüzsüz çizgiler, çim dokusu, ceza yayı, yeni kale ve file; kamera ve oyuncu hareketi daha akıcı
