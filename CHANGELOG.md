@@ -2,6 +2,8 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- 🧣 Oyunculara boyun geldi: ana menü, portreler ve maç içi
+
 - 🧍 Ana menüdeki favori oyuncu artık piksel değil: gerçek vücut ve yüz, üstünde 3D forması, ayağında liginin topu. Kaleciler eldivenli
 - 🎵 Yeni menü müziği: "Işıklar Altında". Eski 8-bit döngü kaldırıldı
 - 🤫 Maç içi yazılar sakinleşti: rastgele doldurma cümleleri kalktı, reklam bandı devre arasına alındı, istatistik ve teknik direktör bandı sadece top oyunda değilken çıkıyor. Yazılar yumuşak girip çıkıyor, üst üste binmiyor
