@@ -2,6 +2,8 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- Uluslar Ligi: milli takımla maç oynadıkça diğer bütün gruplar da (Avrupa ve Doğu) aynı maç gününü oynar; artık milli aranın tamamen bitmesini beklemez
+
 - Koşan kameraman kamerayı artık kafasında değil omzunda taşıyor
 - Yan hakem hocanın üstüne basmıyor: çizgiye yakın koşar, hoca o geçerken bir adım geri çekilir
 - Top toplayıcılar ayakta, top kollarının altında bekliyor
