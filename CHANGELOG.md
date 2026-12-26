@@ -2,6 +2,12 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- 🎙️ SPİKER artık kaybolmuyor: olmayan bir kaydı çalmaya çalışınca takılıp gole kadar susuyordu. Uzun sessizlikte maçın durumuna uyan 17 yeni cümle (son dakikalar, uzatma, baskı, köşe vuruşu, fark, hat-trick...) Türkçe, Rusça ve Ukraynaca
+- 👕 Ana menüdeki oyuncunun forması: 3D açılmazsa vücuda oturan yedek gelir, son 3D görüntü saklanır, 3D tekrar denenir
+- 🏟️ Database Turnuvalar sekmesinde yine turnuva logoları; kupalar Kupalar sekmesinde
+- 📺 98 YAYINCI logosu baştan: kabartmalı ve parlak, dört gövde şekli, yeni CANLI etiketi (maçta da)
+- 👕 27/28 formalar: hepsi aynı boyda ve daha büyük; armalar formadan ayrılıyor
+
 - 👕 Kulüp sayfasındaki formalarda kulübün kendi arması ve deseni: arma yüklenmeden çizilen geçici kalkan kalktı
 
 - 📅 Takvim milli ara uzunsa 21 güne çıkar, sıradaki lig maçı ve basın toplantısı hep görünür
