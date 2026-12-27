@@ -2,6 +2,11 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- Maç içinde hakem kötü havada gerçekten karar veriyor: tipi, sağanak ve yoğun karda oyun durur; ya 30 dakika ara verilir ya da maç tatil edilir
+- Tatil edilen maç kaldığı dakikadan ve skordan devam ediyor; lig maçı ilk boş hafta içine konur (eskiden kariyerde yarıda kalan skor sonuç sayılıyordu)
+- Tipi seçilen hızlı maçta da hakem artık oyunu durduruyor
+- Takvimin üstünde ertelenen maçının rakibi ve tarihi yazıyor
+
 - Tarayıcının uyarı ve onay kutuları kalktı; hepsi artık oyunun kendi penceresinde açılıyor (Enter ve Esc ile de kapanır)
 - Ertelenen maç sezon sonuna değil ilk boş hafta içine konuyor, yeni tarih pencerede ve takvimde yazıyor; 39. haftaya atılmış eski maçlar da taşınıyor
 - Kötü hava artık ligdeki bütün takımların maçını erteleyebiliyor, sadece seninkini değil
