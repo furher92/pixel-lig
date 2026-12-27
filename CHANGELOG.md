@@ -2,6 +2,9 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- - 26/27 formaları tamamlandı: Türkiye, Almanya (1. ve 2. lig), Hollanda, Portekiz, İngiltere 2. ve 3. lig, MLS ile Valensiya, Monako, Brest, Auxerre ve Angers. 148 kulüp, 419 forma daha; hepsi 3D'de ve sahada.
+- - İst. Aslanlar'ın zümrüt yeşili forması özel formalara taşındı; 3. forma artık beyaz.
+
 - - 26/27 formaları gerçeklerine göre yenilendi: İngiltere, İspanya, İtalya ve Fransa'dan 79 kulübün 228 forması. Çizgi, yarım yarım, çapraz bant, haç, dama, şimşek, baklava ve daha fazlası; hepsi 3D'de ve sahada.
 - - Manchester, Barselona, Paris, Bergamo, Venedik, Lille gibi kulüplere 4. forma eklendi.
 
