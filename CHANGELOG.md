@@ -2,6 +2,8 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- "Bu hafta" şeridinde maç günleri rakibin armasını ve adını gösteriyor, altında kupanın ya da ligin adı var; yazı artık yarıda kesilmiyor
+
 - Yeni kariyer menüsü (part 1): stat manzaralı büyük maç kartı, "Bu hafta" şeridi, bilgisayarda üstte menü ve ortada kulüp arması
 - Kariyer menüsü artık ligin rengini alıyor: İtalya, İngiltere, İspanya, Almanya, Fransa, Türkiye, Hollanda, Portekiz, Belçika, İskoçya, Rusya, KKTC, Suudi Arabistan, ABD, Brezilya, Arjantin, Japonya, Güney Kore
 
