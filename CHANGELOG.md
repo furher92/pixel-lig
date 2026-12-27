@@ -2,6 +2,8 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- Takvimin üstünde ay ve yıl yazıyor (Ekim - Kasım gibi), her günde de ayın kısa adı var
+
 - Takvimde kupa ve milli maçların altında da rakibin arması görünüyor (lig maçlarındaki gibi)
 
 - Ülke puanı: İrlanda listede yoktu, kulüplerinin puanı sayılmıyordu; eklendi
