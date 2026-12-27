@@ -2,6 +2,9 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- - 26/27 formaları gerçeklerine göre yenilendi: İngiltere, İspanya, İtalya ve Fransa'dan 79 kulübün 228 forması. Çizgi, yarım yarım, çapraz bant, haç, dama, şimşek, baklava ve daha fazlası; hepsi 3D'de ve sahada.
+- - Manchester, Barselona, Paris, Bergamo, Venedik, Lille gibi kulüplere 4. forma eklendi.
+
 - - 27/28 formaları komple yenilendi: 26 kulübün 58 forması sızan görsellere göre desenli çizildi (duman, mermer, ekose, kamuflaj, örümcek ağı, omuz şeritleri).
 - - Leeds Beyaz'ın üç 27/28 forması ve Manchester Kırmızı'nın 4. forması eklendi.
 
