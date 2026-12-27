@@ -2,6 +2,9 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- Yeni kariyer menüsü (part 1): stat manzaralı büyük maç kartı, "Bu hafta" şeridi, bilgisayarda üstte menü ve ortada kulüp arması
+- Kariyer menüsü artık ligin rengini alıyor: İtalya, İngiltere, İspanya, Almanya, Fransa, Türkiye, Hollanda, Portekiz, Belçika, İskoçya, Rusya, KKTC, Suudi Arabistan, ABD, Brezilya, Arjantin, Japonya, Güney Kore
+
 - Yıldızlar Ligi'ne 2 yeni top: siyah-neon yeşil (lig aşamasının son 2 haftası ve play-off) ve kırmızı işlemeli (Son 16'dan yarı finale); final altın topla
 - Database'de iki yeni top görünüyor
 
