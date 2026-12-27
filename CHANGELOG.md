@@ -2,6 +2,9 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- - Kulüpler anma ve özel formalarını bazı maçlarda kendiliğinden giyiyor: ev sahibi yaklaşık 3 maçta 1, deplasman 4 maçta 1. Maç öncesi ekranında seçili gelir, istersen değiştirirsin. İzlenen maçlarda da geçerli.
+- - Rakiple renk çakışırsa özel forma giyilmez.
+
 - - Yeni özel formalar: Pescara Madenci 90. yıl (defneli, uzun kollu) ve Şimizu Turuncu sıçrama.
 - - Milano Şeytan'ın yeşil 1989 retrosuna kendi retro şeytan arması geldi; 3D'de, forma seçiminde ve sahada görünüyor.
 
