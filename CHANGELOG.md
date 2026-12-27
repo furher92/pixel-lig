@@ -2,6 +2,11 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- Takımlar soyunma odası merdiveninden çıkıyor, maç sonunda aynı merdivenden iniyor
+- Köşesi boş statlarda (Napoli gibi) bayraklar, panolar ve taraftarlar boşlukta uçmuyor
+- Seremonide logolu bezi tutan çocuklar ve bez yeniden çizildi: yüzlü, kollu çocuklar ve yumuşak dalgalanan kumaş
+- Stat tanıtımında çimin köşeleri tribünün üstüne basmıyor
+
 - Soyunma odası tüneli baştan çizildi: tribünü boydan boya yaran siyah şerit gitti; kulüp renginde halı, ışıklı merdivenli tünel ağzı ve üstünde oturan seyirciler geldi
 
 - Kar, tipi ve ayazda tribün ve yedek kulübesi ısıtıcıları geri geldi (stat yenilenince görünmez olmuştu)
