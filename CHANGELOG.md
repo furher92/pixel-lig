@@ -2,6 +2,8 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- Büyük milli takımların başında güncel hocaları var: İsviçre, Almanya, Fransa, Hollanda, İtalya, Portekiz, Belçika, Hırvatistan, İspanya, İngiltere
+
 - Maç içinde hakem kötü havada gerçekten karar veriyor: tipi, sağanak ve yoğun karda oyun durur; ya 30 dakika ara verilir ya da maç tatil edilir
 - Tatil edilen maç kaldığı dakikadan ve skordan devam ediyor; lig maçı ilk boş hafta içine konur (eskiden kariyerde yarıda kalan skor sonuç sayılıyordu)
 - Tipi seçilen hızlı maçta da hakem artık oyunu durduruyor
