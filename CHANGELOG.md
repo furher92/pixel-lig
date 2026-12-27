@@ -2,6 +2,8 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- Paris Lacivert (yelkenli) ve Paris Mavi (zafer takı) armaları baştan çizildi
+
 - Seremoni pankartları artık her ülkenin kendi dilinde: solda ev sahibinin, sağda deplasmanın dili (Hong Kong'da Çince, Japonya'da Japonca)
 
 - Seremonide dalgalanan logolu bez ve bezi sallayan çocuklar artık bütün lig ve kupalarda (Yıldızlar Ligi'ndeki gibi)
