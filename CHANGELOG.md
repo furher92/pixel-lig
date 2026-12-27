@@ -2,6 +2,8 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- Paris Lacivert arması yenilendi: altın çerçeveli lacivert-kırmızı kalkanda taç
+
 - Paris Lacivert arması daha detaylı: altın çerçeve, gölgeli yelkenli, dalgalar
 - Kulüp sayfasında Yıldızlar Ligi şampiyonluk yıldızları (Paris Lacivert 2, Milano Mavi-Siyah 3)
 
