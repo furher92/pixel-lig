@@ -2,6 +2,10 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- - 27/28 sızan formalar: Nottingham Orman (iç saha, deplasman, 3. forma) ve Sheffield Demirci iç saha.
+- - Özel formalar: Barselona Bordo retro, Roma Kurt uzun kollu anma, Milano Şeytan 1989 retro (yeşil), Osaka Pembe kiraz çiçeği, Osaka Mavi-Siyah alevli.
+- - Hepsi Database'de 3D duruyor; maç öncesi forma seçiminde 27/28 ve Özel sekmesinden seçilip sahada giyiliyor.
+
 - - Uluslar Ligi'nde çıkma ve düşme geldi: grup sonuncusu düşer, alt ligin birincisi çıkar, aradakiler baraj oynar. Sonuçlar bir sonraki Uluslar Ligi'ne taşınır.
 - - 2028'den sonraki 3 gruplu düzende çeyrek final hiç kurulmuyordu, düzeldi. Milli takımın artık çeyrek, yarı final ve final oynuyor.
 - - Puan Durumu sadeleşti: Ligler, Kupalar ve Milli takımlar diye üç bölüm; ülke ve lig açılır listeden seçiliyor.
