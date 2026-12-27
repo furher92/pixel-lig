@@ -2,6 +2,11 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- Tarayıcının uyarı ve onay kutuları kalktı; hepsi artık oyunun kendi penceresinde açılıyor (Enter ve Esc ile de kapanır)
+- Ertelenen maç sezon sonuna değil ilk boş hafta içine konuyor, yeni tarih pencerede ve takvimde yazıyor; 39. haftaya atılmış eski maçlar da taşınıyor
+- Kötü hava artık ligdeki bütün takımların maçını erteleyebiliyor, sadece seninkini değil
+- "-1 gün sonra" yazısı düzeltildi
+
 - "Bu hafta" şeridinde maç günleri rakibin armasını ve adını gösteriyor, altında kupanın ya da ligin adı var; yazı artık yarıda kesilmiyor
 
 - Yeni kariyer menüsü (part 1): stat manzaralı büyük maç kartı, "Bu hafta" şeridi, bilgisayarda üstte menü ve ortada kulüp arması
