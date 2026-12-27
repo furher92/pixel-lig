@@ -2,6 +2,8 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- Oyuncular artık sahada kalıyor: kornerlerden sonra kale içine, çizgi arkasına ve tribün dibine taşma düzeltildi; VAR sırasında dışarıda kalanlar sahaya dönüyor
+
 - Paris Lacivert armasının üstünde iki şampiyonluk yıldızı
 
 - Hocalar güncellendi (26 Aralık itibarıyla): İst. Kartallar, İst. Turuncular, Samsun, İst. Apaçiler, İst. Sultanlar, Ankara Gençler ve KKTC'de Baf; mevcut kariyerlerde de değişir
