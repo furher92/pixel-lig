@@ -2,6 +2,9 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- - 27/28 sızan formalar görsellere göre yeniden çizildi: Manchester Mavi (üçü), Barselona Bordo iç saha ve 3. forma, Dortmund Sarı iç saha, Milano Şeytan deplasman, London Topçular iç saha ve deplasman, Manchester Kırmızı iç saha.
+- - 26/27: Barselona Bordo iç saha, deplasman ve yeni 4. forma (krem, bordo haçlı), Como Göl iç saha.
+
 - - Milano Mavi-Siyah'ın 26/27 formaları gerçeğe göre yenilendi: polo yakalı mavi-siyah iç saha, ince çizgili beyaz deplasman, siyah göğüs bantlı gri 3. forma.
 - - Sızan 27/28 iç saha forması düzeltildi: siyahtan maviye geçişli çizgiler, siyah yan panel, sarı şerit.
 - - İzlenen maçlarda takımlar düz renk yerine asıl desenli formalarıyla çıkıyor.
