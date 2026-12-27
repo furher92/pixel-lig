@@ -2,6 +2,11 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- - Turnuva ağacı ve Avrupa Elemeleri sayfaları baştan yapıldı: bağlantı çizgili ağaç, bölgelere ayrılmış sade menü, okunaklı grup ve eşleşme kutuları.
+- - Uluslar Ligi final aşaması artık gerçekten oynanıp kaydediliyor: çeyrek finaller Mart arasında iki maç, yarı final ve final Haziran'da. Sonuçlar ve şampiyon haberlere düşüyor.
+- - Milli takımın finallere kaldıysa ağaçta kendi maçlarının gerçek sonuçları görünüyor; çeyrek finalini Mart'ta iki maç oynuyorsun.
+- - Lig aşamasına direkt giren kulüplerde "Eleme geçti" yazması düzeltildi.
+
 - - Takvimde ve "Sırada" satırında kura günleri artık kupanın kendi logosuyla görünüyor (bilardo topu kalktı).
 
 - - Trabzon Fırtına - Ankara Gençler maçında formaların birbirine yakın kalması düzeltildi.
