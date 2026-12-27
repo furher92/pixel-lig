@@ -2,6 +2,8 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- Soyunma odası tüneli baştan çizildi: tribünü boydan boya yaran siyah şerit gitti; kulüp renginde halı, ışıklı merdivenli tünel ağzı ve üstünde oturan seyirciler geldi
+
 - Kar, tipi ve ayazda tribün ve yedek kulübesi ısıtıcıları geri geldi (stat yenilenince görünmez olmuştu)
 
 - Takvimin üstünde ay ve yıl yazıyor (Ekim - Kasım gibi), her günde de ayın kısa adı var
