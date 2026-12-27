@@ -2,6 +2,8 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- Hakem topunda topu alan oyuncu hariç herkes en az 4 metre uzakta duruyor; yakındakiler top bırakılmadan geri çekiliyor
+
 - Oyuncular artık sahada kalıyor: kornerlerden sonra kale içine, çizgi arkasına ve tribün dibine taşma düzeltildi; VAR sırasında dışarıda kalanlar sahaya dönüyor
 
 - Paris Lacivert armasının üstünde iki şampiyonluk yıldızı
