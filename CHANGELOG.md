@@ -2,6 +2,8 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- Hocalar güncellendi (26 Aralık itibarıyla): İst. Kartallar, İst. Turuncular, Samsun, İst. Apaçiler, İst. Sultanlar, Ankara Gençler ve KKTC'de Baf; mevcut kariyerlerde de değişir
+
 - Gir-çık yapınca tarayıcının çökmesine karşı bellek temizliği: eski maçın çizimleri artık birikmiyor, oyun arka plana geçince belleği bırakıyor
 
 - Paris Lacivert arması yenilendi: altın çerçeveli lacivert-kırmızı kalkanda taç
