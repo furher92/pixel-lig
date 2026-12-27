@@ -2,6 +2,9 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- - Uzun kariyerlerde donma, ikinci düzeltme: transfer, tarihçe, maçlarım ve kupa sayfalarında armalar yalnız ekranda görününce yükleniyor.
+- - Transfer dönemi açılışı ve maç geçişi çok transferli kayıtlarda hızlandı.
+
 - - Uzun kariyerlerde DEVAM ET'e basınca sayfanın donması düzeltildi: teklif hesabı çok transferli kayıtlarda dakikalarca sürüyordu, artık anlık.
 - - Transfer sayfası uzun kariyerlerde daha hızlı açılıyor.
 
