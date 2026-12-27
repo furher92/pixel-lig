@@ -2,6 +2,11 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- - Kadro sayfası yenilendi: oyuncu yüzleri, kondisyon çubuğu, takım özeti, satır yanında Uzat / Çıkar / İşlem düğmeleri.
+- - Lisans listelerinde kontenjan sayaçları: kayıtlı, yerli, yabancı, AB dışı ve yaş muafiyeti.
+- - İtalya ligine 25 kişilik liste kuralı: yerli olmayan en fazla 17, 23 yaş altı serbest.
+- - Satış ya da kiralık listesine konan oyunculara artık sezon boyunca teklif geliyor, milli arada daha sık.
+
 - - Transfer sayfası baştan yapıldı: üstte bütçe, transfer dönemi (açılışa kaç gün kaldığı), sezon geliri ve FFP çubuğu.
 - - Oyuncular kart oldu; isim ya da kulüp adıyla arama, bölge/lig seçimi, sıralama ve "daha fazla göster" eklendi.
 - - Gelen teklifler, gelecekler ve gidecekler lig renklerine geçti, oyuncu yüzleri eklendi.
