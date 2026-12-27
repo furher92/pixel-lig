@@ -2,6 +2,11 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- - Maç bitince üstüne pencere atlamıyor: iş teklifi, sözleşme, başkan görüşmesi, denetim ve kura artık küçük bildirim, ayrıntısı Mesajlar'da.
+- - Yeni kulüple anlaşınca ne zaman geçeceğini sen seçiyorsun: milli arada, devre arasında ya da sezon sonunda.
+- - Sezonun ilk yarısında da kulüplerden iş teklifi gelebiliyor.
+- - Sezon içinde ülke değiştirince eski ligin tablosu kaldığı yerden sürüyor, ertelenen maçlar tamamlanıyor, ön anlaşmalar eski kulüpte kalıyor.
+
 - - Kadro sayfası yenilendi: oyuncu yüzleri, kondisyon çubuğu, takım özeti, satır yanında Uzat / Çıkar / İşlem düğmeleri.
 - - Lisans listelerinde kontenjan sayaçları: kayıtlı, yerli, yabancı, AB dışı ve yaş muafiyeti.
 - - İtalya ligine 25 kişilik liste kuralı: yerli olmayan en fazla 17, 23 yaş altı serbest.
