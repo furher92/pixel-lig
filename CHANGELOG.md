@@ -2,6 +2,10 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- - Milano Mavi-Siyah'ın 26/27 formaları gerçeğe göre yenilendi: polo yakalı mavi-siyah iç saha, ince çizgili beyaz deplasman, siyah göğüs bantlı gri 3. forma.
+- - Sızan 27/28 iç saha forması düzeltildi: siyahtan maviye geçişli çizgiler, siyah yan panel, sarı şerit.
+- - İzlenen maçlarda takımlar düz renk yerine asıl desenli formalarıyla çıkıyor.
+
 - - Kulüpler anma ve özel formalarını bazı maçlarda kendiliğinden giyiyor: ev sahibi yaklaşık 3 maçta 1, deplasman 4 maçta 1. Maç öncesi ekranında seçili gelir, istersen değiştirirsin. İzlenen maçlarda da geçerli.
 - - Rakiple renk çakışırsa özel forma giyilmez.
 
