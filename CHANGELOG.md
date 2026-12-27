@@ -2,6 +2,10 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- Yukarı koşan oyuncunun topu sırtının üstünde değil, önünde ve ayağının yanında görünüyor
+- Son dakika golünde kulübeden koşan yedekler tribünün içinden geçmiyor, saha kenarından gole koşuyor
+- Seremonide logolu bezin üstünde maç topu durmuyor
+
 - Takımlar soyunma odası merdiveninden çıkıyor, maç sonunda aynı merdivenden iniyor
 - Köşesi boş statlarda (Napoli gibi) bayraklar, panolar ve taraftarlar boşlukta uçmuyor
 - Seremonide logolu bezi tutan çocuklar ve bez yeniden çizildi: yüzlü, kollu çocuklar ve yumuşak dalgalanan kumaş
