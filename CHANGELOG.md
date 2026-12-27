@@ -2,6 +2,9 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- Spikere kötü hava için 6 yeni replik (Türkçe, Rusça, Ukraynaca): kar küreme makinesi, "federasyonun takvimi yine su aldı", saha kontrolü, ara, tatil ve kaldığı yerden devam
+- Yuvarlak milli armalarda Doğu Türkistan'ın ay-yıldızı ortalandı; kenarı kesilen Çin, Portekiz, Uruguay, Avustralya, Filipinler ve diğer bayraklar da düzeldi
+
 - Büyük milli takımların başında güncel hocaları var: İsviçre, Almanya, Fransa, Hollanda, İtalya, Portekiz, Belçika, Hırvatistan, İspanya, İngiltere
 
 - Maç içinde hakem kötü havada gerçekten karar veriyor: tipi, sağanak ve yoğun karda oyun durur; ya 30 dakika ara verilir ya da maç tatil edilir
