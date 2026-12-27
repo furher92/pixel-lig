@@ -2,6 +2,9 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- - Uzun kariyerlerde DEVAM ET'e basınca sayfanın donması düzeltildi: teklif hesabı çok transferli kayıtlarda dakikalarca sürüyordu, artık anlık.
+- - Transfer sayfası uzun kariyerlerde daha hızlı açılıyor.
+
 - - Maç bitince üstüne pencere atlamıyor: iş teklifi, sözleşme, başkan görüşmesi, denetim ve kura artık küçük bildirim, ayrıntısı Mesajlar'da.
 - - Yeni kulüple anlaşınca ne zaman geçeceğini sen seçiyorsun: milli arada, devre arasında ya da sezon sonunda.
 - - Sezonun ilk yarısında da kulüplerden iş teklifi gelebiliyor.
