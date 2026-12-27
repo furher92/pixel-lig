@@ -2,6 +2,8 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- Soyunma odası tünelinin iki yanında güvenlik boşluğu var: koltuklar kulüp renginde brandayla kapalı, taraftar camla ayrılı, tünel ağzında iki güvenlik görevlisi
+
 - Yukarı koşan oyuncunun topu sırtının üstünde değil, önünde ve ayağının yanında görünüyor
 - Son dakika golünde kulübeden koşan yedekler tribünün içinden geçmiyor, saha kenarından gole koşuyor
 - Seremonide logolu bezin üstünde maç topu durmuyor
