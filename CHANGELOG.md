@@ -2,6 +2,11 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- - Menajer sayfasındaki kupalar 3D oldu; kupaya dokununca büyüyor, sürükleyip döndürülüyor.
+- - İş teklifleri sezon boyunca, milli arada da geliyor; büyük, orta ve başka kıtadan kulüpler karışık.
+- - Yarışmalar › Milli sayfası yenilendi: takım durumu, grup tablosu ve geçmiş. Kadro artık yalnız Kadro › Milli Takım'da, o da yeni görünümde.
+- - Güney Amerika kupalarının grup tabloları düzenlendi, kariyerdeki piksel başlıklar okunur yazıya geçti.
+
 - - Uzun kariyerlerde donma, ikinci düzeltme: transfer, tarihçe, maçlarım ve kupa sayfalarında armalar yalnız ekranda görününce yükleniyor.
 - - Transfer dönemi açılışı ve maç geçişi çok transferli kayıtlarda hızlandı.
 
