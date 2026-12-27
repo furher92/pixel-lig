@@ -2,6 +2,8 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- Takvimde kupa ve milli maçların altında da rakibin arması görünüyor (lig maçlarındaki gibi)
+
 - Ülke puanı: İrlanda listede yoktu, kulüplerinin puanı sayılmıyordu; eklendi
 - Ülke puanında "Son hafta" yerine "Son gelen": ülkenin son kazandığı puan yenisi gelene kadar görünür; altta kendi kulübünün ülkeye katkısı yazar
 
