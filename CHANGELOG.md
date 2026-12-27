@@ -2,6 +2,10 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- Lig kupaları yenilendi: Çizme'de taş halkalı ince altın sütun, İber'de iri gümüş amfora, Ada'da kapaklı gümüş kupa, Ren ve Lale'de tabak, Gal'de köşeli kesim, Anadolu'da uzun kulplu vazo; kuşak rengi ligin renginden
+- Torino Zebra arması koyu zeminde görünmüyordu, beyaz kontur eklendi
+- Saha kenarındaki kameraman artık yürümüyor: raylı robot arabanın üstünde sabit durup topu kayarak takip ediyor
+
 - Hakem topunda topu alan oyuncu hariç herkes en az 4 metre uzakta duruyor; yakındakiler top bırakılmadan geri çekiliyor
 
 - Oyuncular artık sahada kalıyor: kornerlerden sonra kale içine, çizgi arkasına ve tribün dibine taşma düzeltildi; VAR sırasında dışarıda kalanlar sahaya dönüyor
