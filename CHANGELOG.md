@@ -2,6 +2,9 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- Soyunma odasında hoca boydan görünüyor: pantolonu, ayakkabısı ve elleri var
+- Soyunma odasında her oyuncu kendi dolabının önünde oturuyor (forma numarası tutuyor)
+
 - Soyunma odası tünelinin iki yanında güvenlik boşluğu var: koltuklar kulüp renginde brandayla kapalı, taraftar camla ayrılı, tünel ağzında iki güvenlik görevlisi
 
 - Yukarı koşan oyuncunun topu sırtının üstünde değil, önünde ve ayağının yanında görünüyor
