@@ -2,6 +2,9 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- Ülke puanı: İrlanda listede yoktu, kulüplerinin puanı sayılmıyordu; eklendi
+- Ülke puanında "Son hafta" yerine "Son gelen": ülkenin son kazandığı puan yenisi gelene kadar görünür; altta kendi kulübünün ülkeye katkısı yazar
+
 - Lig kupaları yenilendi: Çizme'de taş halkalı ince altın sütun, İber'de iri gümüş amfora, Ada'da kapaklı gümüş kupa, Ren ve Lale'de tabak, Gal'de köşeli kesim, Anadolu'da uzun kulplu vazo; kuşak rengi ligin renginden
 - Torino Zebra arması koyu zeminde görünmüyordu, beyaz kontur eklendi
 - Saha kenarındaki kameraman artık yürümüyor: raylı robot arabanın üstünde sabit durup topu kayarak takip ediyor
