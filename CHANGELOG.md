@@ -2,6 +2,9 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- Yıldızlar Ligi'ne 2 yeni top: siyah-neon yeşil (lig aşamasının son 2 haftası ve play-off) ve kırmızı işlemeli (Son 16'dan yarı finale); final altın topla
+- Database'de iki yeni top görünüyor
+
 - Başka liglerdeki takımların da son 5 maçı görünüyor ("Henüz maç yok" yazmıyor), kendi puan tablolarıyla aynı
 
 - Soyunma odasında hoca boydan görünüyor: pantolonu, ayakkabısı ve elleri var
