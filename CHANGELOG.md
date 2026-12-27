@@ -2,6 +2,12 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- - Uluslar Ligi'nde çıkma ve düşme geldi: grup sonuncusu düşer, alt ligin birincisi çıkar, aradakiler baraj oynar. Sonuçlar bir sonraki Uluslar Ligi'ne taşınır.
+- - 2028'den sonraki 3 gruplu düzende çeyrek final hiç kurulmuyordu, düzeldi. Milli takımın artık çeyrek, yarı final ve final oynuyor.
+- - Puan Durumu sadeleşti: Ligler, Kupalar ve Milli takımlar diye üç bölüm; ülke ve lig açılır listeden seçiliyor.
+- - Ana ekrandaki Son Maç, haftanın sonuçları ve Türkiye'nin maçı kartı yeni görünüme geçti.
+- - Milli takımlar deplasmanda renk çakışınca mor forma giymiyor, önce kendi asıl formasını giyiyor.
+
 - - Menajer sayfasındaki kupalar 3D oldu; kupaya dokununca büyüyor, sürükleyip döndürülüyor.
 - - İş teklifleri sezon boyunca, milli arada da geliyor; büyük, orta ve başka kıtadan kulüpler karışık.
 - - Yarışmalar › Milli sayfası yenilendi: takım durumu, grup tablosu ve geçmiş. Kadro artık yalnız Kadro › Milli Takım'da, o da yeni görünümde.
