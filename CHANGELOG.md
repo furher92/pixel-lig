@@ -2,6 +2,8 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- - Takvimde ve "Sırada" satırında kura günleri artık kupanın kendi logosuyla görünüyor (bilardo topu kalktı).
+
 - - Trabzon Fırtına - Ankara Gençler maçında formaların birbirine yakın kalması düzeltildi.
 
 - - 26/27 formaları tamamlandı: Türkiye, Almanya (1. ve 2. lig), Hollanda, Portekiz, İngiltere 2. ve 3. lig, MLS ile Valensiya, Monako, Brest, Auxerre ve Angers. 148 kulüp, 419 forma daha; hepsi 3D'de ve sahada.
