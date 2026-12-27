@@ -2,6 +2,10 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- - Transfer sayfası baştan yapıldı: üstte bütçe, transfer dönemi (açılışa kaç gün kaldığı), sezon geliri ve FFP çubuğu.
+- - Oyuncular kart oldu; isim ya da kulüp adıyla arama, bölge/lig seçimi, sıralama ve "daha fazla göster" eklendi.
+- - Gelen teklifler, gelecekler ve gidecekler lig renklerine geçti, oyuncu yüzleri eklendi.
+
 - Milli arada hayat devam ediyor: oyuncularına ön teklifler, izleyen gözlemciler, milli formayla gol ve asist haberleri, tesislere dönüş; nadiren milli kamptan sakat dönen olabilir
 - "Bu hafta" başlığında geri sayım: lige, milli araya ya da devre arasına kaç gün kaldığı ve tarihi yazıyor
 
