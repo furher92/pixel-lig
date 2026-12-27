@@ -2,6 +2,8 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- Başka liglerdeki takımların da son 5 maçı görünüyor ("Henüz maç yok" yazmıyor), kendi puan tablolarıyla aynı
+
 - Soyunma odasında hoca boydan görünüyor: pantolonu, ayakkabısı ve elleri var
 - Soyunma odasında her oyuncu kendi dolabının önünde oturuyor (forma numarası tutuyor)
 
