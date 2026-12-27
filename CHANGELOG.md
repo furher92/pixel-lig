@@ -2,6 +2,9 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- - Yeni özel formalar: Pescara Madenci 90. yıl (defneli, uzun kollu) ve Şimizu Turuncu sıçrama.
+- - Milano Şeytan'ın yeşil 1989 retrosuna kendi retro şeytan arması geldi; 3D'de, forma seçiminde ve sahada görünüyor.
+
 - - 27/28 sızan formalar: Nottingham Orman (iç saha, deplasman, 3. forma) ve Sheffield Demirci iç saha.
 - - Özel formalar: Barselona Bordo retro, Roma Kurt uzun kollu anma, Milano Şeytan 1989 retro (yeşil), Osaka Pembe kiraz çiçeği, Osaka Mavi-Siyah alevli.
 - - Hepsi Database'de 3D duruyor; maç öncesi forma seçiminde 27/28 ve Özel sekmesinden seçilip sahada giyiliyor.
