@@ -2,6 +2,9 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- Milli arada hayat devam ediyor: oyuncularına ön teklifler, izleyen gözlemciler, milli formayla gol ve asist haberleri, tesislere dönüş; nadiren milli kamptan sakat dönen olabilir
+- "Bu hafta" başlığında geri sayım: lige, milli araya ya da devre arasına kaç gün kaldığı ve tarihi yazıyor
+
 - Spikere kötü hava için 6 yeni replik (Türkçe, Rusça, Ukraynaca): kar küreme makinesi, "federasyonun takvimi yine su aldı", saha kontrolü, ara, tatil ve kaldığı yerden devam
 - Yuvarlak milli armalarda Doğu Türkistan'ın ay-yıldızı ortalandı; kenarı kesilen Çin, Portekiz, Uruguay, Avustralya, Filipinler ve diğer bayraklar da düzeldi
 
