@@ -2,6 +2,8 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- - Trabzon Fırtına - Ankara Gençler maçında formaların birbirine yakın kalması düzeltildi.
+
 - - 26/27 formaları tamamlandı: Türkiye, Almanya (1. ve 2. lig), Hollanda, Portekiz, İngiltere 2. ve 3. lig, MLS ile Valensiya, Monako, Brest, Auxerre ve Angers. 148 kulüp, 419 forma daha; hepsi 3D'de ve sahada.
 - - İst. Aslanlar'ın zümrüt yeşili forması özel formalara taşındı; 3. forma artık beyaz.
 
