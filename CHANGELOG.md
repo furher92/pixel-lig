@@ -2,6 +2,10 @@
 
 ## V10.1.6 — 31 Aralık 2026
 
+- Kariyer lig maçlarında her ligin kendi skorbordu, topu ve yayıncısı çıkıyor (Hong Kong dahil birçok lig genel tasarımla açılıyordu).
+- Yavaş bilgisayar ve telefonlarda oyun kendini hafifletiyor; maçta kar katmanı kapalı.
+- Yeni sürüm çıkınca açık kalan oyun kendisi fark ediyor.
+
 - Kutular artık kendi kendine açılmıyor: kutuya sen dokunuyorsun, kartları tek tek ya da "Hepsini aç" ile çeviriyorsun
 - Piksel Kulübüm: Genç Yıldızlar, Usta Yıldızlar, Avrupa Seçkisi (Duvar), Yeni Sezon Yıldızları, İkonlar ve Kahramanlar (Kış) paketleri
 - Yılbaşı Hediyesi 2027: 3 karttan 1'i ücretsiz senin · İlk Düdük: 1 maç oyna, Lamine Yamali kartını al
