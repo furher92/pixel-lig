@@ -2,6 +2,8 @@
 
 ## V10.1.6 — 31 Aralık 2026
 
+- Romelu Lukaka, Vigo Gökmavi'de.
+
 - Eski bir kariyere özel eklenen süper kupa düzeltmesi kaldırıldı. Vitrine sadece gerçekten kazandığın kupalar girer.
 
 - Kış transferleri güncellendi: 31 yeni hareket. Metehan Mimaroğulları Alanya'da, Jonathan Costal İzmir Göz'de, Mark McKenzia Philadelphia'da, Dominik Prpiç Valensiya Kurbağa'da, João Klaus Porto Alegre Mavi'de. Hepsi Futbol Dünyası › Oyuncular › Kış transferleri sayfasında.
