@@ -2,6 +2,9 @@
 
 ## V10.1.6 — 31 Aralık 2026
 
+- Saha kenarındaki hoca artık tepki veriyor: golde zıplıyor, gol yiyince su şişesini fırlatıyor, ofsayt ve kartta itiraz ediyor (ceza yok, sadece görüntü).
+- Yardımcı antrenör maçta da var; kariyerde basın toplantısındaki kişinin aynısı. Hoca oturunca o ayağa kalkıyor.
+
 - ORTA (D) artık güç ayarlı: basılı tut, çubuk dolsun, bırak. Beyaz işaret hedefe tam giden güç; fazla basarsan top auta ya da kaleciye gider.
 - Kornerde ve frikikte ↑/↓ ile ön direk ya da arka direk, tuşsuz penaltı noktası. Kamera artık ceza sahasını da gösteriyor.
 - Kaleci topu önündeki forvete vermiyor: boş arkadaşına atıyor ya da uzağa vuruyor. Kolay gollerin asıl kaynağı buydu.
