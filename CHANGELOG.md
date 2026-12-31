@@ -2,6 +2,10 @@
 
 ## V10.1.6 — 31 Aralık 2026
 
+- Statlar yenilendi: her büyük stadın artık kendi mimarisi var (köşe kuleleri ve kirişler, direk ve halatlar, çelik makaslar, gergi çatı, şişme cephe, güneş panelleri, metal şeritler). Küçük kulüplerin statları dört ayrı tribünlü.
+- Yeni Milano stadı 2031/32'den itibaren (71.500 kişi, X betonlu cephe, iki uçta yükselen çatı, takım renginde ışık). Ankara'da kabuk çatılı yeni 19 Mayıs: Türkiye ve Ankara Gençler orada oynuyor.
+- Maç içi tribün: koltuklar düz kulüp renginde, merdiven kenarları sarı.
+
 - Saha kenarındaki hoca artık tepki veriyor: golde zıplıyor, gol yiyince su şişesini fırlatıyor, ofsayt ve kartta itiraz ediyor (ceza yok, sadece görüntü).
 - Yardımcı antrenör maçta da var; kariyerde basın toplantısındaki kişinin aynısı. Hoca oturunca o ayağa kalkıyor.
 
