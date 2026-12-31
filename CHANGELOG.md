@@ -18,6 +18,27 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- 💎 Kariyer › Yarışmalar › KADRO DEĞERİ: her ligin en değerli kadroları, kendi kulübün işaretli
+- 🧑‍⚖️ Her maça hakem atanıyor: ülkenin 14 hakemi, hepsinin adı ve tarzı farklı, ataması federasyondan mesaj olarak geliyor
+- 🌏 Transfer pazarı genişledi: Uzak Doğu ve Amerika kulüpleri de oyuncularına teklif yapıyor
+- 🌐 Kulüpler Küre Kupası: 2033 biletleri doğru dönemden, geçmiş finalin skoru ve ev sahibi yazıyor
+- 💰 Milli turnuva şampiyonluklarının para ödülü geldi (federasyona ve hocaya)
+
+- 📱 Telefonda tam ekran artık ilk dokunuşta açılıyor
+- 📱 Uygulama değiştirip dönünce oyun baştan başlamıyor: kariyerde aynı sayfaya dönüyor, yarım kalan maç dakika ve skoruyla devam ediyor
+- 🤝 KKTC üst ligi güçlendi (70-72) ve her sezon Türkiye desteği alıyor
+- 🎤 Basın toplantısı: hoca katılmadan koltuğu boş, makineler hocaya dönük, mikrofon ve sularda marka var, yardımcı her kariyerde farklı yüz; form sorusu gerçek son maçlara göre, satış sorusu yalnız gerçek teklif varsa geliyor
+- ⚖️ Mesajlarda hangi federasyonun yazdığı ve başkanı görünüyor
+- 🏆 Güney Amerika kupalarının düğmelerine logo geldi; iş teklifinde Avrupa dışı kulüplerin kendi kıta kupası yazıyor
+- 📈 Haftanın Maçı etiketi gerçek sıraya göre; gündem çoktan aza sıralı; oyuncu değişikliğinde maç donmuyor; Neymarr forvet
+
+- 💰 Kariyer: ortak sponsorluk tutarları gerçekçi ve düzgün ödeniyor. Körfez en güçlü kulübe sezonda 130M'ye kadar, Çin 60M, kulüp ortağı 15-30M; eski anlaşmaların eksiği kasaya giriyor
+- 📝 Hoca sözleşmesinin süresini sen seçiyorsun (1-5 yıl); göreve başlamadan imzadan vazgeçebilirsin
+- 🤫 Yeni kulübe geçen hocaya ilk yarım sezon teklif gelmiyor, eski kulübü iki sezon istemiyor; sözleşmen sürerken teklifler seyrek
+- 📊 Sezon ortasında geçtiğin kulübün oyuncularında önceki maç, gol ve asistler görünüyor; Avrupa kartında eski kulübünün maçları kalmıyor
+- 🏆 Kazandığın her kupa vitrine yazılıyor, ayrıldığın sezonun satırında da görünüyor
+- 👕 Forma sponsorluğu sürerken aynı sponsorla yeniden imza atılmıyor
+
 - - Turnuva ağacı ve Avrupa Elemeleri sayfaları baştan yapıldı: bağlantı çizgili ağaç, bölgelere ayrılmış sade menü, okunaklı grup ve eşleşme kutuları.
 - - Uluslar Ligi final aşaması artık gerçekten oynanıp kaydediliyor: çeyrek finaller Mart arasında iki maç, yarı final ve final Haziran'da. Sonuçlar ve şampiyon haberlere düşüyor.
 - - Milli takımın finallere kaldıysa ağaçta kendi maçlarının gerçek sonuçları görünüyor; çeyrek finalini Mart'ta iki maç oynuyorsun.
