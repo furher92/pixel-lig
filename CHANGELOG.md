@@ -2,6 +2,11 @@
 
 ## V10.1.6 — 31 Aralık 2026
 
+- Kutular artık kendi kendine açılmıyor: kutuya sen dokunuyorsun, kartları tek tek ya da "Hepsini aç" ile çeviriyorsun
+- Piksel Kulübüm: Genç Yıldızlar, Usta Yıldızlar, Avrupa Seçkisi (Duvar), Yeni Sezon Yıldızları, İkonlar ve Kahramanlar (Kış) paketleri
+- Yılbaşı Hediyesi 2027: 3 karttan 1'i ücretsiz senin · İlk Düdük: 1 maç oyna, Lamine Yamali kartını al
+- Romelu Lukaka tamamen Vigo Gökmavi'de (süren kariyerler ve kartlar dahil)
+
 - Romelu Lukaka, Vigo Gökmavi'de.
 
 - Eski bir kariyere özel eklenen süper kupa düzeltmesi kaldırıldı. Vitrine sadece gerçekten kazandığın kupalar girer.
