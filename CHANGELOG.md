@@ -2,6 +2,9 @@
 
 ## V10.1.6 — 31 Aralık 2026
 
+- Üç yeni alt lig: Kaplan 2. Lig (17 takım), Ejder 2. Lig (16 takım) ve Cava 2. Lig (18 takım). Üst ligleriyle aralarında 2 takım çıkıyor, 2 takım düşüyor.
+- Yeni kulüpler: Katsushika Mavi (üç yeni forma), Yokohama Gök-Beyaz (ince çizgili özel forma) ve Açe Turuncu (turuncu biyeli özel forma).
+
 - Kariyer editörü oyunun içinde: Yönetim › EDİTÖR. Bütçe, yönetim güveni, itibar, hoca adı; herkesi iyileştir, sözleşmeleri uzat; istediğin oyuncuyu al ya da gönder.
 - Editör sadece o kariyeri etkiler ve "Eski haline döndür" ile geri alınır.
 
