@@ -2,6 +2,13 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- 💰 Kariyer: ortak sponsorluk tutarları gerçekçi ve düzgün ödeniyor. Körfez en güçlü kulübe sezonda 130M'ye kadar, Çin 60M, kulüp ortağı 15-30M; eski anlaşmaların eksiği kasaya giriyor
+- 📝 Hoca sözleşmesinin süresini sen seçiyorsun (1-5 yıl); göreve başlamadan imzadan vazgeçebilirsin
+- 🤫 Yeni kulübe geçen hocaya ilk yarım sezon teklif gelmiyor, eski kulübü iki sezon istemiyor; sözleşmen sürerken teklifler seyrek
+- 📊 Sezon ortasında geçtiğin kulübün oyuncularında önceki maç, gol ve asistler görünüyor; Avrupa kartında eski kulübünün maçları kalmıyor
+- 🏆 Kazandığın her kupa vitrine yazılıyor, ayrıldığın sezonun satırında da görünüyor
+- 👕 Forma sponsorluğu sürerken aynı sponsorla yeniden imza atılmıyor
+
 - - Turnuva ağacı ve Avrupa Elemeleri sayfaları baştan yapıldı: bağlantı çizgili ağaç, bölgelere ayrılmış sade menü, okunaklı grup ve eşleşme kutuları.
 - - Uluslar Ligi final aşaması artık gerçekten oynanıp kaydediliyor: çeyrek finaller Mart arasında iki maç, yarı final ve final Haziran'da. Sonuçlar ve şampiyon haberlere düşüyor.
 - - Milli takımın finallere kaldıysa ağaçta kendi maçlarının gerçek sonuçları görünüyor; çeyrek finalini Mart'ta iki maç oynuyorsun.
