@@ -2,6 +2,9 @@
 
 ## V10.1.6 — 31 Aralık 2026
 
+- Avrupa dışı ülke puanları artık uydurma değil: Güney Amerika, Asya ve Kuzey-Orta Amerika kıta kupalarında oynanan maçlardan geliyor; bu sezon ve son gelen puan sütunları eklendi, ülkeye dokununca kim kazandırdı görünüyor.
+- Kariyer menüsü 2. kısım: bütün liglerin kendi rengi var; Taktik, Menajer, Akademi, Sponsor ve diğer iç sayfalar yeni görünüme geçti.
+
 - Tribünden maç izle: kariyer ana ekranındaki yeni düğmeyle istediğin ligi ve o haftaki maçı seç, 90 dakika izle; skor puan durumuna aynen işlenir.
 - Başka ülkede çalışırken Türkiye'de derbi varsa kartı ana ekrana gelir. Tribünde yanında kadrondan oyuncular oturur, taraftar adını bağırır, basın sorar; bazen o kulüp gerçekten teklif yapar.
 - Maç sırasında köşede tribün kamerası (dokununca kapanır).
