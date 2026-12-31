@@ -2,6 +2,10 @@
 
 ## V10.1.6 — 31 Aralık 2026
 
+- Tribünden maç izle: kariyer ana ekranındaki yeni düğmeyle istediğin ligi ve o haftaki maçı seç, 90 dakika izle; skor puan durumuna aynen işlenir.
+- Başka ülkede çalışırken Türkiye'de derbi varsa kartı ana ekrana gelir. Tribünde yanında kadrondan oyuncular oturur, taraftar adını bağırır, basın sorar; bazen o kulüp gerçekten teklif yapar.
+- Maç sırasında köşede tribün kamerası (dokununca kapanır).
+
 - Kura töreni artık gerçek bir tören: kadın ve erkek sunucu, topları cam kürelerden tek tek çeken görevli, kâğıttan çıkan armalar ve dolan tablo.
 - Kurada araya oyuncuların evi giriyor: kendi takımının oyuncuları kurayı koltukta izliyor, rakip çıkınca tepki veriyor. Hızlı Geç ile atlanır.
 
