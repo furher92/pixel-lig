@@ -2,6 +2,9 @@
 
 ## V10.1.6 — 31 Aralık 2026
 
+- Kış transferleri güncellendi: 31 yeni hareket. Metehan Mimaroğulları Alanya'da, Jonathan Costal İzmir Göz'de, Mark McKenzia Philadelphia'da, Dominik Prpiç Valensiya Kurbağa'da, João Klaus Porto Alegre Mavi'de. Hepsi Futbol Dünyası › Oyuncular › Kış transferleri sayfasında.
+- Süren kariyerinde yönettiğin kulübün oyuncuları bu güncellemeyle eksilmez.
+
 - Üç yeni alt lig: Kaplan 2. Lig (17 takım), Ejder 2. Lig (16 takım) ve Cava 2. Lig (18 takım). Üst ligleriyle aralarında 2 takım çıkıyor, 2 takım düşüyor.
 - Yeni kulüpler: Katsushika Mavi (üç yeni forma), Yokohama Gök-Beyaz (ince çizgili özel forma) ve Açe Turuncu (turuncu biyeli özel forma).
 
