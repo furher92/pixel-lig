@@ -1,5 +1,21 @@
 # Sürüm notları
 
+## V10.1.6 — 31 Aralık 2026
+
+- ORTA (D) artık güç ayarlı: basılı tut, çubuk dolsun, bırak. Beyaz işaret hedefe tam giden güç; fazla basarsan top auta ya da kaleciye gider.
+- Kornerde ve frikikte ↑/↓ ile ön direk ya da arka direk, tuşsuz penaltı noktası. Kamera artık ceza sahasını da gösteriyor.
+- Kaleci topu önündeki forvete vermiyor: boş arkadaşına atıyor ya da uzağa vuruyor. Kolay gollerin asıl kaynağı buydu.
+- Uzun topta isabet yeteneğe, mesafeye ve baskıya bağlı; koşarken kontrol zor. Savunma top havalanınca geri koşuyor, arkada en az iki adam kalıyor.
+- Hava toplarında boy, zıplama ve konum belirliyor. Kornerde herkesin bir adamı var; oyuncular top gelmeden yer kapıyor.
+- Korner öncesi "hakem uyardı" yazısı ve tartışma kalktı.
+- Oyuncular daha büyük ve net; yedekler, hocalar, sağlıkçılar ve hakemler dahil herkesin gözü, ağzı var.
+- Yedek kulübeleri genişledi. Kornerde yan hakem köşe bayrağının gerisinde duruyor.
+- Şut gücü çubuğu alta alındı, yayıncı logosunu kapatmıyor.
+- Oyuncu değişikliği takılırsa maç birkaç saniyede kendiliğinden devam ediyor.
+- Tekrarlarda oyuncular kendi ten rengiyle görünüyor.
+- Ortak sponsorluk: teklifte senin payın yazıyor, imzada aynı tutar kasaya giriyor. Düşük kulüp ortaklıkları güncellendi, fark ödeniyor.
+- KKTC üst ligi güçlendi (70-72), Neymarr Moreira forvet oldu, Gündemdekiler çoktan aza sıralanıyor.
+
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
 - - Turnuva ağacı ve Avrupa Elemeleri sayfaları baştan yapıldı: bağlantı çizgili ağaç, bölgelere ayrılmış sade menü, okunaklı grup ve eşleşme kutuları.
