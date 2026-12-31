@@ -2,6 +2,9 @@
 
 ## V10.1.6 — 31 Aralık 2026
 
+- Kariyer editörü oyunun içinde: Yönetim › EDİTÖR. Bütçe, yönetim güveni, itibar, hoca adı; herkesi iyileştir, sözleşmeleri uzat; istediğin oyuncuyu al ya da gönder.
+- Editör sadece o kariyeri etkiler ve "Eski haline döndür" ile geri alınır.
+
 - Avrupa dışı ülke puanları artık uydurma değil: Güney Amerika, Asya ve Kuzey-Orta Amerika kıta kupalarında oynanan maçlardan geliyor; bu sezon ve son gelen puan sütunları eklendi, ülkeye dokununca kim kazandırdı görünüyor.
 - Kariyer menüsü 2. kısım: bütün liglerin kendi rengi var; Taktik, Menajer, Akademi, Sponsor ve diğer iç sayfalar yeni görünüme geçti.
 
