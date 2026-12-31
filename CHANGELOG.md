@@ -2,6 +2,12 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- 💎 Kariyer › Yarışmalar › KADRO DEĞERİ: her ligin en değerli kadroları, kendi kulübün işaretli
+- 🧑‍⚖️ Her maça hakem atanıyor: ülkenin 14 hakemi, hepsinin adı ve tarzı farklı, ataması federasyondan mesaj olarak geliyor
+- 🌏 Transfer pazarı genişledi: Uzak Doğu ve Amerika kulüpleri de oyuncularına teklif yapıyor
+- 🌐 Kulüpler Küre Kupası: 2033 biletleri doğru dönemden, geçmiş finalin skoru ve ev sahibi yazıyor
+- 💰 Milli turnuva şampiyonluklarının para ödülü geldi (federasyona ve hocaya)
+
 - 📱 Telefonda tam ekran artık ilk dokunuşta açılıyor
 - 📱 Uygulama değiştirip dönünce oyun baştan başlamıyor: kariyerde aynı sayfaya dönüyor, yarım kalan maç dakika ve skoruyla devam ediyor
 - 🤝 KKTC üst ligi güçlendi (70-72) ve her sezon Türkiye desteği alıyor
