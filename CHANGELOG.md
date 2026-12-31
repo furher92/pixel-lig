@@ -11,10 +11,7 @@
 - Oyuncular daha büyük ve net; yedekler, hocalar, sağlıkçılar ve hakemler dahil herkesin gözü, ağzı var.
 - Yedek kulübeleri genişledi. Kornerde yan hakem köşe bayrağının gerisinde duruyor.
 - Şut gücü çubuğu alta alındı, yayıncı logosunu kapatmıyor.
-- Oyuncu değişikliği takılırsa maç birkaç saniyede kendiliğinden devam ediyor.
 - Tekrarlarda oyuncular kendi ten rengiyle görünüyor.
-- Ortak sponsorluk: teklifte senin payın yazıyor, imzada aynı tutar kasaya giriyor. Düşük kulüp ortaklıkları güncellendi, fark ödeniyor.
-- KKTC üst ligi güçlendi (70-72), Neymarr Moreira forvet oldu, Gündemdekiler çoktan aza sıralanıyor.
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
