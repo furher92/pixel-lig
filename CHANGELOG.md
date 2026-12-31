@@ -2,6 +2,9 @@
 
 ## V10.1.6 — 31 Aralık 2026
 
+- Kura töreni artık gerçek bir tören: kadın ve erkek sunucu, topları cam kürelerden tek tek çeken görevli, kâğıttan çıkan armalar ve dolan tablo.
+- Kurada araya oyuncuların evi giriyor: kendi takımının oyuncuları kurayı koltukta izliyor, rakip çıkınca tepki veriyor. Hızlı Geç ile atlanır.
+
 - 3D kupalar baştan elden geçti: süper kupalar ve ulusal kupalar artık birbirinden farklı (taç, kalkan, kanat, halka, dev kâse, burgulu, kule, taç yaprak, top taşıyan ve daha fazlası).
 - Gümüş parlak, kulplar dolgun, kurdeleler kulba bağlı, plaka yazısı okunur; Kutup Yıldızı ve Kuzey Rüzgârı kristalleri yenilendi.
 
