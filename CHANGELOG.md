@@ -2,6 +2,14 @@
 
 ## Kaleci kariyeri, draft, bayrak amblemleri, sponsorlar — 25 Aralık 2026
 
+- 📱 Telefonda tam ekran artık ilk dokunuşta açılıyor
+- 📱 Uygulama değiştirip dönünce oyun baştan başlamıyor: kariyerde aynı sayfaya dönüyor, yarım kalan maç dakika ve skoruyla devam ediyor
+- 🤝 KKTC üst ligi güçlendi (70-72) ve her sezon Türkiye desteği alıyor
+- 🎤 Basın toplantısı: hoca katılmadan koltuğu boş, makineler hocaya dönük, mikrofon ve sularda marka var, yardımcı her kariyerde farklı yüz; form sorusu gerçek son maçlara göre, satış sorusu yalnız gerçek teklif varsa geliyor
+- ⚖️ Mesajlarda hangi federasyonun yazdığı ve başkanı görünüyor
+- 🏆 Güney Amerika kupalarının düğmelerine logo geldi; iş teklifinde Avrupa dışı kulüplerin kendi kıta kupası yazıyor
+- 📈 Haftanın Maçı etiketi gerçek sıraya göre; gündem çoktan aza sıralı; oyuncu değişikliğinde maç donmuyor; Neymarr forvet
+
 - 💰 Kariyer: ortak sponsorluk tutarları gerçekçi ve düzgün ödeniyor. Körfez en güçlü kulübe sezonda 130M'ye kadar, Çin 60M, kulüp ortağı 15-30M; eski anlaşmaların eksiği kasaya giriyor
 - 📝 Hoca sözleşmesinin süresini sen seçiyorsun (1-5 yıl); göreve başlamadan imzadan vazgeçebilirsin
 - 🤫 Yeni kulübe geçen hocaya ilk yarım sezon teklif gelmiyor, eski kulübü iki sezon istemiyor; sözleşmen sürerken teklifler seyrek
