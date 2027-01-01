@@ -2,6 +2,10 @@
 
 ## V10.1.6 — 31 Aralık 2026
 
+- Trabzon Fırtına'nın yeni göğüs ve stat sponsoru Turkuaz Telekom: formada yazıyor, stadın adı Turkuaz Telekom Stadı oldu.
+- Lyon Aslan'ın 27/28 sızıntı formaları eklendi (iç saha, deplasman, 3. forma).
+- Liverpool Kırmızı'nın 27/28 formaları yeni görsellere göre düzeltildi.
+
 - Kariyer lig maçlarında her ligin kendi skorbordu, topu ve yayıncısı çıkıyor (Hong Kong dahil birçok lig genel tasarımla açılıyordu).
 - Yavaş bilgisayar ve telefonlarda oyun kendini hafifletiyor; maçta kar katmanı kapalı.
 - Yeni sürüm çıkınca açık kalan oyun kendisi fark ediyor.
