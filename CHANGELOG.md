@@ -2,6 +2,7 @@
 
 ## V10.1.6 — 31 Aralık 2026
 
+- Anis Hadj Mousso, Rotterdam Liman'dan İst. Kartallar'a geçti.
 - Trabzon Fırtına kupa sahibi olarak göğsünün ortasında ay yıldız taşıyor; Türkiye'de kupayı kim alırsa onun formasında olur.
 - Trabzon Fırtına'nın yeni göğüs ve stat sponsoru Turkuaz Telekom: formada yazıyor, stadın adı Turkuaz Telekom Stadı oldu.
 - Lyon Aslan'ın 27/28 sızıntı formaları eklendi (iç saha, deplasman, 3. forma).
